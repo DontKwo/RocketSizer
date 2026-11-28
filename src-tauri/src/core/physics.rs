@@ -5,6 +5,7 @@ use super::models::vehicle::{
     TrajectorySimulationResult, TrajectoryTimePoint, VehicleConfiguration,
 };
 use std::collections::HashMap;
+#[cfg(not(target_arch = "wasm32"))]
 use std::time::Instant;
 
 pub const G0_M_S2: f64 = 9.80665;
@@ -373,6 +374,7 @@ pub fn simulate_full_trajectory(
     glow_kg: f64,
     total_dry_mass_kg: f64,
 ) -> Result<TrajectorySimulationResult, String> {
+    #[cfg(not(target_arch = "wasm32"))]
     let started = Instant::now();
     if stages.is_empty() {
         return Err("Trajectory simulation requires at least one sized stage.".to_string());
@@ -758,6 +760,9 @@ pub fn simulate_full_trajectory(
         apogee_achieved_m,
         perigee_achieved_m,
         orbit_reached,
+        #[cfg(not(target_arch = "wasm32"))]
         sim_duration_ms: started.elapsed().as_secs_f64() * 1_000.0,
+        #[cfg(target_arch = "wasm32")]
+        sim_duration_ms: 0.0,
     })
 }

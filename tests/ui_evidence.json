@@ -1202,6 +1202,46 @@
       "sequence_number": 120,
       "screen_state_id": "SensitivityStudioView",
       "source_hash": "35c7a5d1cd8ff3eb"
+    },
+    {
+      "control_id": "help.case_study_falcon_9",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HelpModal::help.case_study_falcon_9",
+      "sequence_number": 121,
+      "screen_state_id": "HelpModal",
+      "source_hash": "2a9497e87029f5b3"
+    },
+    {
+      "control_id": "help.case_study_electron",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HelpModal::help.case_study_electron",
+      "sequence_number": 122,
+      "screen_state_id": "HelpModal",
+      "source_hash": "2a9497e87029f5b3"
+    },
+    {
+      "control_id": "help.case_study_saturn_v",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HelpModal::help.case_study_saturn_v",
+      "sequence_number": 123,
+      "screen_state_id": "HelpModal",
+      "source_hash": "2a9497e87029f5b3"
+    },
+    {
+      "control_id": "help.case_study_vulcan_vc6l_gto",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HelpModal::help.case_study_vulcan_vc6l_gto",
+      "sequence_number": 124,
+      "screen_state_id": "HelpModal",
+      "source_hash": "2a9497e87029f5b3"
     }
   ],
   "cases": [
@@ -3890,6 +3930,86 @@
       ],
       "passed": true,
       "sampled": false
+    },
+    {
+      "context_id": "HelpModal",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "header.help_btn",
+        "help.case_study_falcon_9"
+      ],
+      "passed": true,
+      "sampled": false
+    },
+    {
+      "context_id": "HelpModal",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "header.help_btn",
+        "help.case_study_electron"
+      ],
+      "passed": true,
+      "sampled": false
+    },
+    {
+      "context_id": "HelpModal",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "header.help_btn",
+        "help.case_study_saturn_v"
+      ],
+      "passed": true,
+      "sampled": false
+    },
+    {
+      "context_id": "HelpModal",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "header.help_btn",
+        "help.case_study_vulcan_vc6l_gto"
+      ],
+      "passed": true,
+      "sampled": false
+    },
+    {
+      "context_id": "HelpModal",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "header.help_btn",
+        "help.case_study_falcon_9"
+      ],
+      "passed": true,
+      "sampled": false
+    },
+    {
+      "context_id": "HelpModal",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "header.help_btn",
+        "help.case_study_electron"
+      ],
+      "passed": true,
+      "sampled": false
+    },
+    {
+      "context_id": "HelpModal",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "header.help_btn",
+        "help.case_study_saturn_v"
+      ],
+      "passed": true,
+      "sampled": false
+    },
+    {
+      "context_id": "HelpModal",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "header.help_btn",
+        "help.case_study_vulcan_vc6l_gto"
+      ],
+      "passed": true,
+      "sampled": false
     }
   ],
   "layout_findings": [],
@@ -4175,6 +4295,22 @@
     {
       "control_id": "sensitivity_studio.print_pdf_btn",
       "latency_ms": 6.07
+    },
+    {
+      "control_id": "help.case_study_falcon_9",
+      "latency_ms": 719.55
+    },
+    {
+      "control_id": "help.case_study_electron",
+      "latency_ms": 146.13
+    },
+    {
+      "control_id": "help.case_study_saturn_v",
+      "latency_ms": 171.45
+    },
+    {
+      "control_id": "help.case_study_vulcan_vc6l_gto",
+      "latency_ms": 162.29
     }
   ],
   "leak_probes": [

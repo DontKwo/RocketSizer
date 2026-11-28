@@ -448,8 +448,8 @@ fn handle_client(mut stream: TcpStream, lifecycle: Option<&Arc<ServerLifecycle>>
                     write_http_response(&mut stream, "200 OK", "application/json", &json_out);
                 }
                 Err(err_msg) => {
-                    let err_json = serde_json::json!({ "error": err_msg }).to_string();
-                    write_http_response(&mut stream, "400 Bad Request", "application/json", &err_json);
+                    let err_json = serde_json::json!({ "__api_error": err_msg }).to_string();
+                    write_http_response(&mut stream, "200 OK", "application/json", &err_json);
                 }
             }
             return;

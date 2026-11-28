@@ -27,6 +27,8 @@ node_modules/
 dist/
 !src/dist/
 !src/dist/**
+src/dist-pages/
+src/src/wasm/
 build/
 *.tsbuildinfo
 *.exe

@@ -87,7 +87,7 @@ export function SizingStudioView({
   const [isSolvingGlow, setIsSolvingGlow] = useState<boolean>(false);
   const [subTab, setSubTab] = useState<StudioSubTab>("design");
   const [showOrbitGuide, setShowOrbitGuide] = useState<boolean>(false);
-  const [autoConstraints, setAutoConstraints] = useState<boolean>(true);
+  const [autoConstraints, setAutoConstraints] = useState<boolean>(false);
 
   const allEngines = useMemo(
     () => [...engines, ...config.custom_engines],

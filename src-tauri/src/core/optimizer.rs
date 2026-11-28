@@ -6,6 +6,7 @@ use super::models::vehicle::{
 use super::staging::evaluate_vehicle_configuration;
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
+#[cfg(not(target_arch = "wasm32"))]
 use std::time::Instant;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -205,6 +206,7 @@ pub fn run_combinatorial_sizing(
     request: &SizingRequest,
     engines_map: &HashMap<String, EngineSpec>,
 ) -> Result<SizingSweepResponse, String> {
+    #[cfg(not(target_arch = "wasm32"))]
     let start_time = Instant::now();
     let base = &request.base_config;
     if base.stages.len() < 2 {
@@ -238,6 +240,10 @@ pub fn run_combinatorial_sizing(
 
     let booster_choices: Vec<Option<String>> = if request.include_boosters {
         if solids.is_empty() {
+            #[cfg(not(target_arch = "wasm32"))]
+            let solver_elapsed_ms = start_time.elapsed().as_secs_f64() * 1_000.0;
+            #[cfg(target_arch = "wasm32")]
+            let solver_elapsed_ms = 0.0;
             return Ok(SizingSweepResponse {
                 best_result: None,
                 pareto_frontier: Vec::new(),
@@ -245,7 +251,7 @@ pub fn run_combinatorial_sizing(
                 evaluated_count: 0,
                 feasible_count: 0,
                 rejection_summary,
-                solver_elapsed_ms: start_time.elapsed().as_secs_f64() * 1_000.0,
+                solver_elapsed_ms,
             });
         }
         solids.iter().map(|b| Some(b.id.clone())).collect()
@@ -607,7 +613,10 @@ pub fn run_combinatorial_sizing(
     let best_result = feasible_candidates.first().cloned();
     let max_res = request.max_results.clamp(1, 50);
     let top_candidates = feasible_candidates.into_iter().take(max_res).collect();
+    #[cfg(not(target_arch = "wasm32"))]
     let solver_elapsed_ms = start_time.elapsed().as_secs_f64() * 1_000.0;
+    #[cfg(target_arch = "wasm32")]
+    let solver_elapsed_ms = 0.0;
 
     Ok(SizingSweepResponse {
         best_result,

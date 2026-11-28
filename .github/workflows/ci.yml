@@ -249,3 +249,62 @@ jobs:
             git pull --rebase origin main || true
             git push origin HEAD:main
           fi
+
+  deploy-pages:
+    name: Deploy WebAssembly Demo to GitHub Pages
+    needs: lint-and-test
+    if: ((github.event_name == 'push' && github.ref == 'refs/heads/main') || github.event_name == 'workflow_dispatch') && github.actor != 'github-actions[bot]' && !contains(github.event.head_commit.message, '[skip ci]')
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+      actions: read
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Install Rust Toolchain (WASM)
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - name: Cache WASM Dependencies
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - name: Install wasm-pack
+        uses: jetli/wasm-pack-action@v0.4.0
+
+      - name: Build Rust Core to WebAssembly
+        run: wasm-pack build src-tauri/wasm --target web --out-dir ../../src/src/wasm
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build GitHub Pages Frontend Bundle
+        run: |
+          cd src
+          npm ci || npm install
+          VITE_BASE_PATH=/RocketSizer/ VITE_OUT_DIR=dist-pages VITE_WASM_DEMO=true npm run build
+          cp ../src-tauri/assets/icon.png dist-pages/icon.png
+          cp ../src-tauri/assets/icon.ico dist-pages/favicon.ico
+          cp manifest.json dist-pages/manifest.json
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages Artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: src/dist-pages
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

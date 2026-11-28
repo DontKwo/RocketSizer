@@ -1,6 +1,6 @@
 import enginesData from "../../../src-tauri/src/core/data/engines.json";
 import vehiclesData from "../../../src-tauri/src/core/data/vehicles.json";
-import { DEFAULT_ADVANCED_MODEL_DEFAULTS } from "../config/formatters";
+import { DEFAULT_ADVANCED_MODEL_DEFAULTS, ORBIT_REGIME_GUIDE } from "../config/formatters";
 import type { EngineCycle, PropellantType, ProvenanceEngine } from "../types/engine";
 import type { ProvenanceVehicle } from "../types/vehicle";
 import type {
@@ -54,6 +54,17 @@ async function callBackend<T>(cmd: string, args: Record<string, unknown>, fallba
       return fallback();
     }
   }
+  if (import.meta.env?.VITE_WASM_DEMO === "true") {
+    try {
+      const { callWasmBackend } = await import("./wasmBridge");
+      const wasmRes = await callWasmBackend<T>(cmd, args);
+      if (wasmRes !== null) {
+        return wasmRes;
+      }
+    } catch {
+      return fallback();
+    }
+  }
   if (typeof window !== "undefined" && window.location.protocol.startsWith("http")) {
     try {
       const resp = await fetch(`/api/${cmd}`, {
@@ -62,7 +73,11 @@ async function callBackend<T>(cmd: string, args: Record<string, unknown>, fallba
         body: JSON.stringify(args),
       });
       if (resp.ok) {
-        return (await resp.json()) as T;
+        const data = (await resp.json()) as unknown;
+        if (data !== null && typeof data === "object" && "__api_error" in data) {
+          return fallback();
+        }
+        return data as T;
       }
     } catch {
       return fallback();
@@ -1091,7 +1106,7 @@ export async function evaluateRecoveryStrategyTrade(
       }
       try {
         const res = await evaluateManualArchitecture(cfg);
-        return { sc, res, ok: true };
+        return { sc, res, ok: res.feasible };
       } catch {
         const res = evaluateManualLocal(cfg);
         return { sc, res, ok: res.feasible };
@@ -1829,6 +1844,27 @@ export function createPresetVehicleConfiguration(presetId: string): VehicleConfi
         max_core_diameter_m: 7.0,
         max_total_height_m: 85.0,
         enforce_base_packing: false,
+      },
+    };
+  }
+  if (presetId === "vulcan_vc6l_gto") {
+    const vc6l = createPresetVehicleConfiguration("vulcan_vc6l");
+    const gtoGuide = ORBIT_REGIME_GUIDE.find((entry) => entry.id === "gto");
+    const perigeeM = gtoGuide ? gtoGuide.perigeeKm * 1000.0 : 185_200.0;
+    const apogeeM = gtoGuide ? gtoGuide.apogeeKm * 1000.0 : 35_786_000.0;
+    return {
+      ...vc6l,
+      name: "Vulcan Centaur VC6L (GTO)",
+      payload_mass_kg: 15_300,
+      orbit: {
+        ...vc6l.orbit,
+        preset: "gto",
+        altitude_m: perigeeM,
+        perigee_altitude_m: perigeeM,
+        apogee_altitude_m: apogeeM,
+        eccentricity: gtoGuide?.eccentricity ?? 0.7306,
+        inclination_deg: gtoGuide?.inclinationDeg ?? 27.0,
+        coast_duration_s: 0.0,
       },
     };
   }

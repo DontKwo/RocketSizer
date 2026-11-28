@@ -18,6 +18,8 @@ RocketSizer lets aerospace students and engineers compare 2-stage to 3.5-stage l
 | macOS | [RocketSizer-macOS.zip](https://github.com/DontKwo/RocketSizer/releases/latest/download/RocketSizer-macOS.zip) | [macOS Install Steps](docs/INSTALLATION.md#macos) |
 | Linux | [RocketSizer-Linux.tar.gz](https://github.com/DontKwo/RocketSizer/releases/latest/download/RocketSizer-Linux.tar.gz) | [Linux Install Steps](docs/INSTALLATION.md#linux) |
 
+**Try Live Browser Demo**: [Launch RocketSizer in Your Browser (WebAssembly)](https://dontkwo.github.io/RocketSizer/)
+
 ---
 
 ## Screenshots

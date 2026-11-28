@@ -1,17 +1,18 @@
 import React, { useEffect, useState } from "react";
 import type { UnitSystem } from "./config/units";
+import { ORBIT_REGIME_GUIDE } from "./config/formatters";
 import {
   createDefaultVehicleConfiguration,
   createPresetVehicleConfiguration,
   evaluateManualArchitecture,
   getHeritageEngines,
   getHeritageVehicles,
-  runCombinatorialSizing,
 } from "./api/tauriClient";
 import type { InspectorTarget } from "./types/provenance";
 import type { ProvenanceEngine } from "./types/engine";
 import type { ProvenanceVehicle } from "./types/vehicle";
 import type {
+  MissionPreset,
   OptimizationStrategy,
   RocketSizerDesignFileV1,
   SizingSweepResponse,
@@ -74,6 +75,60 @@ class ErrorBoundary extends React.Component<ErrorBoundaryProps, ErrorBoundarySta
   }
 }
 
+interface CaseStudySpec {
+  id: string;
+  presetId: string;
+  title: string;
+  summary: string;
+  orbitGuideId: string;
+  orbitPreset: MissionPreset;
+  strategy: OptimizationStrategy;
+  metricsTag: string;
+}
+
+const CASE_STUDY_TUTORIALS: CaseStudySpec[] = [
+  {
+    id: "help.case_study_falcon_9",
+    presetId: "falcon_9",
+    title: "Falcon 9 Reusable LEO",
+    summary: "9x Merlin 1D + MVac, ASDS downrange booster recovery, subcooled RP-1.",
+    orbitGuideId: "leo_100x100",
+    orbitPreset: "leo285",
+    strategy: "minimize_cost",
+    metricsTag: "15,500 kg | LEO 28.5 deg | Cost-Opt",
+  },
+  {
+    id: "help.case_study_electron",
+    presetId: "electron",
+    title: "SmallSat Electron-Class SSO",
+    summary: "9x Rutherford electric-pump + CFRP tanks, parachute booster catch.",
+    orbitGuideId: "leo_sso",
+    orbitPreset: "sso980",
+    strategy: "minimize_glow",
+    metricsTag: "300 kg | SSO 97.6 deg | GLOW-Opt",
+  },
+  {
+    id: "help.case_study_saturn_v",
+    presetId: "saturn_v",
+    title: "Saturn V Heavy Lift",
+    summary: "5x F-1 + 5x J-2 + 1x J-2 three-stage Apollo heavy-lift reference.",
+    orbitGuideId: "leo_100x100",
+    orbitPreset: "leo285",
+    strategy: "balanced_trade",
+    metricsTag: "118,000 kg | LEO 28.5 deg | Balanced",
+  },
+  {
+    id: "help.case_study_vulcan_vc6l_gto",
+    presetId: "vulcan_vc6l_gto",
+    title: "Vulcan Centaur VC6L GTO",
+    summary: "2x BE-4 + 6x GEM 63XL solids + 2x RL10C-1-1 Centaur V upper stage.",
+    orbitGuideId: "gto",
+    orbitPreset: "gto",
+    strategy: "balanced_trade",
+    metricsTag: "15,300 kg | GTO 27.0 deg | Balanced",
+  },
+];
+
 export function App(): React.ReactElement {
   const [activeTab, setActiveTabRaw] = useState<WorkspaceTab>("optimize");
   const setActiveTab = (next: WorkspaceTab | ((prev: WorkspaceTab) => WorkspaceTab)): void => {
@@ -109,7 +164,12 @@ export function App(): React.ReactElement {
   const [loadError, setLoadError] = useState<string | null>(null);
 
   useEffect(() => {
-    if (typeof window === "undefined" || !window.location.protocol.startsWith("http")) {
+    if (
+      typeof window === "undefined" ||
+      !window.location.protocol.startsWith("http") ||
+      import.meta.env?.VITE_WASM_DEMO === "true" ||
+      (window.location.hostname !== "127.0.0.1" && window.location.hostname !== "localhost")
+    ) {
       return;
     }
     const ping = (): void => {
@@ -173,8 +233,41 @@ export function App(): React.ReactElement {
   const handleSelectPreset = (presetId: string): void => {
     if (presetId === "custom") return;
     setSelectedPreset(presetId);
-    setConfig(createPresetVehicleConfiguration(presetId));
-    setActiveTab("sizing");
+    setConfig({
+      ...createPresetVehicleConfiguration(presetId),
+      recovery_optimizer_enabled: false,
+    });
+    setActiveTabRaw("sizing");
+  };
+
+  const handleLoadCaseStudy = (study: CaseStudySpec): void => {
+    const baseCfg = createPresetVehicleConfiguration(study.presetId);
+    const guide = ORBIT_REGIME_GUIDE.find((entry) => entry.id === study.orbitGuideId);
+    const perigeeM = guide ? guide.perigeeKm * 1000.0 : baseCfg.orbit.altitude_m;
+    const apogeeM = guide ? guide.apogeeKm * 1000.0 : perigeeM;
+    const nextCfg: VehicleConfiguration = {
+      ...baseCfg,
+      recovery_optimizer_enabled: false,
+      orbit: {
+        ...baseCfg.orbit,
+        preset: study.orbitPreset,
+        altitude_m: perigeeM,
+        perigee_altitude_m: perigeeM,
+        apogee_altitude_m: apogeeM,
+        eccentricity: guide?.eccentricity ?? baseCfg.orbit.eccentricity,
+        inclination_deg: guide?.inclinationDeg ?? baseCfg.orbit.inclination_deg,
+      },
+    };
+    setSelectedPreset(study.presetId);
+    setStrategy(study.strategy);
+    setConfig(nextCfg);
+    setActiveTabRaw("sizing");
+    setShowHelpModal(false);
+    void evaluateManualArchitecture(nextCfg)
+      .then((res) => setSizingResult(res))
+      .catch((err) =>
+        setLoadError(err instanceof Error ? err.message : "Sizing evaluation error")
+      );
   };
 
   const handleConfigChange = (
@@ -379,6 +472,28 @@ export function App(): React.ReactElement {
               <p>
                 <strong>6. Save &amp; Load Designs:</strong> Use <em>Save</em> and <em>Load</em> in the header to write or read a <code>.rsizer</code> design file. Use <em>A-</em> / <em>A+</em> to scale all text and layout.
               </p>
+              <div className="space-y-2 border-t border-slate-800 pt-3">
+                <div className="text-xs font-semibold uppercase tracking-wide text-sky-300">
+                  Case Study Tutorials (One-Click Load &amp; Size)
+                </div>
+                <div className="grid grid-cols-1 gap-2.5 md:grid-cols-2">
+                  {CASE_STUDY_TUTORIALS.map((study) => (
+                    <button
+                      key={study.id}
+                      id={study.id}
+                      data-testid={study.id}
+                      type="button"
+                      title={`Load ${study.title} case study and evaluate sizing`}
+                      onClick={() => handleLoadCaseStudy(study)}
+                      className="rounded-lg border border-slate-700 bg-slate-800/50 p-3 text-left transition hover:border-sky-400 hover:bg-slate-800"
+                    >
+                      <div className="text-xs font-semibold text-sky-300">{study.title}</div>
+                      <div className="mt-1 text-xs text-slate-300">{study.summary}</div>
+                      <div className="mt-1.5 font-mono text-xs text-slate-400">{study.metricsTag}</div>
+                    </button>
+                  ))}
+                </div>
+              </div>
               <div className="rounded-lg border border-amber-800/40 bg-amber-950/25 p-3 text-[11px] leading-relaxed text-amber-200/90 space-y-1">
                 <strong className="text-amber-300 block uppercase tracking-wide">7. Engineering Fidelity Scope &amp; Conceptual Boundaries:</strong>
                 RocketSizer is preliminary conceptual architecture synthesis and trade-study software. Sizing utilizes closed-form Barlow pressure vessel mechanics, NASA SP-8007 cylinder buckling criteria, 2-DOF gravity-turn ascent integration, and calibrated TRANSCOST / NAFCOM Cost Estimating Relationships. Excludes 3D Finite Element Analysis (FEA), 6-DOF closed-loop guidance, and solid grain burn regression geometry. Not an authority for flight certification.

@@ -176,6 +176,7 @@ export function HeaderBar({
               <option value="electron">Preset: Electron Light Class</option>
               <option value="sls_block_1">Preset: SLS Block 1 (Deep Space Heavy)</option>
               <option value="vulcan_vc6l">Preset: Vulcan Centaur VC6L</option>
+              <option value="vulcan_vc6l_gto">Preset: Vulcan Centaur VC6L (GTO)</option>
               <option value="new_glenn">Preset: New Glenn</option>
               <option value="starship">Preset: Starship Super Heavy</option>
             </select>
