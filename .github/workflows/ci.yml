@@ -305,6 +305,9 @@ jobs:
         with:
           path: src/dist-pages
 
+      - name: Wait for Pages Artifact Propagation
+        run: sleep 5
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
