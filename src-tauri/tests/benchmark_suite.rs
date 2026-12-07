@@ -749,10 +749,7 @@ fn test_benchmark_12_heritage_structural_estimator_accuracy() {
             .find(|e| e.vehicle_id == *id)
             .unwrap_or_else(|| panic!("Missing heritage validation entry for {id}"));
         let bd = &entry.s1_breakdown;
-        let sum_check = bd.predicted_structure_only_unmargined_kg
-            + bd.engines_mass_kg
-            + bd.recovery_hardware_kg
-            + bd.strapon_inert_kg;
+        let sum_check = bd.predicted_structure_only_unmargined_kg + bd.engines_mass_kg + bd.recovery_hardware_kg + bd.strapon_inert_kg;
         assert!(
             (sum_check - bd.predicted_dry_unmargined_kg).abs() < 1.0e-3,
             "{id} S1 structural subsystem breakdown sum mismatch: {sum_check} vs {}",
@@ -835,11 +832,7 @@ fn test_benchmark_13_heritage_cost_model_accuracy() {
     let mut in_sample_flight = Vec::new();
     let mut holdout_flight = Vec::new();
     for id in &cost_bench_ids {
-        let entry = summary
-            .entries
-            .iter()
-            .find(|e| e.vehicle_id == *id)
-            .unwrap_or_else(|| panic!("Missing cost validation entry for {id}"));
+        let entry = summary.entries.iter().find(|e| e.vehicle_id == *id).unwrap_or_else(|| panic!("Missing cost validation entry for {id}"));
         println!(
             "COST   {:15} [{:^10}] | Flight act=${:7.1}M pred=${:7.1}M ({:+5.1}%) | DDTE act=${:8.1}M pred=${:8.1}M ({:+5.1}%)",
             entry.vehicle_id,

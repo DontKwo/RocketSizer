@@ -6,6 +6,8 @@ import type {
   PackingConstraints,
   PlacedEngineCircle,
 } from "../../types/sizing";
+import { PALETTE } from "../../theme";
+import { TOOLTIP_REGISTRY } from "../../config/tooltipRegistry";
 
 interface BaseLayoutViewProps {
   stageDiameterM: number;
@@ -40,11 +42,7 @@ export function BaseLayoutView({
   const viewSize = 300;
   const centerPx = viewSize / 2;
   const effectiveBaseM = layout?.allowable_diameter_m ?? stageDiameterM;
-  const maxSpanM = Math.max(
-    effectiveBaseM * 1.15,
-    layout ? layout.required_diameter_m * 1.12 : stageDiameterM * 1.25,
-    2.5
-  );
+  const maxSpanM = Math.max(effectiveBaseM * 1.15, layout ? layout.required_diameter_m * 1.12 : stageDiameterM * 1.25, 2.5);
   const pxPerM = (viewSize * 0.78) / maxSpanM;
 
   const handleToggleEngineEnabled = (index: number): void => {
@@ -148,7 +146,7 @@ export function BaseLayoutView({
           <p>
             The engine base layout solver formulates the rocket aft compartment as an <em>optimal circle packing in a circle</em> problem. Rather than manual trial-and-error, it determines the minimum enclosing stage diameter that safely accommodates all engine nozzles under full gimbal deflection.
           </p>
-          <ul className="list-disc pl-4 space-y-1 text-[11px] text-slate-300">
+          <ul className="list-disc pl-4 space-y-1 text-micro text-slate-300">
             <li>
               <strong>TVC Dynamic Gimbal Arcs:</strong> Each engine can gimbal up to &theta;<sub>TVC</sub> degrees (typically 4&deg; to 8&deg;) about its pivot gimbal point located distance <code>L_lever</code> above the nozzle exit plane. The effective clearance radius is: <code>R_sweep = R_nozzle + L_lever &times; sin(&theta;_TVC)</code>.
             </li>
@@ -181,7 +179,7 @@ export function BaseLayoutView({
               cy={centerPx}
               r={(layout.allowable_diameter_m * 0.5) * pxPerM}
               fill="none"
-              stroke="#38bdf8"
+              stroke={PALETTE.sky400}
               strokeDasharray="4 3"
               strokeWidth="1.2"
               strokeOpacity="0.8"
@@ -193,8 +191,8 @@ export function BaseLayoutView({
             cx={centerPx}
             cy={centerPx}
             r={(stageDiameterM * 0.5) * pxPerM}
-            fill="#0f172a"
-            stroke={layout && !layout.fits ? "#ef4444" : "#94a3b8"}
+            fill={PALETTE.slate900}
+            stroke={layout && !layout.fits ? PALETTE.red500 : PALETTE.slate400}
             strokeWidth="2"
           />
           {layout && (
@@ -203,14 +201,14 @@ export function BaseLayoutView({
               cy={centerPx}
               r={(layout.usable_diameter_m * 0.5) * pxPerM}
               fill="none"
-              stroke="#475569"
+              stroke={PALETTE.slate600}
               strokeDasharray="4 3"
               strokeWidth="1"
             />
           )}
 
-          <line x1={centerPx} y1="12" x2={centerPx} y2={viewSize - 12} stroke="#1e293b" strokeWidth="0.8" />
-          <line x1="12" y1={centerPx} x2={viewSize - 12} y2={centerPx} stroke="#1e293b" strokeWidth="0.8" />
+          <line x1={centerPx} y1="12" x2={centerPx} y2={viewSize - 12} stroke={PALETTE.slate800} strokeWidth="0.8" />
+          <line x1="12" y1={centerPx} x2={viewSize - 12} y2={centerPx} stroke={PALETTE.slate800} strokeWidth="0.8" />
 
           {layout &&
             layout.placements.map((eng: PlacedEngineCircle) => {
@@ -233,7 +231,7 @@ export function BaseLayoutView({
                       cy={ey}
                       r={footprintR}
                       fill="none"
-                      stroke={hasClash ? "#ef4444" : "#f59e0b"}
+                      stroke={hasClash ? PALETTE.red500 : PALETTE.amber500}
                       strokeOpacity="0.45"
                       strokeDasharray="2 2"
                       strokeWidth="1"
@@ -244,9 +242,9 @@ export function BaseLayoutView({
                       cx={ex}
                       cy={ey}
                       r={gimbalR}
-                      fill={hasClash ? "#ef4444" : "#38bdf8"}
+                      fill={hasClash ? PALETTE.red500 : PALETTE.sky400}
                       fillOpacity="0.12"
-                      stroke={hasClash ? "#ef4444" : "#38bdf8"}
+                      stroke={hasClash ? PALETTE.red500 : PALETTE.sky400}
                       strokeOpacity="0.65"
                       strokeWidth="1"
                     />
@@ -255,12 +253,12 @@ export function BaseLayoutView({
                     cx={ex}
                     cy={ey}
                     r={nozzleR}
-                    fill={!eng.enabled ? "#1e293b" : hasClash ? "#991b1b" : "#334155"}
+                    fill={!eng.enabled ? PALETTE.slate800 : hasClash ? PALETTE.red800 : PALETTE.slate700}
                     fillOpacity={!eng.enabled ? 0.45 : 0.9}
-                    stroke={!eng.enabled ? "#475569" : hasClash ? "#f87171" : "#e2e8f0"}
+                    stroke={!eng.enabled ? PALETTE.slate600 : hasClash ? PALETTE.red400 : PALETTE.slate200}
                     strokeWidth="1.2"
                   />
-                  <text x={ex} y={ey + 3.5} textAnchor="middle" fill="#f8fafc" fontSize="12" fontFamily="monospace">
+                  <text x={ex} y={ey + 3.5} textAnchor="middle" fill={PALETTE.slate50} fontSize="12" fontFamily="monospace">
                     {eng.index + 1}
                   </text>
                 </g>
@@ -298,7 +296,7 @@ export function BaseLayoutView({
 
       {onUpdateConstraints && (
         <div className="grid grid-cols-2 gap-2 border-t border-slate-800 bg-slate-950/60 px-3 py-2 text-xs">
-          <label className="text-slate-300" title="Thrust Vector Control maximum gimbal angle sweep per engine.">
+          <label className="text-slate-300" title={TOOLTIP_REGISTRY["base_layout.tvc_angle"]}>
             TVC Angle (deg)
             <input
               id="base_layout.tvc_angle"
@@ -314,7 +312,7 @@ export function BaseLayoutView({
               className="input-field mt-1 block w-full font-mono"
             />
           </label>
-          <label className="text-slate-300" title="Exclusion clearance margin maintained between adjacent swept nozzles.">
+          <label className="text-slate-300" title={TOOLTIP_REGISTRY["base_layout.no_touch_margin"]}>
             No-Touch ({unitLabel("small_length", unitSystem)})
             <input
               id="base_layout.no_touch_margin"
@@ -331,7 +329,7 @@ export function BaseLayoutView({
               className="input-field mt-1 block w-full font-mono"
             />
           </label>
-          <label className="text-slate-300" title="Radial gap between outermost swept nozzle ring and inner thrust skirt wall.">
+          <label className="text-slate-300" title={TOOLTIP_REGISTRY["base_layout.skirt_clearance"]}>
             Skirt Clr ({unitLabel("small_length", unitSystem)})
             <input
               id="base_layout.skirt_clearance"
@@ -348,7 +346,7 @@ export function BaseLayoutView({
               className="input-field mt-1 block w-full font-mono"
             />
           </label>
-          <label className="text-slate-300" title="Structural thickness subtracted on each side of the outer stage skirt.">
+          <label className="text-slate-300" title={TOOLTIP_REGISTRY["base_layout.skirt_wall"]}>
             Skirt Wall ({unitLabel("small_length", unitSystem)})
             <input
               id="base_layout.skirt_wall"

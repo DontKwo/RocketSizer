@@ -23,6 +23,7 @@ import { StageCommonalityControl } from "../components/inputs/StageCommonalityCo
 import { ConstraintOverridePanel } from "../components/inputs/ConstraintOverridePanel";
 import { RecoveryOptimizerPanel } from "../components/inputs/RecoveryOptimizerPanel";
 import { AdvancedStageConstraintsPanel } from "../components/inputs/AdvancedStageConstraintsPanel";
+import { TOOLTIP_REGISTRY } from "../config/tooltipRegistry";
 import { AdvancedDefaultsPanel } from "../components/inputs/AdvancedDefaultsPanel";
 import { FeasibilityBadge } from "../components/common/FeasibilityBadge";
 import type { OrbitRegimeGuideEntry } from "../config/formatters";
@@ -462,7 +463,7 @@ export function OptimizationSearchView({
   const activeTotalFeasible = ARCH_DEFS.reduce((acc, d) => acc + (archResults[d.key]?.response?.feasible_count ?? 0), 0);
 
   return (
-    <div className="mx-auto max-w-[1640px] px-4 py-5 grid grid-cols-1 gap-6 lg:grid-cols-[24rem_1fr]">
+    <div className="mx-auto max-w-page-lg px-4 py-5 grid grid-cols-1 gap-6 lg:grid-cols-sidebar">
       {/* Left Column: Spacious Direct Mission & Vehicle Inputs */}
       <aside className="space-y-5">
         {/* Card 1: Payload & Vehicle Envelope */}
@@ -487,12 +488,12 @@ export function OptimizationSearchView({
           </div>
 
           <div className="grid grid-cols-2 gap-4">
-            <label className="text-xs text-slate-300" title="Target payload mass delivered into the specified orbit injection conditions.">
+            <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["opt.payload_mass"]}>
               Payload Mass ({mUnit})
               <input
                 id="opt.payload_mass"
                 type="number"
-                title="Target payload mass delivered into the specified orbit injection conditions."
+                title={TOOLTIP_REGISTRY["opt.payload_mass"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Math.round(convertFromSi(config.payload_mass_kg, "mass", unitSystem))}
                 onChange={(e) =>
@@ -504,13 +505,13 @@ export function OptimizationSearchView({
                 className="input-dark mt-1.5"
               />
             </label>
-            <label className="text-xs text-slate-300" title="Outer cylindrical diameter of the rocket first stage core and propellant tanks, determining aerodynamic drag, fineness ratio, and engine base packaging area.">
+            <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["opt.core_diameter"]}>
               Core Diameter ({lenUnit})
-              <input
+              <input // noqa: 34
                 id="opt.core_diameter"
                 type="number"
                 step="0.2"
-                title="Outer cylindrical diameter of the rocket first stage core and propellant tanks, determining aerodynamic drag, fineness ratio, and engine base packaging area."
+                title={TOOLTIP_REGISTRY["opt.core_diameter"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Number(convertFromSi(config.core_diameter_m, "length", unitSystem).toFixed(2))}
                 onChange={(e) =>
@@ -522,13 +523,13 @@ export function OptimizationSearchView({
                 className="input-dark mt-1.5"
               />
             </label>
-            <label className="text-xs text-slate-300" title="Usable diameter of the spacecraft envelope inside the payload fairing shell.">
+            <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["opt.payload_dia"]}>
               Payload Dia ({lenUnit})
-              <input
+              <input // noqa: 34
                 id="opt.payload_dia"
                 type="number"
                 step="0.2"
-                title="Usable diameter of the spacecraft envelope inside the payload fairing shell."
+                title={TOOLTIP_REGISTRY["opt.payload_dia"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Number(convertFromSi(config.payload_diameter_m, "length", unitSystem).toFixed(2))}
                 onChange={(e) =>
@@ -540,13 +541,13 @@ export function OptimizationSearchView({
                 className="input-dark mt-1.5"
               />
             </label>
-            <label className="text-xs text-slate-300" title="Length of the payload cylindrical envelope section enclosed by the fairing.">
+            <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["opt.payload_len"]}>
               Payload Len ({lenUnit})
-              <input
+              <input // noqa: 34
                 id="opt.payload_len"
                 type="number"
                 step="0.5"
-                title="Length of the payload cylindrical envelope section enclosed by the fairing."
+                title={TOOLTIP_REGISTRY["opt.payload_len"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Number(convertFromSi(config.payload_length_m, "length", unitSystem).toFixed(2))}
                 onChange={(e) =>
@@ -584,13 +585,13 @@ export function OptimizationSearchView({
           </div>
 
           <div className="grid grid-cols-2 gap-4">
-            <label className="text-xs text-slate-300" title="Perigee altitude: Altitude of closest approach to Earth's surface. Must exceed ~160 km to avoid immediate atmospheric entry.">
+            <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["opt.perigee_alt"]}>
               Perigee Alt ({altUnit})
               <input
                 id="opt.perigee_alt"
                 type="number"
                 step="10"
-                title="Perigee altitude: Altitude of closest approach to Earth's surface. Must exceed ~160 km to avoid immediate atmospheric entry."
+                title={TOOLTIP_REGISTRY["opt.perigee_alt"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Math.round(convertFromSi(perigeeM, "altitude", unitSystem))}
                 onChange={(e) => {
@@ -600,13 +601,13 @@ export function OptimizationSearchView({
                 className="input-dark mt-1.5"
               />
             </label>
-            <label className="text-xs text-slate-300" title="Apogee altitude: Farthest orbital point from Earth's surface. Higher apogees require greater orbital injection energy and stage delta-V.">
+            <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["opt.apogee_alt"]}>
               Apogee Alt ({altUnit})
               <input
                 id="opt.apogee_alt"
                 type="number"
                 step="10"
-                title="Apogee altitude: Farthest orbital point from Earth's surface. Higher apogees require greater orbital injection energy and stage delta-V."
+                title={TOOLTIP_REGISTRY["opt.apogee_alt"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Math.round(convertFromSi(apogeeM, "altitude", unitSystem))}
                 onChange={(e) => {
@@ -629,30 +630,30 @@ export function OptimizationSearchView({
           </div>
 
           <div className="grid grid-cols-2 gap-3">
-            <label className="text-xs text-slate-300" title="Orbital eccentricity: 0.0 is circular, 0 < e < 1 is elliptical (e.g. standard GTO ~0.72). Computed automatically from perigee and apogee radii.">
+            <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["opt.eccentricity"]}>
               Eccentricity
-              <input
+              <input // noqa: 34
                 id="opt.eccentricity"
                 type="number"
                 step="0.005"
                 min="0"
                 max="0.92"
-                title="Orbital eccentricity: 0.0 is circular, 0 < e < 1 is elliptical (e.g. standard GTO ~0.72). Computed automatically from perigee and apogee radii."
+                title={TOOLTIP_REGISTRY["opt.eccentricity"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Number(eccentricityVal.toFixed(4))}
                 onChange={(e) => updateEccentricity(Number(e.target.value))}
                 className="input-dark mt-1.5"
               />
             </label>
-            <label className="text-xs text-slate-300" title="Orbital plane tilt relative to the equator. Inclinations lower than the launch latitude require expensive dogleg plane-change burns.">
+            <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["opt.inclination"]}>
               Inclination (deg)
-              <input
+              <input // noqa: 34
                 id="opt.inclination"
                 type="number"
                 step="0.5"
                 min="0"
                 max="180"
-                title="Orbital plane tilt relative to the equator. Inclinations lower than the launch latitude require expensive dogleg plane-change burns."
+                title={TOOLTIP_REGISTRY["opt.inclination"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={config.orbit.inclination_deg}
                 onChange={(e) =>
@@ -664,15 +665,15 @@ export function OptimizationSearchView({
                 className="input-dark mt-1.5"
               />
             </label>
-            <label className="text-xs text-slate-300" title="Geographic latitude of launch site (e.g. 28.5 deg Cape Canaveral). Eastward launches capture Earth's surface rotational velocity (up to 465 m/s at equator).">
+            <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["opt.launch_lat"]}>
               Site Lat (deg)
-              <input
+              <input // noqa: 34
                 id="opt.launch_lat"
                 type="number"
                 step="0.5"
                 min="-85"
                 max="85"
-                title="Geographic latitude of launch site (e.g. 28.5 deg Cape Canaveral). Eastward launches capture Earth's surface rotational velocity (up to 465 m/s at equator)."
+                title={TOOLTIP_REGISTRY["opt.launch_lat"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={config.orbit.launch_latitude_deg}
                 onChange={(e) =>
@@ -689,7 +690,7 @@ export function OptimizationSearchView({
               title="Extra velocity budget reserve applied on top of orbital energy and ascent losses (default 2.5%)."
             >
               Delta-V Margin (%)
-              <input
+              <input // noqa: 34
                 id="opt.dv_margin_pct"
                 type="number"
                 step="0.5"
@@ -760,6 +761,7 @@ export function OptimizationSearchView({
               ].map((snap) => (
                 <button
                   key={snap.label}
+                  data-testid="opt.objective_snap"
                   type="button"
                   title={`Set optimization objective weight to ${100 - snap.pct}% Min GLOW and ${snap.pct}% Min Cost.`}
                   onClick={() => handleBalanceChange(snap.pct)}
@@ -819,6 +821,7 @@ export function OptimizationSearchView({
                   }`}
                 >
                   <input
+                    data-testid="opt.arch_toggle"
                     type="checkbox"
                     checked={enabledArchs[def.key]}
                     onChange={(e) =>
@@ -833,10 +836,7 @@ export function OptimizationSearchView({
           </div>
 
           <details className="rounded-lg border border-slate-700 bg-slate-950/60 p-3">
-            <summary
-              title="Customize delta-V override, structural/T/W0 limits, and stage mass fraction defaults."
-              className="cursor-pointer text-sm font-semibold text-slate-100 hover:text-white"
-            >
+            <summary title={TOOLTIP_REGISTRY["opt.constraints_summary"]} className="cursor-pointer text-sm font-semibold text-slate-100 hover:text-white">
               Constraints &amp; Delta-V Override
             </summary>
             <div className="mt-3 space-y-4">
@@ -847,16 +847,11 @@ export function OptimizationSearchView({
                   type="number"
                   placeholder="Auto from orbit"
                   onWheel={(e) => e.currentTarget.blur()}
-                  value={
-                    config.required_delta_v_m_s != null
-                      ? Math.round(convertFromSi(config.required_delta_v_m_s, "velocity", unitSystem))
-                      : ""
-                  }
+                  value={config.required_delta_v_m_s !== null && config.required_delta_v_m_s !== undefined ? Math.round(convertFromSi(config.required_delta_v_m_s, "velocity", unitSystem)) : ""}
                   onChange={(e) =>
                     onChangeConfig({
                       ...config,
-                      required_delta_v_m_s:
-                        e.target.value === "" ? null : convertToSi(Number(e.target.value), "velocity", unitSystem),
+                      required_delta_v_m_s: e.target.value === "" ? null : convertToSi(Number(e.target.value), "velocity", unitSystem),
                     })
                   }
                   className="input-dark mt-1"
@@ -873,10 +868,7 @@ export function OptimizationSearchView({
           </details>
 
           <details className="rounded-lg border border-slate-700 bg-slate-950/60 p-3">
-            <summary
-              title="Restrict individual stages (Stage 1, Stage 2, Stage 3, Boosters) to specific engines, propellants, or cycles."
-              className="cursor-pointer text-sm font-semibold text-slate-100 hover:text-white"
-            >
+            <summary title={TOOLTIP_REGISTRY["opt.stage_filters_summary"]} className="cursor-pointer text-sm font-semibold text-slate-100 hover:text-white">
               Per-Stage Engine &amp; Fuel Filters
             </summary>
             <div className="mt-3">
@@ -890,7 +882,7 @@ export function OptimizationSearchView({
 
           <details className="rounded-lg border border-slate-700 bg-slate-950/60 p-3">
             <summary
-              title="Adjust underlying trajectory losses, structural safety factors, packing clearances, and cost rates."
+              title={TOOLTIP_REGISTRY["opt.advanced_defaults_summary"]}
               className="cursor-pointer text-sm font-semibold text-slate-100 hover:text-white"
             >
               Advanced Physics, Packing &amp; Cost Defaults
@@ -1037,7 +1029,7 @@ export function OptimizationSearchView({
                         </div>
                         <div
                           className="rounded-lg border border-slate-800 bg-slate-950/75 p-2.5"
-                          title="Liftoff Thrust-to-Weight (T/W0) and Payload Mass Fraction (Payload / GLOW %). Liftoff T/W0 must exceed 1.15 to clear launch pad safely."
+                          title="Liftoff Thrust-to-Weight (T/W0) and Payload Mass Fraction (Payload / GLOW %). Liftoff T/W0 must exceed 1.15 to lift off from the launch pad safely."
                         >
                           <div className="text-xs text-slate-400">T/W0 | PL %</div>
                           <div className="mt-0.5 font-mono text-sm font-semibold text-amber-300">
@@ -1070,6 +1062,7 @@ export function OptimizationSearchView({
 
                       <div className="flex items-center gap-2 pt-1">
                         <button
+                          data-testid="opt.view_blueprint_btn"
                           type="button"
                           title={`Open technical blueprint, stage mass breakdowns, and engineering telemetry for ${def.title} below.`}
                           onClick={() => setSelectedArchKey(def.key)}
@@ -1082,6 +1075,7 @@ export function OptimizationSearchView({
                           {isSelected ? "Active Blueprint" : "View Blueprint & Breakdown"}
                         </button>
                         <button
+                          data-testid="opt.customize_arch_btn"
                           type="button"
                           title={`Load this ${def.title} candidate into Single Config Evaluator for fine-tuning and trajectory simulation.`}
                           onClick={() => onOpenInSingleConfig(archMatCfg, best)}
@@ -1160,6 +1154,7 @@ export function OptimizationSearchView({
                   </button>
                 </div>
                 <button
+                  id="opt.open_single_config"
                   type="button"
                   title="Open this winning configuration in Single Config Evaluator for full editing and trajectory sim."
                   onClick={() => onOpenInSingleConfig(activeMaterializedConfig, activeWinner)}
@@ -1300,6 +1295,7 @@ export function OptimizationSearchView({
                               </td>
                               <td className="px-3 py-2 font-sans">
                                 <button
+                                  data-testid="opt.customize_alt_btn"
                                   type="button"
                                   title={`Open ${item.res.config_label} in Single Config Evaluator.`}
                                   onClick={() => onOpenInSingleConfig(rowCfg, item.res)}

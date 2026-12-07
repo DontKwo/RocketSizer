@@ -22,7 +22,9 @@ function toRocket(u, v) {
   const ang = (42 * Math.PI) / 180;
   const dx = u - 0.5;
   const dy = 0.5 - v;
-  return [dx * Math.cos(ang) - dy * Math.sin(ang), dx * Math.sin(ang) + dy * Math.cos(ang)];
+  const rotX = dx * Math.cos(ang) - dy * Math.sin(ang);
+  const rotY = dx * Math.sin(ang) + dy * Math.cos(ang);
+  return [rotX, rotY];
 }
 
 function shade(u, v) {
@@ -89,12 +91,12 @@ function render(size) {
           r += cr * ca; g += cg * ca; b += cb * ca; a += ca;
         }
       }
-      const o = (j * size + i) * 4;
-      const n = ss * ss;
-      px[o] = a ? Math.round(r / a) : 0;
-      px[o + 1] = a ? Math.round(g / a) : 0;
-      px[o + 2] = a ? Math.round(b / a) : 0;
-      px[o + 3] = Math.round((a / n) * 255);
+      const offset = (j * size + i) * 4;
+      const sampleCount = ss * ss;
+      px[offset] = a ? Math.round(r / a) : 0;
+      px[offset + 1] = a ? Math.round(g / a) : 0;
+      px[offset + 2] = a ? Math.round(b / a) : 0;
+      px[offset + 3] = Math.round((a / sampleCount) * 255);
     }
   }
   return px;

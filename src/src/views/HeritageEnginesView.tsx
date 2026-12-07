@@ -1,3 +1,4 @@
+import { TOOLTIP_REGISTRY } from "../config/tooltipRegistry";
 import React, { useEffect, useMemo, useState } from "react";
 import { formatEngineCycle, formatPropellant } from "../config/formatters";
 import { convertFromSi, convertToSi, unitLabel, type UnitSystem } from "../config/units";
@@ -492,7 +493,7 @@ export function HeritageEnginesView({
           </p>
           <div className="grid grid-cols-3 gap-2">
             <div>
-              <label className="text-xs text-slate-300" title="Proven liquid heritage engine used as the cycle and propellant baseline.">
+              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["heritage_engines.rubber_ref_label"]}>
                 Baseline Engine
               </label>
               <select
@@ -510,7 +511,7 @@ export function HeritageEnginesView({
               </select>
             </div>
             <div>
-              <label className="text-xs text-slate-300" title="Target vacuum thrust for the scaled engine.">
+              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["heritage_engines.rubber_thrust_label"]}>
                 Vac Thrust ({unitLabel("force", unitSystem)})
               </label>
               <input
@@ -526,7 +527,7 @@ export function HeritageEnginesView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title="Target main combustion chamber pressure.">
+              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["heritage_engines.rubber_pc_label"]}>
                 Pc ({unitLabel("pressure", unitSystem)})
               </label>
               <input
@@ -634,6 +635,7 @@ export function HeritageEnginesView({
             <span className="inline-flex items-center gap-1 rounded-md bg-slate-800 border border-slate-700 px-2 py-0.5 text-xs text-slate-200">
               Query: &quot;{searchQuery}&quot;
               <button
+                id="heritage_engines.remove_query_chip"
                 type="button"
                 onClick={() => setSearchQuery("")}
                 title="Remove search query"
@@ -650,6 +652,7 @@ export function HeritageEnginesView({
             >
               Mfg: {m}
               <button
+                data-testid="heritage_engines.remove_manufacturer_chip"
                 type="button"
                 onClick={() => toggleFilter(selectedManufacturers, setSelectedManufacturers, m)}
                 title={`Remove ${m} filter`}
@@ -666,6 +669,7 @@ export function HeritageEnginesView({
             >
               Prop: {formatPropellant(p)}
               <button
+                data-testid="heritage_engines.remove_propellant_chip"
                 type="button"
                 onClick={() => toggleFilter(selectedPropellants, setSelectedPropellants, p)}
                 title="Remove propellant filter"
@@ -682,6 +686,7 @@ export function HeritageEnginesView({
             >
               Cycle: {formatEngineCycle(c)}
               <button
+                data-testid="heritage_engines.remove_cycle_chip"
                 type="button"
                 onClick={() => toggleFilter(selectedCycles, setSelectedCycles, c)}
                 title="Remove cycle filter"
@@ -698,6 +703,7 @@ export function HeritageEnginesView({
             >
               Type: {pt}
               <button
+                data-testid="heritage_engines.remove_propulsion_chip"
                 type="button"
                 onClick={() => toggleFilter(selectedPropulsionTypes, setSelectedPropulsionTypes, pt)}
                 title="Remove propulsion type filter"
@@ -711,6 +717,7 @@ export function HeritageEnginesView({
             <span className="inline-flex items-center gap-1 rounded-md bg-cyan-950 border border-cyan-700/60 px-2 py-0.5 text-xs text-cyan-200">
               Thrust: {minThrustKn || "0"} - {maxThrustKn || "∞"} kN
               <button
+                id="heritage_engines.remove_thrust_chip"
                 type="button"
                 onClick={() => {
                   setMinThrustKn("");
@@ -727,6 +734,7 @@ export function HeritageEnginesView({
             <span className="inline-flex items-center gap-1 rounded-md bg-indigo-950 border border-indigo-700/60 px-2 py-0.5 text-xs text-indigo-200">
               Isp: {minIspVac || "0"} - {maxIspVac || "∞"} s
               <button
+                id="heritage_engines.remove_isp_chip"
                 type="button"
                 onClick={() => {
                   setMinIspVac("");
@@ -787,6 +795,8 @@ export function HeritageEnginesView({
               </span>
               <div className="grid grid-cols-2 gap-1.5">
                 <input
+                  id="heritage_engines.thrust_min"
+                  onWheel={(e) => e.currentTarget.blur()}
                   type="number"
                   min={0}
                   value={minThrustKn}
@@ -796,6 +806,8 @@ export function HeritageEnginesView({
                   className="input-field w-full text-xs"
                 />
                 <input
+                  id="heritage_engines.thrust_max"
+                  onWheel={(e) => e.currentTarget.blur()}
                   type="number"
                   min={0}
                   value={maxThrustKn}
@@ -812,6 +824,7 @@ export function HeritageEnginesView({
                   { label: ">1000 kN", min: "1000", max: "" },
                 ].map((bracket) => (
                   <button
+                    data-testid="heritage_engines.thrust_bracket"
                     key={bracket.label}
                     type="button"
                     onClick={() => {
@@ -834,6 +847,8 @@ export function HeritageEnginesView({
               </span>
               <div className="grid grid-cols-2 gap-1.5">
                 <input
+                  id="heritage_engines.isp_min"
+                  onWheel={(e) => e.currentTarget.blur()}
                   type="number"
                   min={100}
                   max={600}
@@ -844,6 +859,8 @@ export function HeritageEnginesView({
                   className="input-field w-full text-xs"
                 />
                 <input
+                  id="heritage_engines.isp_max"
+                  onWheel={(e) => e.currentTarget.blur()}
                   type="number"
                   min={100}
                   max={600}
@@ -864,6 +881,7 @@ export function HeritageEnginesView({
                 </span>
                 {selectedManufacturers.length > 0 && (
                   <button
+                    id="heritage_engines.clear_manufacturers"
                     type="button"
                     onClick={() => setSelectedManufacturers([])}
                     title="Clear selected manufacturers"
@@ -874,6 +892,7 @@ export function HeritageEnginesView({
                 )}
               </div>
               <input
+                id="heritage_engines.manufacturer_search"
                 type="text"
                 value={manufSearch}
                 onChange={(e) => setManufSearch(e.target.value)}
@@ -892,6 +911,7 @@ export function HeritageEnginesView({
                       >
                         <div className="flex items-center gap-2 min-w-0">
                           <input
+                            data-testid="heritage_engines.manufacturer_checkbox"
                             type="checkbox"
                             checked={isChecked}
                             onChange={() =>
@@ -916,6 +936,7 @@ export function HeritageEnginesView({
                 </span>
                 {selectedPropellants.length > 0 && (
                   <button
+                    id="heritage_engines.clear_propellants"
                     type="button"
                     onClick={() => setSelectedPropellants([])}
                     title="Clear selected propellants"
@@ -935,6 +956,7 @@ export function HeritageEnginesView({
                     >
                       <div className="flex items-center gap-2 min-w-0">
                         <input
+                          data-testid="heritage_engines.propellant_filter"
                           type="checkbox"
                           checked={isChecked}
                           onChange={() =>
@@ -959,6 +981,7 @@ export function HeritageEnginesView({
                 </span>
                 {selectedCycles.length > 0 && (
                   <button
+                    id="heritage_engines.clear_cycles"
                     type="button"
                     onClick={() => setSelectedCycles([])}
                     title="Clear selected engine cycles"
@@ -978,6 +1001,7 @@ export function HeritageEnginesView({
                     >
                       <div className="flex items-center gap-2 min-w-0">
                         <input
+                          data-testid="heritage_engines.cycle_filter"
                           type="checkbox"
                           checked={isChecked}
                           onChange={() =>
@@ -1000,6 +1024,7 @@ export function HeritageEnginesView({
                 <span className="text-xs font-semibold text-slate-200">Propulsion Type</span>
                 {selectedPropulsionTypes.length > 0 && (
                   <button
+                    id="heritage_engines.clear_propulsion"
                     type="button"
                     onClick={() => setSelectedPropulsionTypes([])}
                     title="Clear selected propulsion types"
@@ -1019,6 +1044,7 @@ export function HeritageEnginesView({
                     >
                       <div className="flex items-center gap-2 min-w-0">
                         <input
+                          data-testid="heritage_engines.propulsion_checkbox"
                           type="checkbox"
                           checked={isChecked}
                           onChange={() =>

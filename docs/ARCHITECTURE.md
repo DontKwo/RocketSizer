@@ -17,19 +17,19 @@ This document defines the complete architecture, mathematical models, data schem
 RocketSizer is an aerospace engineering workstation for rapid launch vehicle architecture evaluation, parametric trade studies, and heritage rocket/engine intelligence.
 
 ### 1.1 Core Capabilities
-- **Hybrid Sizing Engine**: Explores discrete engine combinations, booster stages, and propellant types via combinatorial search, while offering an interactive manual sandbox where every parameter can be modified with real-time recalculation.
-- **Flight Event Milestones**: Models fairing jettison during upper stage ascent (splitting the stage into pre- and post-jettison mass steps), Max-Q throttle reduction for aerodynamic load relief, and continuous throttle-down or sequential engine shutdown to clamp acceleration at the G-limit.
-- **Multi-Mode Booster Reusability**: Dedicated recovery profiles for Expendable, Downrange Landing (ASDS / drone ship), Return-To-Launch-Site (RTLS), and Parachute/Mid-Air Catch with physics-based propellant allocations and structural penalties (landing legs, grid fins, thermal protection).
-- **Physics-Based Tank Structural Mechanics**: Pressure vessel hoop stress and compressive buckling models paired with material presets (Al-Li 2195, Carbon Fiber Composite, 304L Stainless Steel) and square-cube diameter scaling, plus autogenous versus helium COPV pressurization mass.
-- **Rubber Engine Scaler & Custom Propulsion**: Supports off-the-shelf heritage engines from the catalog as well as user-defined custom or parametrically scaled ("rubber") engines with cycle-specific thrust-to-weight and diameter scaling laws.
-- **Parametric Fairing & Aerodynamic Drag**: Generates Von Kármán, ogive, or biconic fairing geometry from payload dimensions, computes acoustic blanket and dynamic clearance envelopes, calculates composite sandwich areal mass, and determines supersonic wave drag coefficient $C_{D,0}$ from nose fineness ratio.
-- **Staging Separation & Cryogenic Options**: Selectable staging mechanics (cold pneumatic pushers with ullage settling burns versus hot-staging vented interstage ring with thermal blast shield) and propellant state toggles (standard boiling point versus deeply subcooled/densified cryogenics with boil-off coast loss modeling).
-- **Cost Estimation & Multi-Objective Optimization**: Parametric cost modeling for development (DDT&E), flight hardware manufacturing (TFU), launch operations, propellants, and reusable refurbishment. Optimization can target minimum GLOW, minimum recurring launch cost, or a weighted multi-objective balance with hard user caps on mass, cost, or physical dimensions.
-- **Comprehensive Heritage Database**: Filterable, sortable catalog of worldwide launch vehicles and rocket engines with over 50 specifications per vehicle and 45 specifications per engine.
-- **Data Provenance Inspector**: Side drawer displaying verified primary sources (AIAA papers, NASA SP monographs, flight manuals, manufacturer guides) or step-by-step mathematical derivations for every data cell.
-- **Geometric Engine Packaging & Clearance**: 2D circle-packing solver evaluating thrust structure layout, TVC gimbal clearance cones, nozzle no-touch margins, and skirt offsets with an interactive visual base layout diagram.
-- **Dynamic Multi-Vehicle Scale Lineup**: Calibrated SVG visualizer rendering sized designs alongside historical and modern launch vehicles on a shared ground plane with dimension callouts.
-- **Trade Study & Sensitivity Studio**: Automated sweeps across payload mass, delta-V split, structural mass fractions, and engine counts with multi-format export (PNG, SVG, CSV, Markdown, PDF).
+- Hybrid Sizing Engine: Explores discrete engine combinations, booster stages, and propellant types via combinatorial search, while offering an interactive manual sandbox where every parameter can be modified with real-time recalculation.
+- Flight Event Milestones: Models fairing jettison during upper stage ascent (splitting the stage into pre- and post-jettison mass steps), Max-Q throttle reduction for aerodynamic load relief, and continuous throttle-down or sequential engine shutdown to clamp acceleration at the G-limit.
+- Multi-Mode Booster Reusability: Dedicated recovery profiles for Expendable, Downrange Landing (ASDS / drone ship), Return-To-Launch-Site (RTLS), and Parachute/Mid-Air Catch with physics-based propellant allocations and structural penalties (landing legs, grid fins, thermal protection).
+- Physics-Based Tank Structural Mechanics: Pressure vessel hoop stress and compressive buckling models paired with material presets (Al-Li 2195, Carbon Fiber Composite, 304L Stainless Steel) and square-cube diameter scaling, plus autogenous versus helium COPV pressurization mass.
+- Rubber Engine Scaler & Custom Propulsion: Supports off-the-shelf heritage engines from the catalog as well as user-defined custom or parametrically scaled ("rubber") engines with cycle-specific thrust-to-weight and diameter scaling laws.
+- Parametric Fairing & Aerodynamic Drag: Generates Von Kármán, ogive, or biconic fairing geometry from payload dimensions, computes acoustic blanket and dynamic clearance envelopes, calculates composite sandwich areal mass, and determines supersonic wave drag coefficient $C_{D,0}$ from nose fineness ratio.
+- Staging Separation & Cryogenic Options: Selectable staging mechanics (cold pneumatic pushers with ullage settling burns versus hot-staging vented interstage ring with thermal blast shield) and propellant state toggles (standard boiling point versus deeply subcooled/densified cryogenics with boil-off coast loss modeling).
+- Cost Estimation & Multi-Objective Optimization: Parametric cost modeling for development (DDT&E), flight hardware manufacturing (TFU), launch operations, propellants, and reusable refurbishment. Optimization can target minimum GLOW, minimum recurring launch cost, or a weighted multi-objective balance with hard user caps on mass, cost, or physical dimensions.
+- Comprehensive Heritage Database: Filterable, sortable catalog of worldwide launch vehicles and rocket engines with over 50 specifications per vehicle and 45 specifications per engine.
+- Data Provenance Inspector: Side drawer displaying verified primary sources (AIAA papers, NASA SP monographs, flight manuals, manufacturer guides) or step-by-step mathematical derivations for every data cell.
+- Geometric Engine Packaging & Clearance: 2D circle-packing solver evaluating thrust structure layout, TVC gimbal clearance cones, nozzle no-touch margins, and skirt offsets with an interactive visual base layout diagram.
+- Dynamic Multi-Vehicle Scale Lineup: Calibrated SVG visualizer rendering sized designs alongside historical and modern launch vehicles on a shared ground plane with dimension callouts.
+- Trade Study & Sensitivity Studio: Automated sweeps across payload mass, delta-V split, structural mass fractions, and engine counts with multi-format export (PNG, SVG, CSV, Markdown, PDF).
 
 ### 1.2 Non-Goals
 - Full 3D finite-element structural analysis or internal rib/stringer sizing.
@@ -277,12 +277,12 @@ Empirical gravity turn curvature loss:
 $$\Delta V_{\text{steering}} = v_{\text{orbit}} \cdot \left(1 - \cos(\Delta \theta_{\text{turn}})\right)$$
 
 Standard Mission Presets:
-- **LEO 28.5 deg (Cape Canaveral)**: $\Delta V = 9,250\text{ m/s}$ (30,348 ft/s).
-- **LEO 51.6 deg (ISS)**: $\Delta V = 9,400\text{ m/s}$ (30,840 ft/s).
-- **SSO 98.0 deg (Vandenberg)**: $\Delta V = 9,600\text{ m/s}$ (31,496 ft/s).
-- **GTO (28.5 deg to $185 \times 35,786\text{ km}$)**: $\Delta V = 11,700\text{ m/s}$ (38,386 ft/s).
-- **TLI (Direct Moon Injection)**: $\Delta V = 12,450\text{ m/s}$ (40,846 ft/s).
-- **TMI (Trans-Mars Injection)**: $\Delta V = 12,850\text{ m/s}$ (42,159 ft/s).
+- LEO 28.5 deg (Cape Canaveral): $\Delta V = 9,250\text{ m/s}$ (30,348 ft/s).
+- LEO 51.6 deg (ISS): $\Delta V = 9,400\text{ m/s}$ (30,840 ft/s).
+- SSO 98.0 deg (Vandenberg): $\Delta V = 9,600\text{ m/s}$ (31,496 ft/s).
+- GTO (28.5 deg to $185 \times 35,786\text{ km}$): $\Delta V = 11,700\text{ m/s}$ (38,386 ft/s).
+- TLI (Direct Moon Injection): $\Delta V = 12,450\text{ m/s}$ (40,846 ft/s).
+- TMI (Trans-Mars Injection): $\Delta V = 12,850\text{ m/s}$ (42,159 ft/s).
 
 ### 4.2 Event-Based Ascent Milestones
 RocketSizer decomposes each stage into discrete in-flight flight events:

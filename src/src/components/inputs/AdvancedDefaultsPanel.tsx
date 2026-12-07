@@ -1,4 +1,5 @@
 import React from "react";
+import { TOOLTIP_REGISTRY } from "../../config/tooltipRegistry";
 import { DEFAULT_ADVANCED_MODEL_DEFAULTS } from "../../config/formatters";
 import { convertFromSi, convertToSi, unitLabel, type UnitSystem } from "../../config/units";
 import type { AdvancedModelDefaults, VehicleConfiguration } from "../../types/sizing";
@@ -35,9 +36,10 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
           </p>
         </div>
         <button
+          id="advanced_defaults.reset_btn"
           type="button"
           onClick={() => onChangeConfig({ ...config, advanced_defaults: { ...DEFAULT_ADVANCED_MODEL_DEFAULTS } })}
-          title="Restore all physics, structural, packing, and cost constants to heritage defaults"
+          title={TOOLTIP_REGISTRY["advanced.reset_defaults"]}
           className="btn-secondary text-xs px-2.5 py-1"
         >
           Reset Model Defaults
@@ -47,11 +49,14 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
         <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5 shadow-sm">
           <div className="min-h-[2rem] flex items-center">
-            <label className="text-[11px] font-semibold text-slate-300 leading-tight" title="Tank head ullage gas pressure (Pa -> psi/kPa)">
+            <label className="text-micro font-semibold text-slate-300 leading-tight" title={TOOLTIP_REGISTRY["advanced.ullage_pressure_pa"]}>
               Ullage Pressure ({unitLabel("pressure", unitSystem)})
             </label>
           </div>
           <input
+            id="advanced_defaults.ullage_pressure_pa"
+            aria-label={TOOLTIP_REGISTRY["advanced.ullage_pressure_pa"]}
+            onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()}
             type="number"
             step={1}
             value={Number(convertFromSi(adv.ullage_pressure_pa, "pressure", unitSystem).toFixed(1))}
@@ -63,11 +68,14 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
         </div>
         <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5 shadow-sm">
           <div className="min-h-[2rem] flex items-center">
-            <label className="text-[11px] font-semibold text-slate-300 leading-tight" title="Empty dome volume allowance inside propellant tanks (%)">
+            <label className="text-micro font-semibold text-slate-300 leading-tight" title={TOOLTIP_REGISTRY["advanced.ullage_volume_frac"]}>
               Tank Ullage Volume (%)
             </label>
           </div>
           <input
+            id="advanced_defaults.ullage_volume_frac"
+            aria-label={TOOLTIP_REGISTRY["advanced.ullage_volume_frac"]}
+            onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()}
             type="number"
             step={0.5}
             min={0.5}
@@ -81,11 +89,14 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
         </div>
         <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5 shadow-sm">
           <div className="min-h-[2rem] flex items-center">
-            <label className="text-[11px] font-semibold text-slate-300 leading-tight" title="Yield-to-burst hoop wall thickness safety factor (NASA Std 1.40)">
+            <label className="text-micro font-semibold text-slate-300 leading-tight" title={TOOLTIP_REGISTRY["advanced.burst_safety_factor"]}>
               Burst Safety Factor
             </label>
           </div>
           <input
+            id="advanced_defaults.burst_safety_factor"
+            aria-label={TOOLTIP_REGISTRY["advanced.burst_safety_factor"]}
+            onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()}
             type="number"
             step={0.05}
             min={1.05}
@@ -99,11 +110,14 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
         </div>
         <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5 shadow-sm">
           <div className="min-h-[2rem] flex items-center">
-            <label className="text-[11px] font-semibold text-slate-300 leading-tight" title="NASA SP-8007 cylindrical shell buckling knockdown factor">
+            <label className="text-micro font-semibold text-slate-300 leading-tight" title={TOOLTIP_REGISTRY["advanced.buckling_knockdown_gamma"]}>
               Buckling Knockdown
             </label>
           </div>
           <input
+            id="advanced_defaults.buckling_knockdown_gamma"
+            aria-label={TOOLTIP_REGISTRY["advanced.buckling_knockdown_gamma"]}
+            onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()}
             type="number"
             step={0.02}
             min={0.1}
@@ -117,11 +131,14 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
         </div>
         <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5 shadow-sm">
           <div className="min-h-[2rem] flex items-center">
-            <label className="text-[11px] font-semibold text-slate-300 leading-tight" title="Cold separation coast & propellant settling ullage impulse duration (s)">
+            <label className="text-micro font-semibold text-slate-300 leading-tight" title={TOOLTIP_REGISTRY["advanced.cold_sep_ullage_s"]}>
               Cold Ullage Time (s)
             </label>
           </div>
           <input
+            id="advanced_defaults.cold_sep_ullage_s"
+            aria-label={TOOLTIP_REGISTRY["advanced.cold_sep_ullage_s"]}
+            onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()}
             type="number"
             step={0.5}
             min={0}
@@ -135,11 +152,14 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
         </div>
         <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5 shadow-sm">
           <div className="min-h-[2rem] flex items-center">
-            <label className="text-[11px] font-semibold text-slate-300 leading-tight" title="Pusher/pneumatic interstage hardware mass per separation">
+            <label className="text-micro font-semibold text-slate-300 leading-tight" title={TOOLTIP_REGISTRY["advanced.cold_interstage_mass_kg"]}>
               Cold Interstage ({unitLabel("mass", unitSystem)})
             </label>
           </div>
           <input
+            id="advanced_defaults.cold_interstage_mass_kg"
+            aria-label={TOOLTIP_REGISTRY["advanced.cold_interstage_mass_kg"]}
+            onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()}
             type="number"
             step={10}
             min={0}
@@ -152,11 +172,14 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
         </div>
         <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5 shadow-sm">
           <div className="min-h-[2rem] flex items-center">
-            <label className="text-[11px] font-semibold text-slate-300 leading-tight" title="Vented hot-staging thermal blast ring mass per separation">
+            <label className="text-micro font-semibold text-slate-300 leading-tight" title={TOOLTIP_REGISTRY["advanced.hot_staging_ring_mass_kg"]}>
               Hot-Stage Ring ({unitLabel("mass", unitSystem)})
             </label>
           </div>
           <input
+            id="advanced_defaults.hot_staging_ring_mass_kg"
+            aria-label={TOOLTIP_REGISTRY["advanced.hot_staging_ring_mass_kg"]}
+            onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()}
             type="number"
             step={25}
             min={0}
@@ -169,11 +192,14 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
         </div>
         <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5 shadow-sm">
           <div className="min-h-[2rem] flex items-center">
-            <label className="text-[11px] font-semibold text-slate-300 leading-tight" title="Wright manufacturing learning curve slope per doubling of units (%)">
+            <label className="text-micro font-semibold text-slate-300 leading-tight" title={TOOLTIP_REGISTRY["advanced.learning_rate"]}>
               Learning Curve (%)
             </label>
           </div>
           <input
+            id="advanced_defaults.learning_rate"
+            aria-label={TOOLTIP_REGISTRY["advanced.learning_rate"]}
+            onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()}
             type="number"
             step={1}
             min={65}
@@ -187,11 +213,14 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
         </div>
         <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5 shadow-sm">
           <div className="min-h-[2rem] flex items-center">
-            <label className="text-[11px] font-semibold text-slate-300 leading-tight" title="Base pad campaign operations cost per launch ($M)">
+            <label className="text-micro font-semibold text-slate-300 leading-tight" title={TOOLTIP_REGISTRY["advanced.launch_ops_base_usd"]}>
               Launch Ops Base ($M)
             </label>
           </div>
           <input
+            id="advanced_defaults.launch_ops_base_usd"
+            aria-label={TOOLTIP_REGISTRY["advanced.launch_ops_base_usd"]}
+            onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()}
             type="number"
             step={0.1}
             min={0}
@@ -204,11 +233,14 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
         </div>
         <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5 shadow-sm">
           <div className="min-h-[2rem] flex items-center">
-            <label className="text-[11px] font-semibold text-slate-300 leading-tight" title="Range safety, telemetry, and Eastern/Western Range fee per launch ($M)">
+            <label className="text-micro font-semibold text-slate-300 leading-tight" title={TOOLTIP_REGISTRY["advanced.range_fee_usd"]}>
               Range Fee ($M/flt)
             </label>
           </div>
           <input
+            id="advanced_defaults.range_fee_usd"
+            aria-label={TOOLTIP_REGISTRY["advanced.range_fee_usd"]}
+            onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()}
             type="number"
             step={0.1}
             min={0}
@@ -221,11 +253,14 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
         </div>
         <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5 shadow-sm">
           <div className="min-h-[2rem] flex items-center">
-            <label className="text-[11px] font-semibold text-slate-300 leading-tight" title="Default TVC engine gimbal deflection angle for base packing">
+            <label className="text-micro font-semibold text-slate-300 leading-tight" title={TOOLTIP_REGISTRY["advanced.tvc_angle_deg"]}>
               Packing TVC Angle (deg)
             </label>
           </div>
           <input
+            id="advanced_defaults.tvc_angle_deg"
+            aria-label={TOOLTIP_REGISTRY["advanced.tvc_angle_deg"]}
+            onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()}
             type="number"
             step={0.5}
             min={0}
@@ -239,11 +274,14 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
         </div>
         <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5 shadow-sm">
           <div className="min-h-[2rem] flex items-center">
-            <label className="text-[11px] font-semibold text-slate-300 leading-tight" title="Minimum nozzle-to-nozzle non-contact margin at max gimbal">
+            <label className="text-micro font-semibold text-slate-300 leading-tight" title={TOOLTIP_REGISTRY["advanced.no_touch_margin_m"]}>
               No-Touch Margin ({unitLabel("small_length", unitSystem)})
             </label>
           </div>
           <input
+            id="advanced_defaults.no_touch_margin_m"
+            aria-label={TOOLTIP_REGISTRY["advanced.no_touch_margin_m"]}
+            onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()}
             type="number"
             step={0.25}
             min={0}
@@ -256,11 +294,14 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
         </div>
         <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5 shadow-sm">
           <div className="min-h-[2rem] flex items-center">
-            <label className="text-[11px] font-semibold text-slate-300 leading-tight" title="Radial gap between outer gimballed nozzles and inner boat-tail skirt wall">
+            <label className="text-micro font-semibold text-slate-300 leading-tight" title={TOOLTIP_REGISTRY["advanced.skirt_clearance_m"]}>
               Skirt Clearance ({unitLabel("small_length", unitSystem)})
             </label>
           </div>
           <input
+            id="advanced_defaults.skirt_clearance_m"
+            aria-label={TOOLTIP_REGISTRY["advanced.skirt_clearance_m"]}
+            onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()}
             type="number"
             step={0.25}
             min={0}
@@ -273,11 +314,14 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
         </div>
         <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5 shadow-sm">
           <div className="min-h-[2rem] flex items-center">
-            <label className="text-[11px] font-semibold text-slate-300 leading-tight" title="Structural thrust skirt wall thickness subtracted from core OD">
+            <label className="text-micro font-semibold text-slate-300 leading-tight" title={TOOLTIP_REGISTRY["advanced.skirt_wall_thickness_m"]}>
               Skirt Wall ({unitLabel("small_length", unitSystem)})
             </label>
           </div>
           <input
+            id="advanced_defaults.skirt_wall_thickness_m"
+            aria-label={TOOLTIP_REGISTRY["advanced.skirt_wall_thickness_m"]}
+            onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()}
             type="number"
             step={0.1}
             min={0.1}
@@ -290,21 +334,11 @@ export const AdvancedDefaultsPanel: React.FC<AdvancedDefaultsPanelProps> = ({
         </div>
         <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5 shadow-sm">
           <div className="min-h-[2rem] flex items-center">
-            <label className="text-[11px] font-semibold text-slate-300 leading-tight" title="Ratio of gimbal-pivot-to-exit lever arm vs nozzle exit diameter">
+            <label className="text-micro font-semibold text-slate-300 leading-tight" title={TOOLTIP_REGISTRY["advanced.gimbal_lever_arm_ratio"]}>
               Gimbal Arm Ratio (L/D)
             </label>
           </div>
-          <input
-            type="number"
-            step={0.05}
-            min={0.2}
-            max={2.0}
-            value={Number(adv.gimbal_lever_arm_ratio.toFixed(2))}
-            onChange={(e) =>
-              updateAdv({ gimbal_lever_arm_ratio: Math.max(0.2, Math.min(2.0, Number(e.target.value) || 0.85)) })
-            }
-            className="input-field mt-1.5 w-full font-mono text-xs"
-          />
+          <input id="advanced_defaults.gimbal_lever_arm_ratio" aria-label={TOOLTIP_REGISTRY["advanced.gimbal_lever_arm_ratio"]} onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()} type="number" step={0.05} min={0.2} max={2.0} value={Number(adv.gimbal_lever_arm_ratio.toFixed(2))} onChange={(e) => updateAdv({ gimbal_lever_arm_ratio: Math.max(0.2, Math.min(2.0, Number(e.target.value) || 0.85)) })} className="input-field mt-1.5 w-full font-mono text-xs" />
         </div>
       </div>
     </div>

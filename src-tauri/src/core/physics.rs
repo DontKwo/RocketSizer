@@ -543,9 +543,7 @@ pub fn simulate_full_trajectory(
                 });
             }
 
-            let thrust_core_full_n = (eng.thrust_vac_n
-                - (eng.thrust_vac_n - eng.thrust_sl_n) * p_ratio)
-                * (st.engine_count as f64);
+            let thrust_core_full_n = (eng.thrust_vac_n - (eng.thrust_vac_n - eng.thrust_sl_n) * p_ratio) * (st.engine_count as f64);
 
             let mut throttle = if stage_idx == 0 && (18_000.0..=36_000.0).contains(&q_dyn) && alt < 35_000.0 {
                 config.max_q_throttle_frac.clamp(0.55, 1.0)

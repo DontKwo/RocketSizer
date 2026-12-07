@@ -3,6 +3,7 @@ import { convertFromSi, unitLabel, type UnitSystem } from "../config/units";
 import type { VehicleSizingResult } from "../types/sizing";
 import type { ProvenanceVehicle } from "../types/vehicle";
 import { ScaleLineup } from "../components/visualizers/ScaleLineup";
+import { TOOLTIP_REGISTRY } from "../config/tooltipRegistry";
 
 interface ScaleLineupViewProps {
   activeResult: VehicleSizingResult | null;
@@ -90,19 +91,19 @@ export function ScaleLineupView({
           <h2 className="text-xs font-semibold uppercase tracking-wide text-sky-300">
             Calibrated Multi-Vehicle Scale Comparison
           </h2>
-          <p className="text-[11px] text-slate-400">
+          <p className="text-micro text-slate-400">
             Select heritage launch vehicles across payload classes to compare physical envelopes against your active rocket.
           </p>
         </div>
 
         <div className="flex items-center gap-2">
-          <button id="scale_lineup.auto_match_btn" type="button" onClick={handleAutoMatch} title="Automatically select the closest reference heritage vehicle by GLOW and thrust for visual comparison" className="btn-secondary px-2.5 py-1.5 text-xs">
+          <button id="scale_lineup.auto_match_btn" type="button" onClick={handleAutoMatch} title={TOOLTIP_REGISTRY["scale_lineup.auto_match_btn"]} className="btn-secondary px-2.5 py-1.5 text-xs">
             Auto-Match Closest
           </button>
           <button id="scale_lineup.theme_toggle" type="button" onClick={() => setThemeMode((m) => (m === "blueprint" ? "presentation" : "blueprint"))} title="Switch the scale lineup chart between Blueprint grid and clean Presentation styling" className="btn-secondary px-2.5 py-1.5 text-xs">
             Theme: {themeMode === "blueprint" ? "Blueprint" : "Presentation"}
           </button>
-          <button id="scale_lineup.export_svg_btn" type="button" onClick={handleExportSvg} title="Download the side-by-side vehicle scale comparison diagram as a vector SVG file" className="btn-primary px-2.5 py-1.5 text-xs">
+          <button id="scale_lineup.export_svg_btn" type="button" onClick={handleExportSvg} title={TOOLTIP_REGISTRY["scale_lineup.export_svg_btn"]} className="btn-primary px-2.5 py-1.5 text-xs">
             Export Lineup SVG
           </button>
         </div>

@@ -128,6 +128,7 @@ export const AdvancedStageConstraintsPanel: React.FC<AdvancedStageConstraintsPan
           </p>
         </div>
         <button
+          id="opt.clear_stage_filters"
           type="button"
           onClick={() =>
             updateCons({
@@ -162,6 +163,7 @@ export const AdvancedStageConstraintsPanel: React.FC<AdvancedStageConstraintsPan
         ).map((tab) => (
           <button
             key={tab.key}
+            data-testid="opt.stage_filter_tab"
             type="button"
             onClick={() => setActiveStage(tab.key)}
             title={`Configure engine, fuel, and cycle filters for ${tab.title}`}
@@ -172,7 +174,7 @@ export const AdvancedStageConstraintsPanel: React.FC<AdvancedStageConstraintsPan
             }`}
           >
             <div className="text-xs font-bold">{tab.title}</div>
-            <div className="text-[11px] text-cyan-300 truncate">{tab.summary}</div>
+            <div className="text-micro text-cyan-300 truncate">{tab.summary}</div>
           </button>
         ))}
       </div>
@@ -185,10 +187,11 @@ export const AdvancedStageConstraintsPanel: React.FC<AdvancedStageConstraintsPan
               <span className="text-xs font-semibold text-slate-200">Allowed Propellants</span>
               {activePropsList.length > 0 && (
                 <button
+                  id="opt.allow_all_propellants"
                   type="button"
                   onClick={() => setActiveProps([])}
                   title="Allow all liquid propellants for this stage"
-                  className="text-[11px] text-cyan-300 hover:underline"
+                  className="text-micro text-cyan-300 hover:underline"
                 >
                   Allow All
                 </button>
@@ -200,6 +203,7 @@ export const AdvancedStageConstraintsPanel: React.FC<AdvancedStageConstraintsPan
                 return (
                   <button
                     key={prop}
+                    data-testid="opt.stage_propellant_toggle"
                     type="button"
                     onClick={() => setActiveProps(toggleItem(activePropsList, prop))}
                     title={`Toggle ${formatPropellant(prop)} allowance for this stage`}
@@ -221,10 +225,11 @@ export const AdvancedStageConstraintsPanel: React.FC<AdvancedStageConstraintsPan
               <span className="text-xs font-semibold text-slate-200">Allowed Power Cycles</span>
               {activeCyclesList.length > 0 && (
                 <button
+                  id="opt.allow_all_cycles"
                   type="button"
                   onClick={() => setActiveCycles([])}
                   title="Allow all engine power cycles for this stage"
-                  className="text-[11px] text-cyan-300 hover:underline"
+                  className="text-micro text-cyan-300 hover:underline"
                 >
                   Allow All
                 </button>
@@ -236,6 +241,7 @@ export const AdvancedStageConstraintsPanel: React.FC<AdvancedStageConstraintsPan
                 return (
                   <button
                     key={cyc}
+                    data-testid="opt.stage_cycle_toggle"
                     type="button"
                     onClick={() => setActiveCycles(toggleItem(activeCyclesList, cyc))}
                     title={`Toggle ${formatEngineCycle(cyc)} allowance for this stage`}
@@ -262,6 +268,7 @@ export const AdvancedStageConstraintsPanel: React.FC<AdvancedStageConstraintsPan
           </span>
           <div className="flex items-center gap-2">
             <input
+              id="opt.stage_engine_search"
               type="text"
               value={engineQuery}
               onChange={(e) => setEngineQuery(e.target.value)}
@@ -271,6 +278,7 @@ export const AdvancedStageConstraintsPanel: React.FC<AdvancedStageConstraintsPan
             />
             {activeEnginesList.length > 0 && (
               <button
+                id="opt.clear_stage_engines"
                 type="button"
                 onClick={() => setActiveEngines([])}
                 title="Clear specific engine whitelist and allow any matching engine"
@@ -287,6 +295,7 @@ export const AdvancedStageConstraintsPanel: React.FC<AdvancedStageConstraintsPan
             {activeEnginesList.map((id) => (
               <button
                 key={id}
+                data-testid="opt.remove_whitelisted_engine"
                 type="button"
                 onClick={() => setActiveEngines(toggleItem(activeEnginesList, id))}
                 title="Click to remove this engine from the stage whitelist"
@@ -305,6 +314,7 @@ export const AdvancedStageConstraintsPanel: React.FC<AdvancedStageConstraintsPan
             return (
               <button
                 key={eng.id.value}
+                data-testid="opt.toggle_whitelisted_engine"
                 type="button"
                 onClick={() => setActiveEngines(toggleItem(activeEnginesList, eng.id.value))}
                 title={`${eng.name.value}: ${formatPropellant(eng.propellant.value)} | ${formatEngineCycle(eng.cycle.value)} | Isp ${eng.isp_vac_s.value.toFixed(0)}s`}

@@ -6,6 +6,7 @@ import type {
   SensitivityPoint,
   VehicleSizingResult,
 } from "../../types/sizing";
+import { PALETTE } from "../../theme";
 
 interface MassTreemapChartProps {
   result: VehicleSizingResult | null;
@@ -187,11 +188,11 @@ export function EngineScatterChart({
   const yTicks = [0, yStep, yStep * 2, yStep * 3, yStep * 4].filter((v) => v <= maxTw + 10);
 
   const propColor = (prop: string): string => {
-    if (prop === "lox_lh2") return "#38bdf8";
-    if (prop === "lox_ch4") return "#60a5fa";
-    if (prop === "solid_htpb") return "#fbbf24";
-    if (prop === "hypergolic_nto_udmh") return "#fb923c";
-    return "#34d399";
+    if (prop === "lox_lh2") return PALETTE.sky400;
+    if (prop === "lox_ch4") return PALETTE.blue400;
+    if (prop === "solid_htpb") return PALETTE.amber400;
+    if (prop === "hypergolic_nto_udmh") return PALETTE.orange400;
+    return PALETTE.emerald400;
   };
 
   // Place text labels greedily by thrust order so labels never collide visually.
@@ -210,9 +211,7 @@ export function EngineScatterChart({
     const by1 = py - 11;
     const by2 = py + 7;
     if (bx2 > 615 || by1 < 22 || by2 > 178) continue;
-    const collides = placedBoxes.some(
-      (b) => !(bx2 + 4 < b.x1 || bx1 - 4 > b.x2 || by2 + 3 < b.y1 || by1 - 3 > b.y2)
-    );
+    const collides = placedBoxes.some((b) => !(bx2 + 4 < b.x1 || bx1 - 4 > b.x2 || by2 + 3 < b.y1 || by1 - 3 > b.y2));
     if (!collides) {
       placedBoxes.push({ x1: bx1, y1: by1, x2: bx2, y2: by2 });
       labelVisibleIds.add(eng.id.value);
@@ -236,14 +235,14 @@ export function EngineScatterChart({
         </div>
       </div>
       <svg viewBox="0 0 640 240" textRendering="geometricPrecision" className="h-72 w-full rounded bg-slate-950">
-        <line x1="62" y1="190" x2="622" y2="190" stroke="#475569" strokeWidth="1.4" />
-        <line x1="62" y1="18" x2="62" y2="190" stroke="#475569" strokeWidth="1.4" />
+        <line x1="62" y1="190" x2="622" y2="190" stroke={PALETTE.slate600} strokeWidth="1.4" />
+        <line x1="62" y1="18" x2="62" y2="190" stroke={PALETTE.slate600} strokeWidth="1.4" />
         {[250, 300, 350, 400, 450].map((isp) => {
           const x = 62 + ((isp - minIsp) / (maxIsp - minIsp)) * 548;
           return (
             <g key={isp}>
-              <line x1={x} y1="18" x2={x} y2="190" stroke="#1e293b" strokeDasharray="3 3" />
-              <text x={x} y="209" textAnchor="middle" fill="#e2e8f0" fontSize="13.5" fontWeight="600" fontFamily="monospace">
+              <line x1={x} y1="18" x2={x} y2="190" stroke={PALETTE.slate800} strokeDasharray="3 3" />
+              <text x={x} y="209" textAnchor="middle" fill={PALETTE.slate200} fontSize="13.5" fontWeight="600" fontFamily="monospace">
                 {isp}s
               </text>
             </g>
@@ -253,8 +252,8 @@ export function EngineScatterChart({
           const y = 190 - ((tw - minTw) / (maxTw - minTw)) * 165;
           return (
             <g key={tw}>
-              <line x1="62" y1={y} x2="622" y2={y} stroke="#1e293b" strokeDasharray="3 3" />
-              <text x="54" y={y + 4} textAnchor="end" fill="#e2e8f0" fontSize="13.5" fontWeight="600" fontFamily="monospace">
+              <line x1="62" y1={y} x2="622" y2={y} stroke={PALETTE.slate800} strokeDasharray="3 3" />
+              <text x="54" y={y + 4} textAnchor="end" fill={PALETTE.slate200} fontSize="13.5" fontWeight="600" fontFamily="monospace">
                 {tw}
               </text>
             </g>
@@ -284,11 +283,11 @@ export function EngineScatterChart({
                 r={isHovered ? r + 2.5 : r}
                 fill={col}
                 fillOpacity={isHovered ? "0.95" : "0.75"}
-                stroke={isHovered ? "#ffffff" : col}
+                stroke={isHovered ? PALETTE.white : col}
                 strokeWidth={isHovered ? "2" : "1.2"}
               />
               {showLabel && (
-                <text x={x + r + 5} y={y + 4} fill="#f1f5f9" fontSize="13" fontWeight="600" fontFamily="monospace">
+                <text x={x + r + 5} y={y + 4} fill={PALETTE.slate100} fontSize="13" fontWeight="600" fontFamily="monospace">
                   {eng.name.value}
                 </text>
               )}
@@ -298,17 +297,17 @@ export function EngineScatterChart({
 
         {hoveredEngine && (
           <g>
-            <rect x="70" y="14" width="380" height="28" rx="4" fill="#0f172a" stroke="#38bdf8" strokeWidth="1.2" />
-            <text x="80" y="33" fill="#f8fafc" fontSize="13.5" fontWeight="600" fontFamily="monospace">
+            <rect x="70" y="14" width="380" height="28" rx="4" fill={PALETTE.slate900} stroke={PALETTE.sky400} strokeWidth="1.2" />
+            <text x="80" y="33" fill={PALETTE.slate50} fontSize="13.5" fontWeight="600" fontFamily="monospace">
               {hoveredEngine.name.value}: {hoveredEngine.isp_vac_s.value.toFixed(1)}s Vac | T/W {hoveredEngine.thrust_to_weight_vac.value.toFixed(1)}
             </text>
           </g>
         )}
 
-        <text x="342" y="231" textAnchor="middle" fill="#e2e8f0" fontSize="13.5" fontWeight="700">
+        <text x="342" y="231" textAnchor="middle" fill={PALETTE.slate200} fontSize="13.5" fontWeight="700">
           Vacuum Specific Impulse (s) | Hover or click any point for engine specs
         </text>
-        <text x="16" y="106" textAnchor="middle" transform="rotate(-90 16 106)" fill="#e2e8f0" fontSize="13.5" fontWeight="700">
+        <text x="16" y="106" textAnchor="middle" transform="rotate(-90 16 106)" fill={PALETTE.slate200} fontSize="13.5" fontWeight="700">
           Vac T/W
         </text>
       </svg>
@@ -366,78 +365,43 @@ export function SensitivityCurveChart({
         </div>
       </div>
       <svg viewBox="0 0 640 262" textRendering="geometricPrecision" className="h-72 w-full rounded bg-slate-950">
-        <line x1="82" y1="212" x2="558" y2="212" stroke="#475569" strokeWidth="1.4" />
-        <line x1="82" y1="26" x2="82" y2="212" stroke="#38bdf8" strokeOpacity="0.7" strokeWidth="1.4" />
-        <line x1="558" y1="26" x2="558" y2="212" stroke="#10b981" strokeOpacity="0.7" strokeWidth="1.4" />
+        <line x1="82" y1="212" x2="558" y2="212" stroke={PALETTE.slate600} strokeWidth="1.4" />
+        <line x1="82" y1="26" x2="82" y2="212" stroke={PALETTE.sky400} strokeOpacity="0.7" strokeWidth="1.4" />
+        <line x1="558" y1="26" x2="558" y2="212" stroke={PALETTE.emerald500} strokeOpacity="0.7" strokeWidth="1.4" />
         {yFracs.map((f) => {
           const y = 212 - f * 172;
           const gVal = minGlow + f * spanGlow;
           const cVal = minCost + f * spanCost;
           return (
             <g key={f}>
-              <line x1="82" y1={y} x2="558" y2={y} stroke="#1e293b" strokeDasharray="3 3" />
-              <text x="76" y={y + 4} textAnchor="end" fill="#7dd3fc" fontSize="13.5" fontWeight="600" fontFamily="monospace">
+              <line x1="82" y1={y} x2="558" y2={y} stroke={PALETTE.slate800} strokeDasharray="3 3" />
+              <text x="76" y={y + 4} textAnchor="end" fill={PALETTE.sky300} fontSize="13.5" fontWeight="600" fontFamily="monospace">
                 {gVal >= 1000 ? `${(gVal / 1000).toFixed(0)}k` : gVal.toFixed(0)}
               </text>
-              <text x="564" y={y + 4} textAnchor="start" fill="#6ee7b7" fontSize="13.5" fontWeight="600" fontFamily="monospace">
+              <text x="564" y={y + 4} textAnchor="start" fill={PALETTE.emerald300} fontSize="13.5" fontWeight="600" fontFamily="monospace">
                 ${cVal.toFixed(1)}M
               </text>
             </g>
           );
         })}
-        <path
-          d={points
-            .map((pt, idx) => {
-              const x = 82 + ((pt.parameter_value - minX) / spanX) * 476;
-              const g = convertFromSi(pt.glow_kg, "mass", unitSystem);
-              const y = 212 - ((g - minGlow) / spanGlow) * 172;
-              return `${idx === 0 ? "M" : "L"} ${x.toFixed(1)} ${y.toFixed(1)}`;
-            })
-            .join(" ")}
-          fill="none"
-          stroke="#38bdf8"
-          strokeWidth="2.6"
-        />
-        <path
-          d={points
-            .map((pt, idx) => {
-              const x = 82 + ((pt.parameter_value - minX) / spanX) * 476;
-              const c = pt.reusable_flight_cost_usd / 1e6;
-              const y = 212 - ((c - minCost) / spanCost) * 172;
-              return `${idx === 0 ? "M" : "L"} ${x.toFixed(1)} ${y.toFixed(1)}`;
-            })
-            .join(" ")}
-          fill="none"
-          stroke="#10b981"
-          strokeWidth="2.6"
-          strokeDasharray="5 3"
-        />
+        <path d={points.map((pt, idx) => { const x = 82 + ((pt.parameter_value - minX) / spanX) * 476; const g = convertFromSi(pt.glow_kg, "mass", unitSystem); const y = 212 - ((g - minGlow) / spanGlow) * 172; return `${idx === 0 ? "M" : "L"} ${x.toFixed(1)} ${y.toFixed(1)}`; }).join(" ")} fill="none" stroke={PALETTE.sky400} strokeWidth="2.6" />
+        <path d={points.map((pt, idx) => { const x = 82 + ((pt.parameter_value - minX) / spanX) * 476; const c = pt.reusable_flight_cost_usd / 1e6; const y = 212 - ((c - minCost) / spanCost) * 172; return `${idx === 0 ? "M" : "L"} ${x.toFixed(1)} ${y.toFixed(1)}`; }).join(" ")} fill="none" stroke={PALETTE.emerald500} strokeWidth="2.6" strokeDasharray="5 3" />
         {points.map((pt, idx) => {
           const x = 82 + ((pt.parameter_value - minX) / spanX) * 476;
           const g = convertFromSi(pt.glow_kg, "mass", unitSystem);
           const yG = 212 - ((g - minGlow) / spanGlow) * 172;
-          return (
-            <circle
-              key={idx}
-              cx={x}
-              cy={yG}
-              r="4.2"
-              fill={pt.feasible ? "#38bdf8" : "#ef4444"}
-              stroke="#0f172a"
-              strokeWidth="1.2"
-            />
-          );
+          return <circle key={idx} cx={x} cy={yG} r="4.2" fill={pt.feasible ? PALETTE.sky400 : PALETTE.red500} stroke={PALETTE.slate900} strokeWidth="1.2" />;
         })}
-        <text x="82" y="234" fill="#e2e8f0" fontSize="13.5" fontWeight="600" fontFamily="monospace">
+        <text x="82" y="234" fill={PALETTE.slate200} fontSize="13.5" fontWeight="600" fontFamily="monospace">
           {formatAxisX(minX)}
         </text>
-        <text x="320" y="234" textAnchor="middle" fill="#e2e8f0" fontSize="13.5" fontWeight="600" fontFamily="monospace">
+        <text x="320" y="234" textAnchor="middle" fill={PALETTE.slate200} fontSize="13.5" fontWeight="600" fontFamily="monospace">
           {formatAxisX(midX)}
         </text>
-        <text x="558" y="234" textAnchor="end" fill="#e2e8f0" fontSize="13.5" fontWeight="600" fontFamily="monospace">
+        <text x="558" y="234" textAnchor="end" fill={PALETTE.slate200} fontSize="13.5" fontWeight="600" fontFamily="monospace">
           {formatAxisX(maxX)}
         </text>
-        <text x="320" y="254" textAnchor="middle" fill="#f1f5f9" fontSize="13.5" fontWeight="700">
+        <text x="320" y="254" textAnchor="middle" fill={PALETTE.slate100} fontSize="13.5" fontWeight="700">
           {sweepLabel}
         </text>
       </svg>
@@ -498,8 +462,8 @@ export function ParetoFrontierChart({
         </span>
       </div>
       <svg viewBox="0 0 600 252" textRendering="geometricPrecision" className="h-72 w-full rounded bg-slate-950">
-        <line x1="74" y1="205" x2="560" y2="205" stroke="#475569" strokeWidth="1.4" />
-        <line x1="74" y1="25" x2="74" y2="205" stroke="#475569" strokeWidth="1.4" />
+        <line x1="74" y1="205" x2="560" y2="205" stroke={PALETTE.slate600} strokeWidth="1.4" />
+        <line x1="74" y1="25" x2="74" y2="205" stroke={PALETTE.slate600} strokeWidth="1.4" />
         {[0, 0.25, 0.5, 0.75, 1].map((f) => {
           const y = 205 - f * 165;
           const x = 74 + f * 476;
@@ -507,11 +471,11 @@ export function ParetoFrontierChart({
           const gVal = minG + f * spanG;
           return (
             <g key={f}>
-              <line x1="74" y1={y} x2="560" y2={y} stroke="#1e293b" strokeDasharray="3 3" />
-              <text x="68" y={y + 4} textAnchor="end" fill="#e2e8f0" fontSize="13.5" fontWeight="600" fontFamily="monospace">
+              <line x1="74" y1={y} x2="560" y2={y} stroke={PALETTE.slate800} strokeDasharray="3 3" />
+              <text x="68" y={y + 4} textAnchor="end" fill={PALETTE.slate200} fontSize="13.5" fontWeight="600" fontFamily="monospace">
                 ${cVal.toFixed(1)}M
               </text>
-              <text x={x} y="224" textAnchor="middle" fill="#e2e8f0" fontSize="13.5" fontWeight="600" fontFamily="monospace">
+              <text x={x} y="224" textAnchor="middle" fill={PALETTE.slate200} fontSize="13.5" fontWeight="600" fontFamily="monospace">
                 {gVal >= 1000 ? `${(gVal / 1000).toFixed(0)}k` : gVal.toFixed(0)}
               </text>
             </g>
@@ -520,38 +484,15 @@ export function ParetoFrontierChart({
         {all.map((cand, idx) => {
           const x = 74 + ((convertFromSi(cand.glow_kg, "mass", unitSystem) - minG) / spanG) * 476;
           const y = 205 - (((cand.cost_breakdown.reusable_flight_cost_usd / 1e6) - minC) / spanC) * 165;
-          return (
-            <circle
-              key={`cand-${idx}`}
-              cx={x}
-              cy={y}
-              r="3.8"
-              fill="#64748b"
-              fillOpacity="0.55"
-              onClick={() => onSelectCandidate && onSelectCandidate(cand)}
-              className="cursor-pointer"
-            />
-          );
+          return <circle key={`cand-${idx}`} cx={x} cy={y} r="3.8" fill={PALETTE.slate500} fillOpacity="0.55" onClick={() => onSelectCandidate && onSelectCandidate(cand)} className="cursor-pointer" />;
         })}
-        {frontierPath && <path d={frontierPath} fill="none" stroke="#38bdf8" strokeWidth="2.6" />}
+        {frontierPath && <path d={frontierPath} fill="none" stroke={PALETTE.sky400} strokeWidth="2.6" />}
         {sortedFrontier.map((pt, idx) => {
           const x = 74 + ((convertFromSi(pt.glow_kg, "mass", unitSystem) - minG) / spanG) * 476;
           const y = 205 - (((pt.cost_breakdown.reusable_flight_cost_usd / 1e6) - minC) / spanC) * 165;
-          return (
-            <circle
-              key={`front-${idx}`}
-              cx={x}
-              cy={y}
-              r="5.5"
-              fill="#38bdf8"
-              stroke="#ffffff"
-              strokeWidth="1.4"
-              onClick={() => onSelectCandidate && onSelectCandidate(pt)}
-              className="cursor-pointer"
-            />
-          );
+          return <circle key={`front-${idx}`} cx={x} cy={y} r="5.5" fill={PALETTE.sky400} stroke={PALETTE.white} strokeWidth="1.4" onClick={() => onSelectCandidate && onSelectCandidate(pt)} className="cursor-pointer" />;
         })}
-        <text x="315" y="245" textAnchor="middle" fill="#f1f5f9" fontSize="13.5" fontWeight="700">
+        <text x="315" y="245" textAnchor="middle" fill={PALETTE.slate100} fontSize="13.5" fontWeight="700">
           GLOW ({unitLabel("mass", unitSystem)})
         </text>
       </svg>

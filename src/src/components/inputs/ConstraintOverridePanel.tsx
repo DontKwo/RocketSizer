@@ -132,8 +132,22 @@ export function ConstraintOverridePanel({
 
   useEffect(() => {
     if (!autoDefaults) return;
-    if (JSON.stringify(preset.constraints) === JSON.stringify(config.constraints)) return;
-    onChangeConfig({ ...config, constraints: preset.constraints, g_limit: preset.constraints.max_g_limit });
+    // Preserve per-stage engine/propellant/cycle whitelists managed by AdvancedStageConstraintsPanel.
+    const nextConstraints: ConstraintEnvelope = {
+      ...preset.constraints,
+      stage1_allowed_engines: config.constraints.stage1_allowed_engines,
+      stage2_allowed_engines: config.constraints.stage2_allowed_engines,
+      stage3_allowed_engines: config.constraints.stage3_allowed_engines,
+      booster_allowed_engines: config.constraints.booster_allowed_engines,
+      stage1_allowed_propellants: config.constraints.stage1_allowed_propellants,
+      stage2_allowed_propellants: config.constraints.stage2_allowed_propellants,
+      stage3_allowed_propellants: config.constraints.stage3_allowed_propellants,
+      stage1_allowed_cycles: config.constraints.stage1_allowed_cycles,
+      stage2_allowed_cycles: config.constraints.stage2_allowed_cycles,
+      stage3_allowed_cycles: config.constraints.stage3_allowed_cycles,
+    };
+    if (JSON.stringify(nextConstraints) === JSON.stringify(config.constraints)) return;
+    onChangeConfig({ ...config, constraints: nextConstraints, g_limit: nextConstraints.max_g_limit });
   }, [autoDefaults, preset, config, onChangeConfig]);
 
   const massUnit = unitLabel("mass", unitSystem);
@@ -225,7 +239,7 @@ export function ConstraintOverridePanel({
               key={spec.key}
               className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5 shadow-sm"
             >
-              <div className="min-h-[2.25rem] flex items-center">
+              <div className=" flex items-center">
                 <label
                   htmlFor={`opt.constraint_${spec.key}`}
                   className="text-xs font-medium text-slate-200 leading-tight cursor-pointer"
@@ -234,17 +248,7 @@ export function ConstraintOverridePanel({
                   {labelFor(spec)}
                 </label>
               </div>
-              <input
-                id={`opt.constraint_${spec.key}`}
-                type="number"
-                step={spec.step}
-                placeholder={placeholderFor(spec)}
-                title={spec.tooltip}
-                onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()}
-                value={toDisplay(displaySource, spec.quantity, unitSystem)}
-                onChange={(e: React.ChangeEvent<HTMLInputElement>): void => handleEdit(spec, e.target.value)}
-                className="input-field mt-1.5 w-full font-mono text-xs"
-              />
+              <input data-testid="opt.constraint_input" id={`opt.constraint_${spec.key}`} type="number" step={spec.step} placeholder={placeholderFor(spec)} title={spec.tooltip} onWheel={(e: React.WheelEvent<HTMLInputElement>): void => e.currentTarget.blur()} value={toDisplay(displaySource, spec.quantity, unitSystem)} onChange={(e: React.ChangeEvent<HTMLInputElement>): void => handleEdit(spec, e.target.value)} className="input-field mt-1.5 w-full font-mono text-xs" />
             </div>
           );
         })}

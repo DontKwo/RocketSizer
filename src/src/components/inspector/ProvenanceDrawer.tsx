@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { X, BookOpen, Calculator, ShieldCheck, ExternalLink } from "../common/Icons";
 import type { InspectorTarget } from "../../types/provenance";
+import { TOOLTIP_REGISTRY } from "../../config/tooltipRegistry";
 
 interface ProvenanceDrawerProps {
   target: InspectorTarget | null;
@@ -39,7 +40,7 @@ export function ProvenanceDrawer({
               {target.entityName} - {target.fieldLabel}
             </h2>
           </div>
-          <button id="inspector.close_btn" type="button" onClick={onClose} aria-label="Close inspector" title="Close the Data Provenance Inspector drawer" className="rounded-md p-1.5 text-slate-400 hover:bg-slate-800 hover:text-slate-100">
+          <button id="inspector.close_btn" type="button" onClick={onClose} aria-label="Close inspector" title={TOOLTIP_REGISTRY["inspector.close_btn"]} className="rounded-md p-1.5 text-slate-400 hover:bg-slate-800 hover:text-slate-100">
             <X className="h-5 w-5" />
           </button>
         </div>
@@ -98,7 +99,7 @@ export function ProvenanceDrawer({
                 <div><span className="text-slate-400">Confidence:</span> {provenance.derivation.confidence_rating.toUpperCase()}</div>
                 <div>
                   <div className="text-slate-400 mb-1">Input Parameters:</div>
-                  <div className="grid grid-cols-2 gap-1 rounded bg-slate-900 p-2 font-mono text-[11px]">
+                  <div className="grid grid-cols-2 gap-1 rounded bg-slate-900 p-2 font-mono text-micro">
                     {Object.entries(provenance.derivation.input_parameters).map(([k, v]) => (
                       <div key={k}>{k} = {String(v)}</div>
                     ))}

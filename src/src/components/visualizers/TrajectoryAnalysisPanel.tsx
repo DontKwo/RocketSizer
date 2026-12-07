@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from "react";
 import { simulateTrajectory } from "../../api/tauriClient";
 import { convertFromSi, unitLabel, type UnitSystem } from "../../config/units";
 import type { TrajectorySimulationResult, VehicleConfiguration } from "../../types/sizing";
+import { PALETTE } from "../../theme";
 
 interface TrajectoryAnalysisPanelProps {
   config: VehicleConfiguration;
@@ -138,9 +139,7 @@ export function TrajectoryAnalysisPanel({
     );
   }
 
-  const maxQPt =
-    simResult.points.find((p) => p.dynamic_pressure_pa >= simResult.max_q_pa * 0.999) ??
-    simResult.points[0];
+  const maxQPt = simResult.points.find((p) => p.dynamic_pressure_pa >= simResult.max_q_pa * 0.999) ?? simResult.points[0];
   const lastPt = simResult.points[simResult.points.length - 1];
   const W = 440;
   const H = 200;
@@ -238,11 +237,11 @@ export function TrajectoryAnalysisPanel({
             </span>
           </div>
           <svg viewBox={`0 0 ${W} ${H}`} className="h-52 w-full rounded bg-slate-950">
-            <line x1={padX} y1={H - padY} x2={W - padX} y2={H - padY} stroke="#334155" />
-            <line x1={padX} y1={padY} x2={padX} y2={H - padY} stroke="#334155" />
+            <line x1={padX} y1={H - padY} x2={W - padX} y2={H - padY} stroke={PALETTE.slate700} />
+            <line x1={padX} y1={padY} x2={padX} y2={H - padY} stroke={PALETTE.slate700} />
             <polyline
               fill="none"
-              stroke="#38bdf8"
+              stroke={PALETTE.sky400}
               strokeWidth="2.2"
               points={buildPolyline(
                 series.pts.map((p) => ({ x: p.time_s, y: p.altitude_m / altDivisor })),
@@ -258,7 +257,7 @@ export function TrajectoryAnalysisPanel({
             />
             <polyline
               fill="none"
-              stroke="#f59e0b"
+              stroke={PALETTE.amber500}
               strokeWidth="1.8"
               strokeDasharray="4 3"
               points={buildPolyline(
@@ -273,13 +272,13 @@ export function TrajectoryAnalysisPanel({
                 series.maxDrDisp * 1.08
               )}
             />
-            <text x={padX + 6} y={17} fill="#38bdf8" fontSize="12.5" fontFamily="monospace">
+            <text x={padX + 6} y={17} fill={PALETTE.sky400} fontSize="12.5" fontFamily="monospace">
               Alt ({altUnit})
             </text>
-            <text x={padX + 105} y={17} fill="#fbbf24" fontSize="12.5" fontFamily="monospace">
+            <text x={padX + 105} y={17} fill={PALETTE.amber400} fontSize="12.5" fontFamily="monospace">
               Downrange ({drUnit})
             </text>
-            <text x={W - padX} y={H - 6} textAnchor="end" fill="#94a3b8" fontSize="12.5" fontFamily="monospace">
+            <text x={W - padX} y={H - 6} textAnchor="end" fill={PALETTE.slate400} fontSize="12.5" fontFamily="monospace">
               t = {series.maxTime.toFixed(0)} s
             </text>
           </svg>
@@ -293,11 +292,11 @@ export function TrajectoryAnalysisPanel({
             </span>
           </div>
           <svg viewBox={`0 0 ${W} ${H}`} className="h-52 w-full rounded bg-slate-950">
-            <line x1={padX} y1={H - padY} x2={W - padX} y2={H - padY} stroke="#334155" />
-            <line x1={padX} y1={padY} x2={padX} y2={H - padY} stroke="#334155" />
+            <line x1={padX} y1={H - padY} x2={W - padX} y2={H - padY} stroke={PALETTE.slate700} />
+            <line x1={padX} y1={padY} x2={padX} y2={H - padY} stroke={PALETTE.slate700} />
             <polyline
               fill="none"
-              stroke="#34d399"
+              stroke={PALETTE.emerald400}
               strokeWidth="2.2"
               points={buildPolyline(
                 series.pts.map((p) => ({
@@ -316,7 +315,7 @@ export function TrajectoryAnalysisPanel({
             />
             <polyline
               fill="none"
-              stroke="#a5b4fc"
+              stroke={PALETTE.indigo300}
               strokeWidth="1.8"
               strokeDasharray="4 3"
               points={buildPolyline(
@@ -331,13 +330,13 @@ export function TrajectoryAnalysisPanel({
                 95
               )}
             />
-            <text x={padX + 6} y={17} fill="#34d399" fontSize="12.5" fontFamily="monospace">
+            <text x={padX + 6} y={17} fill={PALETTE.emerald400} fontSize="12.5" fontFamily="monospace">
               Vel ({vUnit})
             </text>
-            <text x={padX + 110} y={17} fill="#a5b4fc" fontSize="12.5" fontFamily="monospace">
+            <text x={padX + 110} y={17} fill={PALETTE.indigo300} fontSize="12.5" fontFamily="monospace">
               FPA (0..90 deg)
             </text>
-            <text x={W - padX} y={H - 6} textAnchor="end" fill="#94a3b8" fontSize="12.5" fontFamily="monospace">
+            <text x={W - padX} y={H - 6} textAnchor="end" fill={PALETTE.slate400} fontSize="12.5" fontFamily="monospace">
               t = {series.maxTime.toFixed(0)} s
             </text>
           </svg>
@@ -351,11 +350,11 @@ export function TrajectoryAnalysisPanel({
             </span>
           </div>
           <svg viewBox={`0 0 ${W} ${H}`} className="h-52 w-full rounded bg-slate-950">
-            <line x1={padX} y1={H - padY} x2={W - padX} y2={H - padY} stroke="#334155" />
-            <line x1={padX} y1={padY} x2={padX} y2={H - padY} stroke="#334155" />
+            <line x1={padX} y1={H - padY} x2={W - padX} y2={H - padY} stroke={PALETTE.slate700} />
+            <line x1={padX} y1={padY} x2={padX} y2={H - padY} stroke={PALETTE.slate700} />
             <polyline
               fill="none"
-              stroke="#fbbf24"
+              stroke={PALETTE.amber400}
               strokeWidth="2.2"
               points={buildPolyline(
                 series.pts.map((p) => ({ x: p.time_s, y: p.dynamic_pressure_pa / qDivisor })),
@@ -371,7 +370,7 @@ export function TrajectoryAnalysisPanel({
             />
             <polyline
               fill="none"
-              stroke="#fb7185"
+              stroke={PALETTE.rose400}
               strokeWidth="1.6"
               strokeDasharray="3 3"
               points={buildPolyline(
@@ -390,16 +389,16 @@ export function TrajectoryAnalysisPanel({
               cx={padX + (maxQPt.time_s / series.maxTime) * (W - 2 * padX)}
               cy={H - padY - (maxQPt.dynamic_pressure_pa / qDivisor / (series.maxQDisp * 1.15)) * (H - 2 * padY)}
               r="4.5"
-              fill="#fbbf24"
-              stroke="#020617"
+              fill={PALETTE.amber400}
+              stroke={PALETTE.slate950}
             />
-            <text x={padX + 6} y={17} fill="#fbbf24" fontSize="12.5" fontFamily="monospace">
+            <text x={padX + 6} y={17} fill={PALETTE.amber400} fontSize="12.5" fontFamily="monospace">
               q ({qUnit})
             </text>
-            <text x={padX + 105} y={17} fill="#fb7185" fontSize="12.5" fontFamily="monospace">
+            <text x={padX + 105} y={17} fill={PALETTE.rose400} fontSize="12.5" fontFamily="monospace">
               Mach
             </text>
-            <text x={W - padX} y={H - 6} textAnchor="end" fill="#94a3b8" fontSize="12.5" fontFamily="monospace">
+            <text x={W - padX} y={H - 6} textAnchor="end" fill={PALETTE.slate400} fontSize="12.5" fontFamily="monospace">
               Max-Q @ {simResult.max_q_time_s.toFixed(0)} s
             </text>
           </svg>
@@ -413,11 +412,11 @@ export function TrajectoryAnalysisPanel({
             </span>
           </div>
           <svg viewBox={`0 0 ${W} ${H}`} className="h-52 w-full rounded bg-slate-950">
-            <line x1={padX} y1={H - padY} x2={W - padX} y2={H - padY} stroke="#334155" />
-            <line x1={padX} y1={padY} x2={padX} y2={H - padY} stroke="#334155" />
+            <line x1={padX} y1={H - padY} x2={W - padX} y2={H - padY} stroke={PALETTE.slate700} />
+            <line x1={padX} y1={padY} x2={padX} y2={H - padY} stroke={PALETTE.slate700} />
             <polyline
               fill="none"
-              stroke="#38bdf8"
+              stroke={PALETTE.sky400}
               strokeWidth="2.2"
               points={buildPolyline(
                 series.pts.map((p) => ({ x: p.time_s, y: p.accel_g })),
@@ -433,7 +432,7 @@ export function TrajectoryAnalysisPanel({
             />
             <polyline
               fill="none"
-              stroke="#34d399"
+              stroke={PALETTE.emerald400}
               strokeWidth="1.6"
               strokeDasharray="4 3"
               points={buildPolyline(
@@ -448,13 +447,13 @@ export function TrajectoryAnalysisPanel({
                 110
               )}
             />
-            <text x={padX + 6} y={17} fill="#38bdf8" fontSize="12.5" fontFamily="monospace">
+            <text x={padX + 6} y={17} fill={PALETTE.sky400} fontSize="12.5" fontFamily="monospace">
               Accel (g)
             </text>
-            <text x={padX + 105} y={17} fill="#34d399" fontSize="12.5" fontFamily="monospace">
+            <text x={padX + 105} y={17} fill={PALETTE.emerald400} fontSize="12.5" fontFamily="monospace">
               Throttle (0..100%)
             </text>
-            <text x={W - padX} y={H - 6} textAnchor="end" fill="#94a3b8" fontSize="12.5" fontFamily="monospace">
+            <text x={W - padX} y={H - 6} textAnchor="end" fill={PALETTE.slate400} fontSize="12.5" fontFamily="monospace">
               t = {series.maxTime.toFixed(0)} s
             </text>
           </svg>
@@ -469,7 +468,7 @@ export function TrajectoryAnalysisPanel({
           </h4>
         </div>
         <div className="overflow-x-auto p-3">
-          <table className="w-full min-w-[680px] border-collapse text-left font-mono text-xs">
+          <table className="w-full min-w-table-sm border-collapse text-left font-mono text-xs">
             <thead>
               <tr className="border-b border-slate-700 text-sky-300">
                 <th className="px-2 py-1.5">MET (s)</th>

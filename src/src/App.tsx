@@ -58,6 +58,7 @@ class ErrorBoundary extends React.Component<ErrorBoundaryProps, ErrorBoundarySta
               {this.state.error?.message || "An unexpected error occurred while rendering this view."}
             </p>
             <button
+              id="app.reload_workstation"
               type="button"
               onClick={() => {
                 this.setState({ hasError: false, error: null });
@@ -365,7 +366,7 @@ export function App(): React.ReactElement {
       />
 
       <ErrorBoundary>
-        <main className="mx-auto max-w-[1600px] p-3">
+        <main className="mx-auto max-w-page-md p-3">
           {loadError && (
             <div className="mb-3 rounded border border-rose-700 bg-rose-950/60 px-3 py-2 text-xs text-rose-200">
               {loadError}
@@ -481,7 +482,7 @@ export function App(): React.ReactElement {
                     <button
                       key={study.id}
                       id={study.id}
-                      data-testid={study.id}
+                      data-testid="help.case_study"
                       type="button"
                       title={`Load ${study.title} case study and evaluate sizing`}
                       onClick={() => handleLoadCaseStudy(study)}
@@ -494,7 +495,7 @@ export function App(): React.ReactElement {
                   ))}
                 </div>
               </div>
-              <div className="rounded-lg border border-amber-800/40 bg-amber-950/25 p-3 text-[11px] leading-relaxed text-amber-200/90 space-y-1">
+              <div className="rounded-lg border border-amber-800/40 bg-amber-950/25 p-3 text-micro leading-relaxed text-amber-200/90 space-y-1">
                 <strong className="text-amber-300 block uppercase tracking-wide">7. Engineering Fidelity Scope &amp; Conceptual Boundaries:</strong>
                 RocketSizer is preliminary conceptual architecture synthesis and trade-study software. Sizing utilizes closed-form Barlow pressure vessel mechanics, NASA SP-8007 cylinder buckling criteria, 2-DOF gravity-turn ascent integration, and calibrated TRANSCOST / NAFCOM Cost Estimating Relationships. Excludes 3D Finite Element Analysis (FEA), 6-DOF closed-loop guidance, and solid grain burn regression geometry. Not an authority for flight certification.
               </div>

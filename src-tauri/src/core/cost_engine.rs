@@ -225,10 +225,7 @@ pub fn compute_vehicle_cost_breakdown(
 
     let glow_scale = (result.glow_kg.max(5_000.0) / 350_000.0).powf(0.38).clamp(0.25, 3.20);
     let cryo_ops_mult = if has_lh2_stage { 1.35 } else { 1.0 };
-    let launch_ops_cost_usd = params.launch_ops_base_usd
-        * glow_scale
-        * cryo_ops_mult
-        * (1.0 + 0.03 * (result.total_engine_count as f64));
+    let launch_ops_cost_usd = params.launch_ops_base_usd * glow_scale * cryo_ops_mult * (1.0 + 0.03 * (result.total_engine_count as f64));
     let range_fee_usd = params.range_fee_usd * glow_scale.powf(0.45);
     let expendable_flight_cost_usd = avg_unit_hardware_usd + propellant_cost_usd + launch_ops_cost_usd + range_fee_usd;
 
@@ -285,8 +282,7 @@ pub fn compute_vehicle_cost_breakdown(
             + 0.04 * (result.stages.first().map(|s| s.strapon_count).unwrap_or(0) as f64));
     let campaign_divisor = ((params.production_quantity.max(1) as f64) * (params.expected_reuses.max(1) as f64).powf(0.35)).max(12.0);
     let ddte_amort_usd = total_ddte_usd / campaign_divisor;
-    let commercial_price_margin_usd =
-        0.35 * reusable_flight_cost_usd + integration_and_sepm_usd + 0.08 * ddte_amort_usd;
+    let commercial_price_margin_usd = 0.35 * reusable_flight_cost_usd + integration_and_sepm_usd + 0.08 * ddte_amort_usd;
     let predicted_market_launch_price_usd = reusable_flight_cost_usd + commercial_price_margin_usd;
     let cost_per_kg_payload_usd = if result.payload_mass_kg > 0.0 {
         reusable_flight_cost_usd / result.payload_mass_kg
@@ -621,11 +617,8 @@ pub fn predict_heritage_vehicle_cost(
     } else {
         1.0
     };
-    let tot_eng_cnt = (veh.s1_engine_count.value as f64)
-        + (veh.s2_engine_count.value as f64)
-        + b_eng_total_cnt_f;
-    let ops_range_usd = (3_500_000.0 * glow_scale * cryo_ops * (1.0 + 0.03 * tot_eng_cnt))
-        + (1_200_000.0 * glow_scale.powf(0.45));
+    let tot_eng_cnt = (veh.s1_engine_count.value as f64) + (veh.s2_engine_count.value as f64) + b_eng_total_cnt_f;
+    let ops_range_usd = (3_500_000.0 * glow_scale * cryo_ops * (1.0 + 0.03 * tot_eng_cnt)) + (1_200_000.0 * glow_scale.powf(0.45));
 
     let is_gov_heavy_program = matches!(
         veh.id.value.as_str(),

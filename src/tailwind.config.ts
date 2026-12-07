@@ -1,4 +1,5 @@
 import type { Config } from "tailwindcss";
+import { PALETTE } from "./src/theme";
 
 const config: Config = {
   content: ["./index.html", "./src/**/*.{ts,tsx}"],
@@ -6,10 +7,10 @@ const config: Config = {
     extend: {
       colors: {
         blueprint: {
-          950: "#050B16",
-          900: "#0A1324",
-          800: "#111E36",
-          700: "#1D3258",
+          950: PALETTE.blueprint950,
+          900: PALETTE.blueprint900,
+          800: PALETTE.blueprint800,
+          700: PALETTE.blueprint700,
         },
       },
     },

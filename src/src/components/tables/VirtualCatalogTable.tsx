@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowUpDown, Columns3, Filter, X } from "../common/Icons";
+import { TOOLTIP_REGISTRY } from "../../config/tooltipRegistry";
 
 export type VisibilityState = Record<string, boolean>;
 
@@ -243,10 +244,11 @@ export function VirtualCatalogTable<T>({
       {showFilters && (
         <div className="space-y-2 rounded-lg border border-slate-700 bg-slate-900 p-3">
           <div className="flex flex-wrap items-end gap-2">
-            <label className="text-xs text-slate-300" title="Column to filter by.">
+            <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["catalog.filter_column"]}>
               Column
               <select
                 id={`${tableIdPrefix}.filter_column`}
+                data-testid="catalog.filter_column"
                 value={draftCol}
                 onChange={(e) => handleDraftColChange(e.target.value)}
                 className="input-field mt-1 block text-xs"
@@ -258,10 +260,11 @@ export function VirtualCatalogTable<T>({
                 ))}
               </select>
             </label>
-            <label className="text-xs text-slate-300" title="Comparison condition for the selected column.">
+            <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["catalog.filter_op"]}>
               Condition
               <select
                 id={`${tableIdPrefix}.filter_op`}
+                data-testid="catalog.filter_op"
                 value={draftOp}
                 onChange={(e) => setDraftOp(e.target.value as FilterOp)}
                 className="input-field mt-1 block text-xs"
@@ -273,11 +276,12 @@ export function VirtualCatalogTable<T>({
                 ))}
               </select>
             </label>
-            <label className="text-xs text-slate-300" title="Pick a definite catalog value or type a search value.">
+            <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["catalog.filter_value"]}>
               Value
               {isCategoricalFilter && (draftOp === "equals" || draftOp === "not_equals") ? (
                 <select
                   id={`${tableIdPrefix}.filter_value`}
+                  data-testid="catalog.filter_value"
                   value={draftValue}
                   onChange={(e) => setDraftValue(e.target.value)}
                   className="input-field mt-1 block min-w-[12rem] text-xs"
@@ -291,7 +295,7 @@ export function VirtualCatalogTable<T>({
                 </select>
               ) : (
                 <input
-                  id={`${tableIdPrefix}.filter_value`}
+                  data-testid="catalog.filter_value_input"
                   type="text"
                   value={draftValue}
                   onChange={(e) => setDraftValue(e.target.value)}
@@ -305,6 +309,7 @@ export function VirtualCatalogTable<T>({
             </label>
             <button
               id={`${tableIdPrefix}.filter_add`}
+              data-testid="catalog.filter_add"
               type="button"
               title="Apply this filter condition to the table."
               onClick={handleAddFilter}
@@ -316,6 +321,7 @@ export function VirtualCatalogTable<T>({
             {filters.length > 0 && (
               <button
                 id={`${tableIdPrefix}.filter_clear`}
+                data-testid="catalog.filter_clear"
                 type="button"
                 title="Remove all active filters and show every record."
                 onClick={() => setFilters([])}
@@ -340,6 +346,7 @@ export function VirtualCatalogTable<T>({
                     {colHeader(f.colId)} {OP_LABELS[f.op]} {f.value}
                   </span>
                   <button
+                    data-testid="catalog.filter_remove"
                     type="button"
                     title={`Remove filter on ${colHeader(f.colId)}`}
                     aria-label={`Remove filter on ${colHeader(f.colId)}`}
@@ -390,7 +397,7 @@ export function VirtualCatalogTable<T>({
       <div
         ref={bodyRef}
         onScroll={handleBodyScroll}
-        className="max-h-[620px] overflow-auto rounded-lg border border-slate-700 bg-slate-950"
+        className="max-h-panel-md overflow-auto rounded-lg border border-slate-700 bg-slate-950"
       >
         {sortedRows.length === 0 ? (
           <div className="p-8 text-center text-sm text-slate-300">

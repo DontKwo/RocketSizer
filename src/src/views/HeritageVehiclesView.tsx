@@ -659,6 +659,7 @@ export function HeritageVehiclesView({
               ).map(([key, lbl]) => (
                 <button
                   key={key}
+                  data-testid="heritage_vehicles.val_filter"
                   type="button"
                   onClick={() => setValFilter(key)}
                   className={`rounded border px-2.5 py-1 text-xs font-medium ${
@@ -693,6 +694,7 @@ export function HeritageVehiclesView({
             <span className="inline-flex items-center gap-1 rounded-md bg-slate-800 border border-slate-700 px-2 py-0.5 text-xs text-slate-200">
               Query: &quot;{searchQuery}&quot;
               <button
+                id="heritage_vehicles.clear_search"
                 type="button"
                 onClick={() => setSearchQuery("")}
                 title="Remove search query"
@@ -709,6 +711,7 @@ export function HeritageVehiclesView({
             >
               Mfg: {m}
               <button
+                data-testid="heritage_vehicles.remove_mfg_chip"
                 type="button"
                 onClick={() => toggleFilter(selectedManufacturers, setSelectedManufacturers, m)}
                 title={`Remove ${m} filter`}
@@ -725,6 +728,7 @@ export function HeritageVehiclesView({
             >
               Country: {c}
               <button
+                data-testid="heritage_vehicles.remove_country_chip"
                 type="button"
                 onClick={() => toggleFilter(selectedCountries, setSelectedCountries, c)}
                 title={`Remove ${c} filter`}
@@ -741,6 +745,7 @@ export function HeritageVehiclesView({
             >
               Status: {formatOperationalStatus(s)}
               <button
+                data-testid="heritage_vehicles.remove_status_chip"
                 type="button"
                 onClick={() => toggleFilter(selectedStatuses, setSelectedStatuses, s)}
                 title="Remove status filter"
@@ -757,6 +762,7 @@ export function HeritageVehiclesView({
             >
               Booster: {formatBoosterType(b)}
               <button
+                data-testid="heritage_vehicles.remove_booster_chip"
                 type="button"
                 onClick={() => toggleFilter(selectedBoosterTypes, setSelectedBoosterTypes, b)}
                 title="Remove booster type filter"
@@ -770,6 +776,7 @@ export function HeritageVehiclesView({
             <span className="inline-flex items-center gap-1 rounded-md bg-cyan-950 border border-cyan-700/60 px-2 py-0.5 text-xs text-cyan-200">
               Payload: {minPayloadLeo || "0"} - {maxPayloadLeo || "∞"} kg
               <button
+                id="heritage_vehicles.clear_payload_chip"
                 type="button"
                 onClick={() => {
                   setMinPayloadLeo("");
@@ -831,8 +838,10 @@ export function HeritageVehiclesView({
               </span>
               <div className="grid grid-cols-2 gap-1.5">
                 <input
+                  id="heritage_vehicles.min_payload"
                   type="number"
                   min={0}
+                  onWheel={(e) => e.currentTarget.blur()}
                   value={minPayloadLeo}
                   onChange={(e) => setMinPayloadLeo(e.target.value)}
                   placeholder="Min kg"
@@ -840,8 +849,10 @@ export function HeritageVehiclesView({
                   className="input-field w-full text-xs"
                 />
                 <input
+                  id="heritage_vehicles.max_payload"
                   type="number"
                   min={0}
+                  onWheel={(e) => e.currentTarget.blur()}
                   value={maxPayloadLeo}
                   onChange={(e) => setMaxPayloadLeo(e.target.value)}
                   placeholder="Max kg"
@@ -857,6 +868,7 @@ export function HeritageVehiclesView({
                 ].map((bracket) => (
                   <button
                     key={bracket.label}
+                    data-testid="heritage_vehicles.payload_bracket"
                     type="button"
                     onClick={() => {
                       setMinPayloadLeo(bracket.min);
@@ -879,6 +891,7 @@ export function HeritageVehiclesView({
                 </span>
                 {selectedManufacturers.length > 0 && (
                   <button
+                    id="heritage_vehicles.clear_mfg"
                     type="button"
                     onClick={() => setSelectedManufacturers([])}
                     title="Clear selected manufacturers"
@@ -889,6 +902,7 @@ export function HeritageVehiclesView({
                 )}
               </div>
               <input
+                id="heritage_vehicles.manuf_search"
                 type="text"
                 value={manufSearch}
                 onChange={(e) => setManufSearch(e.target.value)}
@@ -905,6 +919,7 @@ export function HeritageVehiclesView({
                     >
                       <div className="flex items-center gap-2 min-w-0">
                         <input
+                          data-testid="heritage_vehicles.mfg_checkbox"
                           type="checkbox"
                           checked={isChecked}
                           onChange={() =>
@@ -929,6 +944,7 @@ export function HeritageVehiclesView({
                 </span>
                 {selectedCountries.length > 0 && (
                   <button
+                    id="heritage_vehicles.clear_countries"
                     type="button"
                     onClick={() => setSelectedCountries([])}
                     title="Clear selected countries"
@@ -948,6 +964,7 @@ export function HeritageVehiclesView({
                     >
                       <div className="flex items-center gap-2 min-w-0">
                         <input
+                          data-testid="heritage_vehicles.country_checkbox"
                           type="checkbox"
                           checked={isChecked}
                           onChange={() =>
@@ -970,6 +987,7 @@ export function HeritageVehiclesView({
                 <span className="text-xs font-semibold text-slate-200">Operational Status</span>
                 {selectedStatuses.length > 0 && (
                   <button
+                    id="heritage_vehicles.clear_statuses"
                     type="button"
                     onClick={() => setSelectedStatuses([])}
                     title="Clear status filter"
@@ -989,6 +1007,7 @@ export function HeritageVehiclesView({
                     >
                       <div className="flex items-center gap-2 min-w-0">
                         <input
+                          data-testid="heritage_vehicles.status_checkbox"
                           type="checkbox"
                           checked={isChecked}
                           onChange={() =>
@@ -1011,6 +1030,7 @@ export function HeritageVehiclesView({
                 <span className="text-xs font-semibold text-slate-200">Booster Type</span>
                 {selectedBoosterTypes.length > 0 && (
                   <button
+                    id="heritage_vehicles.clear_boosters"
                     type="button"
                     onClick={() => setSelectedBoosterTypes([])}
                     title="Clear booster type filter"
@@ -1030,6 +1050,7 @@ export function HeritageVehiclesView({
                     >
                       <div className="flex items-center gap-2 min-w-0">
                         <input
+                          data-testid="heritage_vehicles.booster_checkbox"
                           type="checkbox"
                           checked={isChecked}
                           onChange={() =>
@@ -1067,48 +1088,48 @@ export function HeritageVehiclesView({
           {/* Executive Summary Badges */}
           <div className="grid grid-cols-2 gap-2.5 md:grid-cols-3 lg:grid-cols-6">
             <div className="panel-card p-3">
-              <div className="text-[11px] uppercase tracking-wide text-slate-400">In-Sample Calibration</div>
+              <div className="text-micro uppercase tracking-wide text-slate-400">In-Sample Calibration</div>
               <div className="font-mono text-base font-bold text-sky-300">
                 {validation?.in_sample_structural_mape_pct ? `${validation.in_sample_structural_mape_pct.toFixed(2)}%` : "-"}
               </div>
-              <div className="text-[11px] text-slate-500">Tuned coefficient baseline</div>
+              <div className="text-micro text-slate-500">Tuned coefficient baseline</div>
             </div>
             <div className="panel-card p-3">
-              <div className="text-[11px] uppercase tracking-wide text-slate-400">Independent Holdouts</div>
+              <div className="text-micro uppercase tracking-wide text-slate-400">Independent Holdouts</div>
               <div className="font-mono text-base font-bold text-emerald-300">
                 {validation?.out_of_sample_structural_mape_pct ? `${validation.out_of_sample_structural_mape_pct.toFixed(2)}%` : "-"}
               </div>
-              <div className="text-[11px] text-slate-500">Untuned holdout test cases</div>
+              <div className="text-micro text-slate-500">Untuned holdout test cases</div>
             </div>
             <div className="panel-card p-3">
-              <div className="text-[11px] uppercase tracking-wide text-slate-400">Structural Dry MdAPE</div>
+              <div className="text-micro uppercase tracking-wide text-slate-400">Structural Dry MdAPE</div>
               <div className="font-mono text-base font-bold text-emerald-300">
                 {validation?.structural_mdape_pct ? `${validation.structural_mdape_pct.toFixed(2)}%` : "-"}
               </div>
-              <div className="text-[11px] text-slate-500">Fleet median error</div>
+              <div className="text-micro text-slate-500">Fleet median error</div>
             </div>
             <div className="panel-card p-3">
-              <div className="text-[11px] uppercase tracking-wide text-slate-400">Flight Price MAPE</div>
+              <div className="text-micro uppercase tracking-wide text-slate-400">Flight Price MAPE</div>
               <div className="font-mono text-base font-bold text-emerald-300">
                 {validation?.cost_mape_pct ? `${validation.cost_mape_pct.toFixed(2)}%` : "-"}
               </div>
-              <div className="text-[11px] text-slate-500">MdAPE: {validation?.cost_mdape_pct ? `${validation.cost_mdape_pct.toFixed(1)}%` : "-"}</div>
+              <div className="text-micro text-slate-500">MdAPE: {validation?.cost_mdape_pct ? `${validation.cost_mdape_pct.toFixed(1)}%` : "-"}</div>
             </div>
             <div className="panel-card p-3">
-              <div className="text-[11px] uppercase tracking-wide text-slate-400">Program DDT&amp;E MAPE</div>
+              <div className="text-micro uppercase tracking-wide text-slate-400">Program DDT&amp;E MAPE</div>
               <div className="font-mono text-base font-bold text-sky-300">
                 {validation?.ddte_mape_pct ? `${validation.ddte_mape_pct.toFixed(2)}%` : "-"}
               </div>
-              <div className="text-[11px] text-slate-500">MdAPE: {validation?.ddte_mdape_pct ? `${validation.ddte_mdape_pct.toFixed(1)}%` : "-"}</div>
+              <div className="text-micro text-slate-500">MdAPE: {validation?.ddte_mdape_pct ? `${validation.ddte_mdape_pct.toFixed(1)}%` : "-"}</div>
             </div>
             <div className="panel-card p-3">
-              <div className="text-[11px] uppercase tracking-wide text-slate-400">90% Confidence Interval</div>
+              <div className="text-micro uppercase tracking-wide text-slate-400">90% Confidence Interval</div>
               <div className="font-mono text-xs font-bold text-slate-200">
                 {validation?.p10_structural_error_pct !== undefined
                   ? `${validation.p10_structural_error_pct.toFixed(1)}% to +${validation.p90_structural_error_pct?.toFixed(1)}%`
                   : "-"}
               </div>
-              <div className="text-[11px] text-slate-500">P10 to P90 error bounds</div>
+              <div className="text-micro text-slate-500">P10 to P90 error bounds</div>
             </div>
           </div>
 
@@ -1118,10 +1139,10 @@ export function HeritageVehiclesView({
             </div>
           ) : (
             <div className="panel-card overflow-hidden">
-              <div className="max-h-[650px] overflow-auto">
-                <table className="w-full min-w-[1050px] border-collapse text-left text-xs">
+              <div className=" overflow-auto">
+                <table className="w-full border-collapse text-left text-xs">
                   <thead>
-                    <tr className="sticky top-0 z-20 border-b border-slate-800 bg-slate-950 text-[11px] uppercase text-slate-400">
+                    <tr className="sticky top-0 z-20 border-b border-slate-800 bg-slate-950 text-micro uppercase text-slate-400">
                       <th className="sticky-col-head px-3 py-2.5">Launch Vehicle</th>
                       <th className="px-3 py-2.5">Validation Role</th>
                       <th className="px-3 py-2.5">Class</th>

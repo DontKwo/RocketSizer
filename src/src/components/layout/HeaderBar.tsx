@@ -88,7 +88,7 @@ export function HeaderBar({
 
   return (
     <header className="sticky top-0 z-30 border-b border-slate-800 bg-slate-950/95 backdrop-blur px-4 py-2.5">
-      <div className="mx-auto flex max-w-[1680px] flex-wrap items-center justify-between gap-3">
+      <div className="mx-auto flex max-w-page-xl flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-3">
           <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-sky-500/20 text-sky-400 border border-sky-500/40">
             <Rocket className="h-5 w-5" />
@@ -274,6 +274,7 @@ export function HeaderBar({
             id="header.load_design_input"
             type="file"
             accept=".rsizer,application/json"
+            aria-label="Load vehicle design file"
             className="hidden"
             style={{ display: "none" }}
             onChange={(e) => {

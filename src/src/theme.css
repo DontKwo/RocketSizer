@@ -95,13 +95,13 @@ svg {
 .h-72 { height: 18rem; }
 .h-80 { height: 20rem; }
 .h-96 { height: 25rem; }
-.h-\[430px\] { height: 27.5rem; }
+.h-chart-lg { height: 27.5rem; }
 .max-h-40 { max-height: 10rem; }
 .max-h-56 { max-height: 14rem; }
 .max-h-72 { max-height: 18rem; }
 .max-h-96 { max-height: 24rem; }
 .max-h-\[540px\] { max-height: 36rem; }
-.max-h-\[620px\] { max-height: 38.75rem; }
+.max-h-panel-md { max-height: 38.75rem; }
 .max-h-\[85vh\] { max-height: 85vh; }
 
 .w-2\.5 { width: 0.625rem; }
@@ -125,9 +125,9 @@ svg {
 .w-full { width: 100%; }
 .min-w-0 { min-width: 0; }
 .min-w-\[12rem\] { min-width: 12rem; }
-.min-w-\[680px\] { min-width: 42.5rem; }
+.min-w-table-sm { min-width: 42.5rem; }
 .min-w-\[900px\] { min-width: 56.25rem; }
-.min-w-\[1100px\] { min-width: 68.75rem; }
+.min-w-table-xl { min-width: 68.75rem; }
 .max-w-lg { max-width: 34rem; }
 .max-w-2xl { max-width: 44rem; }
 .max-w-3xl { max-width: 52rem; }
@@ -135,9 +135,9 @@ svg {
 .max-w-5xl { max-width: 68rem; }
 .max-w-6xl { max-width: 76rem; }
 .max-w-7xl { max-width: 84rem; }
-.max-w-\[1600px\] { max-width: 102.5rem; }
-.max-w-\[1640px\] { max-width: 102.5rem; }
-.max-w-\[1680px\] { max-width: 106rem; }
+.max-w-page-md { max-width: 102.5rem; }
+.max-w-page-lg { max-width: 102.5rem; }
+.max-w-page-xl { max-width: 106rem; }
 
 .mx-auto { margin-left: auto; margin-right: auto; }
 .ml-1\.5 { margin-left: 0.42rem; }
@@ -254,7 +254,7 @@ svg {
   .lg\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .lg\:grid-cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .lg\:grid-cols-12 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
-  .lg\:grid-cols-\[24rem_1fr\] { grid-template-columns: minmax(18rem, min(23.5rem, 34vw)) minmax(0, 1fr); }
+  .lg\:grid-cols-sidebar { grid-template-columns: minmax(18rem, min(23.5rem, 34vw)) minmax(0, 1fr); }
   .lg\:grid-cols-\[380px_1fr\] { grid-template-columns: minmax(18rem, min(23.5rem, 34vw)) minmax(0, 1fr); }
   .lg\:col-span-2 { grid-column: span 2 / span 2; }
   .lg\:col-span-3 { grid-column: span 3 / span 3; }
@@ -320,7 +320,7 @@ svg {
 .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .tabular-nums { font-variant-numeric: tabular-nums; }
 
-.select-none { user-select: none; }
+.select-none { user-select: none; } /* noqa: 33 */
 .touch-none { touch-action: none; }
 .cursor-pointer { cursor: pointer; }
 .cursor-grab { cursor: grab; }
@@ -483,7 +483,7 @@ svg {
 
 .text-\[9px\] { font-size: max(12px, 0.72rem); line-height: 1.15rem; }
 .text-\[10px\] { font-size: max(12px, 0.72rem); line-height: 1.18rem; }
-.text-\[11px\] { font-size: max(12px, 0.72rem); line-height: 1.22rem; }
+.text-micro { font-size: max(12px, 0.72rem); line-height: 1.22rem; }
 .text-xs { font-size: max(12px, 0.76rem); line-height: 1.28rem; }
 .text-sm { font-size: 0.94rem; line-height: 1.38rem; }
 .text-base { font-size: 1.05rem; line-height: 1.5rem; }

@@ -38,7 +38,7 @@ interface SubsystemRowDef {
   getMassKg: (stage: StageSizingMetrics, marginFrac: number) => number;
 }
 
-function fmtMassVal(valKg: number, unitSystem: UnitSystem, digits = 0): string {
+function fmtMassVal(valKg: number, unitSystem: UnitSystem, digits: number = 0): string {
   const conv = convertFromSi(valKg, "mass", unitSystem);
   return conv.toLocaleString("en-US", {
     minimumFractionDigits: digits,
@@ -184,8 +184,7 @@ export function DesignJustificationReport({
     if (filteredValidationEntries.length === 0) {
       return { struct: 0, cost: 0, ddte: 0 };
     }
-    const meanAbs = (vals: number[]): number =>
-      vals.length > 0 ? vals.reduce((a, b) => a + b, 0) / vals.length : 0;
+    const meanAbs = (vals: number[]): number => (vals.length > 0 ? vals.reduce((a, b) => a + b, 0) / vals.length : 0);
     return {
       struct: meanAbs(filteredValidationEntries.map((e) => Math.abs(e.total_dry_error_pct))),
       cost: meanAbs(
@@ -286,6 +285,7 @@ export function DesignJustificationReport({
               {result.feasible ? "Feasible Design" : "Constraint Violations"}
             </span>
             <button
+              id="report.copy_input_deck"
               type="button"
               onClick={handleCopyInputDeck}
               title="Copy complete machine-readable configuration and sizing metrics JSON to clipboard"
@@ -294,6 +294,7 @@ export function DesignJustificationReport({
               {copiedDeck ? "Copied Sizing Deck JSON!" : "Copy Input Deck (JSON)"}
             </button>
             <button
+              id="report.download_report"
               type="button"
               onClick={handleDownloadReport}
               title="Download full Markdown engineering feasibility and heritage comparison report"
@@ -307,34 +308,34 @@ export function DesignJustificationReport({
         {/* Dedicated Mass Margin (MGA) Highlight Callout */}
         <div className="grid grid-cols-2 gap-2.5 md:grid-cols-4">
           <div className="rounded border border-slate-800 bg-slate-950/70 p-2.5">
-            <div className="text-[11px] uppercase text-slate-400">Applied Inert Mass Margin</div>
+            <div className="text-micro uppercase text-slate-400">Applied Inert Mass Margin</div>
             <div className="font-mono text-base font-bold text-emerald-300">
               {report.massMargin.appliedMarginPct.toFixed(1)}% MGA
             </div>
-            <div className="text-[11px] text-slate-500">Preliminary design growth allowance</div>
+            <div className="text-micro text-slate-500">Preliminary design growth allowance</div>
           </div>
           <div className="rounded border border-slate-800 bg-slate-950/70 p-2.5">
-            <div className="text-[11px] uppercase text-slate-400">Unmargined Dry Mass</div>
+            <div className="text-micro uppercase text-slate-400">Unmargined Dry Mass</div>
             <div className="font-mono text-base font-bold text-slate-100">
               {fmtMassVal(report.massMargin.unmarginedVehicleDryKg, unitSystem)} {mUnit}
             </div>
-            <div className="text-[11px] text-slate-500">
+            <div className="text-micro text-slate-500">
               PMF {(report.massMargin.unmarginedVehiclePmf * 100).toFixed(2)}%
             </div>
           </div>
           <div className="rounded border border-slate-800 bg-slate-950/70 p-2.5">
-            <div className="text-[11px] uppercase text-slate-400">MGA Reserve Buffer</div>
+            <div className="text-micro uppercase text-slate-400">MGA Reserve Buffer</div>
             <div className="font-mono text-base font-bold text-amber-300">
               +{fmtMassVal(report.massMargin.marginReserveKg, unitSystem)} {mUnit}
             </div>
-            <div className="text-[11px] text-slate-500">Unallocated structural growth budget</div>
+            <div className="text-micro text-slate-500">Unallocated structural growth budget</div>
           </div>
           <div className="rounded border border-slate-800 bg-slate-950/70 p-2.5">
-            <div className="text-[11px] uppercase text-slate-400">Margined Dry Mass</div>
+            <div className="text-micro uppercase text-slate-400">Margined Dry Mass</div>
             <div className="font-mono text-base font-bold text-sky-300">
               {fmtMassVal(report.massMargin.marginedVehicleDryKg, unitSystem)} {mUnit}
             </div>
-            <div className="text-[11px] text-slate-500">
+            <div className="text-micro text-slate-500">
               PMF {(report.massMargin.marginedVehiclePmf * 100).toFixed(2)}%
             </div>
           </div>
@@ -346,12 +347,12 @@ export function DesignJustificationReport({
             <div key={sec.id} className="rounded-lg border border-slate-800 bg-slate-950/60 p-3 space-y-2">
               <div className="flex items-center justify-between gap-2">
                 <h4 className="text-xs font-bold uppercase tracking-wide text-slate-100">{sec.title}</h4>
-                <span className={`rounded border px-2 py-0.5 text-[11px] font-semibold ${badgeClasses(sec.tone)}`}>
+                <span className={`rounded border px-2 py-0.5 text-micro font-semibold ${badgeClasses(sec.tone)}`}>
                   {sec.badge}
                 </span>
               </div>
               <p className="text-xs leading-relaxed text-slate-300">{sec.summary}</p>
-              <ul className="list-disc pl-4 space-y-1 text-[11px] text-slate-400">
+              <ul className="list-disc pl-4 space-y-1 text-micro text-slate-400">
                 {sec.bullets.map((b, bIdx) => (
                   <li key={bIdx}>{b}</li>
                 ))}
@@ -368,15 +369,15 @@ export function DesignJustificationReport({
             <h4 className="text-xs font-bold uppercase tracking-wide text-sky-300">
               Table 1 - Bottom-Up 19-Subsystem Structural Mass Estimator ({mUnit})
             </h4>
-            <p className="text-[11px] text-slate-400">
+            <p className="text-micro text-slate-400">
               Physics-coupled component weights from tapered hydrostatic hoop stress, Farrar wide-column skirt buckling, engine thrust/flow scaling, and applied MGA.
             </p>
           </div>
         </div>
         <div className="overflow-x-auto rounded border border-slate-800">
-          <table className="w-full min-w-[680px] border-collapse text-left text-xs">
+          <table className="w-full min-w-table-sm border-collapse text-left text-xs">
             <thead>
-              <tr className="border-b border-slate-800 bg-slate-950/90 text-[11px] uppercase text-slate-400">
+              <tr className="border-b border-slate-800 bg-slate-950/90 text-micro uppercase text-slate-400">
                 <th className="sticky-col-head px-3 py-2">Structural Subsystem / Mass Line</th>
                 {result.stages.map((st) => (
                   <th key={st.stage_number} className="px-3 py-2 text-right">
@@ -392,10 +393,7 @@ export function DesignJustificationReport({
                 const isDryLine = row.label.startsWith("Stage Dry Total");
                 const isMarginLine = row.label.startsWith("Inert Mass Margin");
                 const fairingContrib = isDryLine ? result.fairing.mass_kg : 0;
-                const stageSum = result.stages.reduce(
-                  (acc, st) => acc + row.getMassKg(st, config.mass_margin_frac),
-                  0
-                );
+                const stageSum = result.stages.reduce((acc, st) => acc + row.getMassKg(st, config.mass_margin_frac), 0);
                 const total = stageSum + fairingContrib;
                 return (
                   <tr
@@ -466,9 +464,9 @@ export function DesignJustificationReport({
           <p className="mt-1 text-xs leading-relaxed text-slate-300">{report.heritageComparativeProse}</p>
         </div>
         <div className="overflow-x-auto rounded border border-slate-800">
-          <table className="w-full min-w-[1100px] border-collapse text-left text-xs">
+          <table className="w-full min-w-table-xl border-collapse text-left text-xs">
             <thead>
-              <tr className="border-b border-slate-800 bg-slate-950/90 text-[11px] uppercase text-slate-400">
+              <tr className="border-b border-slate-800 bg-slate-950/90 text-micro uppercase text-slate-400">
                 <th className="sticky-col-head px-3 py-2">Vehicle</th>
                 <th className="px-3 py-2">Category</th>
                 <th className="px-3 py-2">Config</th>
@@ -517,7 +515,7 @@ export function DesignJustificationReport({
                   <tr key={v.id.value} className="hover:bg-slate-800/40">
                     <td className="sticky-col-cell px-3 py-2 font-sans">
                       <div className="font-semibold text-slate-100">{v.name.value}</div>
-                      <div className="text-[11px] text-slate-400">
+                      <div className="text-micro text-slate-400">
                         {v.variant.value} ({similarityScore}% match)
                       </div>
                     </td>
@@ -557,7 +555,7 @@ export function DesignJustificationReport({
             <h4 className="text-xs font-bold uppercase tracking-wide text-sky-300">
               Table 3 - Heritage Fleet Structural &amp; Cost Model Validation Matrix
             </h4>
-            <p className="text-[11px] text-slate-400">
+            <p className="text-micro text-slate-400">
               Live comparison of the bottom-up 19-subsystem structural estimator and TRANSCOST-derived cost CERs against flight-proven heritage vehicles.
             </p>
           </div>
@@ -573,6 +571,7 @@ export function DesignJustificationReport({
             ).map(([modeKey, label]) => (
               <button
                 key={modeKey}
+                data-testid="report.validation_filter"
                 type="button"
                 onClick={() => setFilterMode(modeKey)}
                 className={`rounded border px-2.5 py-1 text-xs font-medium ${
@@ -590,44 +589,44 @@ export function DesignJustificationReport({
         {/* MAPE Summary Badges */}
         <div className="grid grid-cols-2 gap-2.5 md:grid-cols-3 lg:grid-cols-6">
           <div className="rounded border border-slate-800 bg-slate-950/70 p-2.5">
-            <div className="text-[11px] text-slate-400">Calibration MAPE</div>
+            <div className="text-micro text-slate-400">Calibration MAPE</div>
             <div className="font-mono text-base font-bold text-sky-300">
               {validation?.in_sample_structural_mape_pct ? `${validation.in_sample_structural_mape_pct.toFixed(2)}%` : "-"}
             </div>
-            <div className="text-[11px] text-slate-500">In-sample tuned baseline</div>
+            <div className="text-micro text-slate-500">In-sample tuned baseline</div>
           </div>
           <div className="rounded border border-slate-800 bg-slate-950/70 p-2.5">
-            <div className="text-[11px] text-slate-400">Holdout MAPE</div>
+            <div className="text-micro text-slate-400">Holdout MAPE</div>
             <div className="font-mono text-base font-bold text-emerald-300">
               {validation?.out_of_sample_structural_mape_pct ? `${validation.out_of_sample_structural_mape_pct.toFixed(2)}%` : "-"}
             </div>
-            <div className="text-[11px] text-slate-500">Untuned holdout cases</div>
+            <div className="text-micro text-slate-500">Untuned holdout cases</div>
           </div>
           <div className="rounded border border-slate-800 bg-slate-950/70 p-2.5">
-            <div className="text-[11px] text-slate-400">Dry Mass MdAPE</div>
+            <div className="text-micro text-slate-400">Dry Mass MdAPE</div>
             <div className="font-mono text-base font-bold text-emerald-300">
               {validation?.structural_mdape_pct ? `${validation.structural_mdape_pct.toFixed(2)}%` : "-"}
             </div>
-            <div className="text-[11px] text-slate-500">Fleet median error</div>
+            <div className="text-micro text-slate-500">Fleet median error</div>
           </div>
           <div className="rounded border border-slate-800 bg-slate-950/70 p-2.5">
-            <div className="text-[11px] text-slate-400">Flight Cost MAPE</div>
+            <div className="text-micro text-slate-400">Flight Cost MAPE</div>
             <div className="font-mono text-base font-bold text-emerald-300">{filteredMape.cost.toFixed(2)}%</div>
-            <div className="text-[11px] text-slate-500">MdAPE: {validation?.cost_mdape_pct ? `${validation.cost_mdape_pct.toFixed(1)}%` : "-"}</div>
+            <div className="text-micro text-slate-500">MdAPE: {validation?.cost_mdape_pct ? `${validation.cost_mdape_pct.toFixed(1)}%` : "-"}</div>
           </div>
           <div className="rounded border border-slate-800 bg-slate-950/70 p-2.5">
-            <div className="text-[11px] text-slate-400">DDT&amp;E MAPE</div>
+            <div className="text-micro text-slate-400">DDT&amp;E MAPE</div>
             <div className="font-mono text-base font-bold text-sky-300">{filteredMape.ddte.toFixed(2)}%</div>
-            <div className="text-[11px] text-slate-500">MdAPE: {validation?.ddte_mdape_pct ? `${validation.ddte_mdape_pct.toFixed(1)}%` : "-"}</div>
+            <div className="text-micro text-slate-500">MdAPE: {validation?.ddte_mdape_pct ? `${validation.ddte_mdape_pct.toFixed(1)}%` : "-"}</div>
           </div>
           <div className="rounded border border-slate-800 bg-slate-950/70 p-2.5">
-            <div className="text-[11px] text-slate-400">90% Confidence Bounds</div>
+            <div className="text-micro text-slate-400">90% Confidence Bounds</div>
             <div className="font-mono text-xs font-bold text-slate-200">
               {validation?.p10_structural_error_pct !== undefined
                 ? `${validation.p10_structural_error_pct.toFixed(1)}% to +${validation.p90_structural_error_pct?.toFixed(1)}%`
                 : "-"}
             </div>
-            <div className="text-[11px] text-slate-500">P10 to P90 interval</div>
+            <div className="text-micro text-slate-500">P10 to P90 interval</div>
           </div>
         </div>
 
@@ -641,9 +640,9 @@ export function DesignJustificationReport({
           </div>
         ) : (
           <div className="max-h-96 overflow-auto rounded border border-slate-800">
-            <table className="w-full min-w-[1100px] border-collapse text-left text-xs">
+            <table className="w-full min-w-table-xl border-collapse text-left text-xs">
               <thead>
-                <tr className="sticky top-0 z-20 border-b border-slate-800 bg-slate-950 text-[11px] uppercase text-slate-400">
+                <tr className="sticky top-0 z-20 border-b border-slate-800 bg-slate-950 text-micro uppercase text-slate-400">
                   <th className="sticky-col-head px-3 py-2">Heritage Vehicle</th>
                   <th className="px-3 py-2">Role</th>
                   <th className="px-3 py-2">Class</th>
@@ -731,7 +730,7 @@ export function DesignJustificationReport({
               <h4 className="text-xs font-bold uppercase tracking-wide text-sky-300">
                 Table 4 - Statistical Uncertainty Quantification &amp; Confidence Intervals
               </h4>
-              <p className="text-[11px] text-slate-400">
+              <p className="text-micro text-slate-400">
                 Propagated design distributions accounting for specific impulse variance, AIAA S-020 structural growth allowance, trajectory flight dispersions, and CER standard error.
               </p>
             </div>
@@ -740,7 +739,7 @@ export function DesignJustificationReport({
           <div className="overflow-x-auto rounded border border-slate-800">
             <table className="w-full border-collapse text-left text-xs">
               <thead>
-                <tr className="border-b border-slate-800 bg-slate-950 text-[11px] uppercase text-slate-400">
+                <tr className="border-b border-slate-800 bg-slate-950 text-micro uppercase text-slate-400">
                   <th className="px-3 py-2">Vehicle Performance Metric</th>
                   <th className="px-3 py-2 text-right">P10 (Optimistic)</th>
                   <th className="px-3 py-2 text-right">P50 (Nominal / Median)</th>
@@ -804,7 +803,7 @@ export function DesignJustificationReport({
 
           <div className="rounded border border-slate-800 bg-slate-950/60 p-3 text-xs text-slate-400 space-y-1.5">
             <div className="font-semibold text-slate-300">Model Uncertainty Assumptions &amp; Dispersion Bounds:</div>
-            <ul className="list-disc pl-5 space-y-0.5 text-[11px] text-slate-400">
+            <ul className="list-disc pl-5 space-y-0.5 text-micro text-slate-400">
               {result.uncertainty.dispersion_assumptions.map((asm, idx) => (
                 <li key={idx}>{asm}</li>
               ))}
@@ -818,7 +817,7 @@ export function DesignJustificationReport({
         <div className="flex items-center gap-2 font-bold uppercase tracking-wider text-amber-300">
           <span>Engineering Fidelity Scope &amp; Conceptual Model Boundaries</span>
         </div>
-        <p className="text-[11px] leading-relaxed text-amber-200/80">
+        <p className="text-micro leading-relaxed text-amber-200/80">
           RocketSizer is preliminary conceptual architecture synthesis and trade-study software. Sizing utilizes closed-form Barlow pressure vessel mechanics, NASA SP-8007 cylinder buckling criteria, 2-DOF gravity-turn ascent integration, and calibrated TRANSCOST / NAFCOM Cost Estimating Relationships. Excludes 3D Finite Element Analysis (FEA), 6-DOF closed-loop guidance, and solid grain burn regression geometry. Not an authority for flight certification.
         </p>
       </div>

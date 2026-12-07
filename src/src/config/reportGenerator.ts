@@ -72,25 +72,25 @@ export function classifyPayloadCategory(payloadLeoKg: number): string {
   return "Super-Heavy";
 }
 
-function fmtMass(massKg: number, unitSystem: UnitSystem, digits = 0): string {
-  const val = convertFromSi(massKg, "mass", unitSystem);
-  return `${val.toLocaleString("en-US", {
+function fmtMass(massKg: number, unitSystem: UnitSystem, digits: number = 0): string {
+  const convertedMass = convertFromSi(massKg, "mass", unitSystem);
+  return `${convertedMass.toLocaleString("en-US", {
     minimumFractionDigits: digits,
     maximumFractionDigits: digits,
   })} ${unitLabel("mass", unitSystem)}`;
 }
 
-function fmtLen(lenM: number, unitSystem: UnitSystem, digits = 2): string {
-  const val = convertFromSi(lenM, "length", unitSystem);
-  return `${val.toLocaleString("en-US", {
+function fmtLen(lenM: number, unitSystem: UnitSystem, digits: number = 2): string {
+  const convertedLen = convertFromSi(lenM, "length", unitSystem);
+  return `${convertedLen.toLocaleString("en-US", {
     minimumFractionDigits: digits,
     maximumFractionDigits: digits,
   })} ${unitLabel("length", unitSystem)}`;
 }
 
-function fmtVel(velMs: number, unitSystem: UnitSystem, digits = 0): string {
-  const val = convertFromSi(velMs, "velocity", unitSystem);
-  return `${val.toLocaleString("en-US", {
+function fmtVel(velMs: number, unitSystem: UnitSystem, digits: number = 0): string {
+  const convertedVel = convertFromSi(velMs, "velocity", unitSystem);
+  return `${convertedVel.toLocaleString("en-US", {
     minimumFractionDigits: digits,
     maximumFractionDigits: digits,
   })} ${unitLabel("velocity", unitSystem)}`;
@@ -156,7 +156,7 @@ export function matchPeerHeritageVehicles(
   config: VehicleConfiguration,
   result: VehicleSizingResult,
   vehicles: ProvenanceVehicle[],
-  limit = 5
+  limit: number = 5
 ): PeerHeritageMatch[] {
   const designCategory = classifyPayloadCategory(result.payload_mass_kg);
   const s1PropFam = result.stages[0]?.propellant ?? "lox_rp1";
@@ -328,12 +328,9 @@ export function generateDesignJustificationReport(
   let heritageComparativeProse = `No heritage peer matches available for ${category} comparison.`;
   if (peerVehicles.length > 0) {
     const closest = peerVehicles[0].vehicle;
-    const avgPeerPlFrac =
-      peerVehicles.reduce((acc, p) => acc + p.vehicle.payload_fraction_leo.value, 0) / peerVehicles.length;
-    const avgPeerCostAdj =
-      peerVehicles.reduce((acc, p) => acc + p.vehicle.launch_cost_adj_usd.value, 0) / peerVehicles.length;
-    const avgPeerSpecCost =
-      peerVehicles.reduce((acc, p) => acc + p.vehicle.cost_per_kg_leo_usd.value, 0) / peerVehicles.length;
+    const avgPeerPlFrac = peerVehicles.reduce((acc, p) => acc + p.vehicle.payload_fraction_leo.value, 0) / peerVehicles.length;
+    const avgPeerCostAdj = peerVehicles.reduce((acc, p) => acc + p.vehicle.launch_cost_adj_usd.value, 0) / peerVehicles.length;
+    const avgPeerSpecCost = peerVehicles.reduce((acc, p) => acc + p.vehicle.cost_per_kg_leo_usd.value, 0) / peerVehicles.length;
     const designSpecCost = result.cost_breakdown.cost_per_kg_payload_usd;
     const plDeltaPct = ((result.payload_fraction - avgPeerPlFrac) / Math.max(1e-6, avgPeerPlFrac)) * 100.0;
     const costDeltaPct = ((marketPrice - avgPeerCostAdj) / Math.max(1, avgPeerCostAdj)) * 100.0;

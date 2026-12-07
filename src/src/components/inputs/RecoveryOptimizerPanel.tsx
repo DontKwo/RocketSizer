@@ -147,7 +147,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
   const s3Mode = config.stages[2]?.recovery_mode ?? "expendable";
   const bstMode = config.booster_recovery_mode ?? "expendable";
 
-  const fmtUsd = (val: number): string => formatValueWithUnit(val * inflationFactor, "cost", unitSystem);
+  const fmtUsd = (usdValue: number): string => formatValueWithUnit(usdValue * inflationFactor, "cost", unitSystem);
 
   return (
     <div className="surface-card p-3 space-y-3 border border-cyan-800/50 bg-slate-900/50">
@@ -164,6 +164,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
           <button
             type="button"
             id={`${idPrefix}.rec_opt_auto`}
+            data-testid="recovery.opt_auto"
             onClick={() => onChangeConfig({ ...config, recovery_optimizer_enabled: true })}
             title="Automatically evaluate all combinations of stage/booster/fairing reuse and select the lowest campaign cost mode"
             className={`rounded-lg px-3.5 py-1.5 text-xs font-semibold border transition shadow-sm ${
@@ -177,6 +178,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
           <button
             type="button"
             id={`${idPrefix}.rec_opt_manual`}
+            data-testid="recovery.opt_manual"
             onClick={() => onChangeConfig({ ...config, recovery_optimizer_enabled: false })}
             title="Enable manual element-by-element recovery buttons for each booster, stage core, and fairing"
             className={`rounded-lg px-3.5 py-1.5 text-xs font-semibold border transition shadow-sm ${
@@ -197,19 +199,20 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
             <span className="text-xs font-bold uppercase tracking-wider text-sky-300">
               Campaign Operations &amp; Fleet Economics
             </span>
-            <p className="text-[11px] text-slate-400">
+            <p className="text-micro text-slate-400">
               Total flight cadence, core reuse thresholds, and turnaround refurbishment economics
             </p>
           </div>
           <button
             type="button"
             id={`${idPrefix}.toggle_advanced_fleet`}
+            data-testid="recovery.toggle_advanced_fleet"
             onClick={() => setShowAdvancedFleet((v) => !v)}
             title="Toggle advanced core reuse, refurbishment fraction, and recovery fleet cost overrides"
             className="inline-flex items-center gap-1 rounded border border-slate-700 bg-slate-900 px-2.5 py-1 text-xs font-medium text-slate-300 hover:text-white"
           >
             <span>{showAdvancedFleet ? "Hide Advanced Options" : "Show Advanced Options"}</span>
-            <span className="text-[11px] text-sky-400 font-mono">
+            <span className="text-micro text-sky-400 font-mono">
               (Heritage: {heritageReuses}x, {heritageRefurbPct}%)
             </span>
           </button>
@@ -219,16 +222,18 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
           <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5">
             <label
-              className="text-[11px] font-semibold text-slate-300 leading-tight mb-1 min-h-[2.25rem] flex items-center"
+              className="text-micro font-semibold text-slate-300 leading-tight mb-1 flex items-center"
               title="Total planned launches across program lifetime for amortizing development and ground infrastructure costs."
             >
               Planned Program Launches
             </label>
             <div className="mt-auto">
               <input
+                id="recovery.production_qty"
                 type="number"
                 min={1}
                 max={500}
+                onWheel={(e) => e.currentTarget.blur()}
                 value={config.production_quantity}
                 onChange={(e) =>
                   onChangeConfig({
@@ -244,16 +249,18 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
 
           <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5">
             <label
-              className="text-[11px] font-semibold text-slate-300 leading-tight mb-1 min-h-[2.25rem] flex items-center"
+              className="text-micro font-semibold text-slate-300 leading-tight mb-1 flex items-center"
               title="Target flight count before hardware retirement for each recovered booster or stage core."
             >
               Target Flights per Core
             </label>
             <div className="mt-auto">
               <input
+                id="recovery.expected_reuses"
                 type="number"
                 min={1}
                 max={200}
+                onWheel={(e) => e.currentTarget.blur()}
                 value={config.expected_reuses}
                 onChange={(e) =>
                   onChangeConfig({
@@ -269,17 +276,19 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
 
           <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5">
             <label
-              className="text-[11px] font-semibold text-slate-300 leading-tight mb-1 min-h-[2.25rem] flex items-center"
+              className="text-micro font-semibold text-slate-300 leading-tight mb-1 flex items-center"
               title="Turnaround inspection and replacement cost per flight as a percentage of first-unit stage hardware cost."
             >
               Turnaround Refurbishment (%)
             </label>
             <div className="mt-auto">
               <input
+                id="recovery.refurb_pct"
                 type="number"
                 min={1}
                 max={60}
                 step={0.5}
+                onWheel={(e) => e.currentTarget.blur()}
                 value={
                   adv.refurb_cost_frac_override !== null && adv.refurb_cost_frac_override !== undefined
                     ? Number((adv.refurb_cost_frac_override * 100).toFixed(1))
@@ -300,17 +309,19 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
 
           <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5">
             <label
-              className="text-[11px] font-semibold text-slate-300 leading-tight mb-1 min-h-[2.25rem] flex items-center"
+              className="text-micro font-semibold text-slate-300 leading-tight mb-1 flex items-center"
               title="Autonomous spaceport drone ship, tugboat fleet, or landing pad recovery crew operations cost per flight."
             >
               Recovery Fleet Operations ($M/flt)
             </label>
             <div className="mt-auto">
               <input
+                id="recovery.ops_per_flight"
                 type="number"
                 min={0}
                 max={25}
                 step={0.05}
+                onWheel={(e) => e.currentTarget.blur()}
                 value={Number((adv.recovery_ops_per_flight_usd / 1e6).toFixed(2))}
                 onChange={(e) =>
                   onChangeConfig({
@@ -332,10 +343,11 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
         {showAdvancedFleet && (
           <div className="rounded-lg border border-slate-800/90 bg-slate-900/40 p-3 space-y-2.5">
             <div className="flex items-center justify-between border-b border-slate-800 pb-1.5">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
+              <span className="text-micro font-bold uppercase tracking-wider text-amber-300">
                 Heritage Baseline Overrides &amp; Development Surcharges
               </span>
               <button
+                id="recovery.reset_fleet_defaults"
                 type="button"
                 onClick={() =>
                   onChangeConfig({
@@ -350,27 +362,27 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
                   })
                 }
                 title="Restore fleet economics parameters to validated heritage values matching this vehicle payload class"
-                className="btn-secondary text-[11px] px-2 py-0.5"
+                className="btn-secondary text-micro px-2 py-0.5"
               >
                 Reset to Heritage Defaults
               </button>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
               <div className="flex flex-col justify-between rounded border border-slate-800/80 bg-slate-950/60 p-2">
-                <span className="text-[11px] text-slate-300 font-medium">Core Lifetime Limit</span>
-                <span className="text-[11px] text-slate-400">Class heritage: {heritageReuses} reuses</span>
+                <span className="text-micro text-slate-300 font-medium">Core Lifetime Limit</span>
+                <span className="text-micro text-slate-400">Class heritage: {heritageReuses} reuses</span>
                 <span className="mt-1 font-mono text-xs text-sky-300">Active: {config.expected_reuses} flights/core</span>
               </div>
               <div className="flex flex-col justify-between rounded border border-slate-800/80 bg-slate-950/60 p-2">
-                <span className="text-[11px] text-slate-300 font-medium">Refurbishment Rate</span>
-                <span className="text-[11px] text-slate-400">Class heritage: {heritageRefurbPct}% hardware/flt</span>
+                <span className="text-micro text-slate-300 font-medium">Refurbishment Rate</span>
+                <span className="text-micro text-slate-400">Class heritage: {heritageRefurbPct}% hardware/flt</span>
                 <span className="mt-1 font-mono text-xs text-amber-300">
                   Active: {adv.refurb_cost_frac_override !== null ? `${(adv.refurb_cost_frac_override * 100).toFixed(1)}%` : `${heritageRefurbPct}% (Default)`}
                 </span>
               </div>
               <div className="flex flex-col justify-between rounded border border-slate-800/80 bg-slate-950/60 p-2">
-                <span className="text-[11px] text-slate-300 font-medium">Recovery Fleet &amp; Pad Cost</span>
-                <span className="text-[11px] text-slate-400">Class heritage: ${heritageOpsM}M / flight</span>
+                <span className="text-micro text-slate-300 font-medium">Recovery Fleet &amp; Pad Cost</span>
+                <span className="text-micro text-slate-400">Class heritage: ${heritageOpsM}M / flight</span>
                 <span className="mt-1 font-mono text-xs text-emerald-300">
                   Active: ${(adv.recovery_ops_per_flight_usd / 1e6).toFixed(2)}M / launch
                 </span>
@@ -387,7 +399,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
             <span className="text-xs font-bold uppercase tracking-wider text-amber-300">
               Manual Element Recoverability Matrix
             </span>
-            <span className="text-[11px] text-slate-400">
+            <span className="text-micro text-slate-400">
               Explicit element-by-element recovery mode assignments
             </span>
           </div>
@@ -395,9 +407,9 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
           <div className="space-y-2.5 pt-1">
             {/* Boosters Row */}
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 rounded-lg border border-slate-800 bg-slate-900/60 p-3">
-              <div className="min-w-[160px]">
+              <div className="">
                 <div className="text-xs font-bold text-slate-100">Strap-On Boosters</div>
-                <div className="text-[11px] text-slate-400">
+                <div className="text-micro text-slate-400">
                   {config.booster_count > 0 ? `${config.booster_count}x boosters configured` : "0 boosters active"}
                 </div>
               </div>
@@ -428,6 +440,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
                   return (
                     <button
                       key={opt.value}
+                      data-testid="recovery.booster_mode"
                       type="button"
                       title={opt.tooltip}
                       onClick={() => updateBoosterRec(opt.value)}
@@ -446,9 +459,9 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
 
             {/* Stage 1 Core Row */}
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 rounded-lg border border-slate-800 bg-slate-900/60 p-3">
-              <div className="min-w-[160px]">
+              <div className="">
                 <div className="text-xs font-bold text-slate-100">Stage 1 Booster Core</div>
-                <div className="text-[11px] text-slate-400">Primary ascent first stage</div>
+                <div className="text-micro text-slate-400">Primary ascent first stage</div>
               </div>
               <div className="flex flex-wrap items-center gap-2 flex-1 justify-start md:justify-end">
                 {[
@@ -477,6 +490,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
                   return (
                     <button
                       key={opt.value}
+                      data-testid="recovery.s1_mode"
                       type="button"
                       title={opt.tooltip}
                       onClick={() => updateStageRec(0, opt.value)}
@@ -495,9 +509,9 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
 
             {/* Stage 2 Core Row */}
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 rounded-lg border border-slate-800 bg-slate-900/60 p-3">
-              <div className="min-w-[160px]">
+              <div className="">
                 <div className="text-xs font-bold text-slate-100">Stage 2 Upper Core</div>
-                <div className="text-[11px] text-slate-400">Orbital insertion stage</div>
+                <div className="text-micro text-slate-400">Orbital insertion stage</div>
               </div>
               <div className="flex flex-wrap items-center gap-2 flex-1 justify-start md:justify-end">
                 {[
@@ -521,6 +535,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
                   return (
                     <button
                       key={opt.value}
+                      data-testid="recovery.s2_mode"
                       type="button"
                       title={opt.tooltip}
                       onClick={() => updateStageRec(1, opt.value)}
@@ -540,9 +555,9 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
             {/* Stage 3 Core Row (if 3-stage) */}
             {config.stages.length >= 3 && (
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 rounded-lg border border-slate-800 bg-slate-900/60 p-3">
-                <div className="min-w-[160px]">
+                <div className="">
                   <div className="text-xs font-bold text-slate-100">Stage 3 Upper Core</div>
-                  <div className="text-[11px] text-slate-400">Escape / kick stage</div>
+                  <div className="text-micro text-slate-400">Escape / kick stage</div>
                 </div>
                 <div className="flex flex-wrap items-center gap-2 flex-1 justify-start md:justify-end">
                   {[
@@ -566,6 +581,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
                     return (
                       <button
                         key={opt.value}
+                        data-testid="recovery.s3_mode"
                         type="button"
                         title={opt.tooltip}
                         onClick={() => updateStageRec(2, opt.value)}
@@ -585,12 +601,13 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
 
             {/* Payload Fairing Row */}
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 rounded-lg border border-slate-800 bg-slate-900/60 p-3">
-              <div className="min-w-[160px]">
+              <div className="">
                 <div className="text-xs font-bold text-slate-100">Payload Fairing</div>
-                <div className="text-[11px] text-slate-400">Aerodynamic composite shell</div>
+                <div className="text-micro text-slate-400">Aerodynamic composite shell</div>
               </div>
               <div className="flex flex-wrap items-center gap-2 flex-1 justify-start md:justify-end">
                 <button
+                  id="recovery.fairing_expendable"
                   type="button"
                   title="Expendable Fairing: Halves are jettisoned at stage separation and impact the ocean unrecovered. Zero recovery mass penalty."
                   onClick={() => onChangeConfig({ ...config, fairing_reusable: false })}
@@ -603,6 +620,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
                   Expendable Shell
                 </button>
                 <button
+                  id="recovery.fairing_reusable"
                   type="button"
                   title="Reusable Fairing: Carbon-composite halves are equipped with cold-gas thrusters and steerable parafoils for soft ocean or ship catch, saving ~$6M per launch."
                   onClick={() => onChangeConfig({ ...config, fairing_reusable: true })}
@@ -632,6 +650,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
               </span>
             </div>
             <button
+              id="recovery.toggle_trade_matrix"
               type="button"
               onClick={() => setShowTable((v) => !v)}
               title="Expand or collapse detailed strategy comparison table"
@@ -651,24 +670,24 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
               </div>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
                 <div className="p-2 rounded bg-slate-900/90 border border-slate-800">
-                  <div className="text-[11px] uppercase text-slate-400">Baseline Flight Cost</div>
+                  <div className="text-micro uppercase text-slate-400">Baseline Flight Cost</div>
                   <div className="font-mono font-bold text-sm text-cyan-300">{fmtUsd(recommended.cost_per_flight_usd)}</div>
-                  <div className="text-[11px] text-slate-400">Recurring per launch</div>
+                  <div className="text-micro text-slate-400">Recurring per launch</div>
                 </div>
                 <div className="p-2 rounded bg-slate-900/90 border border-slate-800">
-                  <div className="text-[11px] uppercase text-slate-400">Total Program DDT&amp;E</div>
+                  <div className="text-micro uppercase text-slate-400">Total Program DDT&amp;E</div>
                   <div className="font-mono font-bold text-sm text-amber-300">{fmtUsd(recommended.ddte_usd)}</div>
-                  <div className="text-[11px] text-slate-400">Expendable baseline dev</div>
+                  <div className="text-micro text-slate-400">Expendable baseline dev</div>
                 </div>
                 <div className="p-2 rounded bg-slate-900/90 border border-slate-800">
-                  <div className="text-[11px] uppercase text-slate-400">Total Campaign Cost</div>
+                  <div className="text-micro uppercase text-slate-400">Total Campaign Cost</div>
                   <div className="font-mono font-bold text-sm text-slate-100">{fmtUsd(recommended.total_campaign_cost_usd)}</div>
-                  <div className="text-[11px] text-slate-400">Over {report.planned_flights} flights</div>
+                  <div className="text-micro text-slate-400">Over {report.planned_flights} flights</div>
                 </div>
                 <div className="p-2 rounded bg-slate-900/90 border border-slate-800">
-                  <div className="text-[11px] uppercase text-slate-400">Ascent Prop Fraction</div>
+                  <div className="text-micro uppercase text-slate-400">Ascent Prop Fraction</div>
                   <div className="font-mono font-bold text-sm text-emerald-300">100.0%</div>
-                  <div className="text-[11px] text-slate-400">0 kg recovery reserve</div>
+                  <div className="text-micro text-slate-400">0 kg recovery reserve</div>
                 </div>
               </div>
             </div>
@@ -678,74 +697,68 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
                 className="p-2 rounded bg-slate-900/90 border border-slate-800"
                 title="Total program lifecycle cost difference across all planned launches compared to an all-expendable baseline."
               >
-                <div className="text-[11px] uppercase text-slate-400">Net Program Savings</div>
+                <div className="text-micro uppercase text-slate-400">Net Program Savings</div>
                 <div className={`font-mono font-bold text-sm ${recommended.net_campaign_savings_usd >= 0 ? "text-emerald-300" : "text-amber-300"}`}>
                   {recommended.net_campaign_savings_usd >= 0 ? "+" : "-"}{fmtUsd(Math.abs(recommended.net_campaign_savings_usd))}
                 </div>
-                <div className="text-[11px] text-slate-400">Over {report.planned_flights} flights (FY{currencyYear})</div>
+                <div className="text-micro text-slate-400">Over {report.planned_flights} flights (FY{currencyYear})</div>
               </div>
               <div
                 className="p-2 rounded bg-slate-900/90 border border-slate-800"
                 title="Additional upfront Design, Development, Test, and Evaluation (DDT&E) investment required to engineer landing gear, grid fins, and recovery software."
               >
-                <div className="text-[11px] uppercase text-slate-400">Extra Dev Cost (DDT&amp;E)</div>
+                <div className="text-micro uppercase text-slate-400">Extra Dev Cost (DDT&amp;E)</div>
                 <div className="font-mono font-bold text-sm text-amber-300">
                   +{fmtUsd(recommended.extra_ddte_usd)}
                 </div>
-                <div className="text-[11px] text-slate-400">Total DDT&amp;E: {fmtUsd(recommended.ddte_usd)}</div>
+                <div className="text-micro text-slate-400">Total DDT&amp;E: {fmtUsd(recommended.ddte_usd)}</div>
               </div>
               <div
                 className="p-2 rounded bg-slate-900/90 border border-slate-800"
                 title="Increase in vehicle liftoff mass (GLOW) necessary to deliver identical target payload to orbit while carrying extra recovery structural dry hardware and landing propellant reserves."
               >
-                <div className="text-[11px] uppercase text-slate-400">Extra GLOW vs Expendable</div>
+                <div className="text-micro uppercase text-slate-400">Extra GLOW vs Expendable</div>
                 <div className="font-mono font-bold text-sm text-slate-100">
                   +{formatValueWithUnit(recommended.delta_glow_kg, "mass", unitSystem, 0)}
                 </div>
-                <div className="text-[11px] text-slate-400">+{recommended.delta_glow_pct.toFixed(1)}% liftoff mass</div>
+                <div className="text-micro text-slate-400">+{recommended.delta_glow_pct.toFixed(1)}% liftoff mass</div>
               </div>
               <div
                 className="p-2 rounded bg-slate-900/90 border border-slate-800"
                 title="Reduction in payload deliverable to orbit when holding vehicle GLOW constant at expendable size."
               >
-                <div className="text-[11px] uppercase text-slate-400">Payload Penalty (Fixed GLOW)</div>
+                <div className="text-micro uppercase text-slate-400">Payload Penalty (Fixed GLOW)</div>
                 <div className="font-mono font-bold text-sm text-rose-300">
                   -{formatValueWithUnit(recommended.payload_lost_kg, "mass", unitSystem, 0)}
                 </div>
-                <div className="text-[11px] text-slate-400">-{recommended.payload_lost_pct.toFixed(1)}% payload capacity</div>
+                <div className="text-micro text-slate-400">-{recommended.payload_lost_pct.toFixed(1)}% payload capacity</div>
               </div>
               <div
                 className="p-2 rounded bg-slate-900/90 border border-slate-800"
                 title="Structural and mechanical hardware added to the stage for recovery: deployable landing legs, aerodynamic titanium grid fins, RCS cold-gas thrusters, and thermal protection base heat shields."
               >
-                <div className="text-[11px] uppercase text-slate-400">Recovery Dry HW Mass</div>
+                <div className="text-micro uppercase text-slate-400">Recovery Dry HW Mass</div>
                 <div className="font-mono font-bold text-sm text-slate-100">
                   {formatValueWithUnit(recommended.recovery_hardware_dry_kg, "mass", unitSystem, 0)}
                 </div>
-                <div className="text-[11px] text-slate-400">Legs + grid fins + TPS/chutes</div>
+                <div className="text-micro text-slate-400">Legs + grid fins + TPS/chutes</div>
               </div>
               <div
                 className="p-2 rounded bg-slate-900/90 border border-slate-800"
                 title="Liquid propellant reserved in main tanks for atmospheric recovery burns: boostback burn, supersonic re-entry burn, and terminal landing burn."
               >
-                <div className="text-[11px] uppercase text-slate-400">Landing Prop Reserve</div>
+                <div className="text-micro uppercase text-slate-400">Landing Prop Reserve</div>
                 <div className="font-mono font-bold text-sm text-cyan-300">
                   {formatValueWithUnit(recommended.recovery_propellant_reserve_kg, "mass", unitSystem, 0)}
                 </div>
-                <div className="text-[11px] text-slate-400">Boostback / entry / landing</div>
+                <div className="text-micro text-slate-400">Boostback / entry / landing</div>
               </div>
             </div>
           )}
 
           {showTable && (
-            <div
-              className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4"
-              onClick={() => setShowTable(false)}
-            >
-              <div
-                className="panel-card w-full max-w-7xl max-h-[85vh] overflow-y-auto p-4 space-y-3"
-                onClick={(e) => e.stopPropagation()}
-              >
+            <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4">
+              <div role="dialog" aria-modal="true" className="panel-card w-full max-w-7xl max-h-[85vh] overflow-y-auto p-4 space-y-3">
                 <div className="flex items-center justify-between gap-2 border-b border-slate-800 pb-2">
                   <div>
                     <h3 className="text-sm font-bold text-slate-100">
@@ -756,6 +769,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
                     </p>
                   </div>
                   <button
+                    id="recovery.close_trade_matrix"
                     type="button"
                     onClick={() => setShowTable(false)}
                     title="Close recovery strategy trade matrix"
@@ -767,7 +781,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
                 <div className="overflow-x-auto">
                   <table className="w-full text-xs text-left border-collapse">
                 <thead>
-                  <tr className="border-b border-slate-800 text-[11px] uppercase text-slate-400">
+                  <tr className="border-b border-slate-800 text-micro uppercase text-slate-400">
                     <th className="py-1.5 pr-1.5">Strategy</th>
                     <th className="py-1.5 px-1.5">Elements</th>
                     <th className="py-1.5 px-1.5 text-right">Break-Even</th>
@@ -851,10 +865,11 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
                         </td>
                         <td className="py-1.5 pl-1.5 text-right">
                           <button
+                            data-testid="recovery.apply_candidate"
                             type="button"
                             onClick={() => applyCandidate(cand)}
                             title={`Apply ${cand.label} to active vehicle configuration`}
-                            className={`px-2 py-0.5 rounded text-[11px] font-semibold border ${
+                            className={`px-2 py-0.5 rounded text-micro font-semibold border ${
                               isCurrent
                                 ? "bg-cyan-700 border-cyan-400 text-white"
                                 : "bg-slate-900 border-slate-700 text-slate-200 hover:bg-slate-800"
