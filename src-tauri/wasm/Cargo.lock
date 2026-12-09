@@ -46,7 +46,7 @@ dependencies = [
 
 [[package]]
 name = "rocket_sizer_core"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "serde",
  "serde_json",
@@ -55,7 +55,7 @@ dependencies = [
 
 [[package]]
 name = "rocket_sizer_wasm"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "rocket_sizer_core",
  "serde",
@@ -101,9 +101,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.149"
+version = "1.0.155"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "83fc039473c5595ace860d8c4fafa220ff474b3fc6bfdb4293327f1a37e94d86"
+checksum = "55fc80767b026ad62432ef142936098b9297efbfe558536166115ac263415999"
 dependencies = [
  "itoa",
  "memchr",
@@ -136,7 +136,7 @@ dependencies = [
 
 [[package]]
 name = "tauri_macro"
-version = "0.1.0"
+version = "0.2.0"
 
 [[package]]
 name = "unicode-ident"
