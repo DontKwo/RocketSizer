@@ -2,7 +2,7 @@
   "id": {
     "value": "kre_007",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -20,7 +20,7 @@
   "name": {
     "value": "KRE-007 (Nuri 7t Vac)",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "KARI / Hanwha Aerospace",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -56,7 +56,7 @@
   "country": {
     "value": "South Korea",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -74,7 +74,7 @@
   "status": {
     "value": "active",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "liquid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "lox_rp1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "gas_generator",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 2.35,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 42000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 68600.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 220.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 325.1,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 70.0,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 94.5,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 210.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 1.9,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 0.95,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 5.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 1100000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 140000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KSLV-II (Nuri) Three-Stage Launch Vehicle & KRE-075 Engine Development Overview",
       "author": "Korea Aerospace Research Institute",

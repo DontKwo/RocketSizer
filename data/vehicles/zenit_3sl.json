@@ -2,7 +2,7 @@
   "id": {
     "value": "zenit_3sl",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Zenit-3SL",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "Sea Launch",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "Yuzhnoye / Energia",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -74,7 +74,7 @@
   "country": {
     "value": "Ukraine/Russia",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "retired",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 1999,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": 2014,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 15000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 11000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 6160.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 3000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 4000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 59.6,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 3.9,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 4.1,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 4.1,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 11.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -363,7 +363,7 @@
   "glow_kg": {
     "value": 462200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -381,7 +381,7 @@
   "total_dry_mass_kg": {
     "value": 39500.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -418,7 +418,7 @@
   "liftoff_thrust_sl_n": {
     "value": 7257000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -455,7 +455,7 @@
   "stage_count": {
     "value": 3,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -473,7 +473,7 @@
   "booster_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -491,7 +491,7 @@
   "booster_type": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -509,7 +509,7 @@
   "s1_propellant": {
     "value": "LOX/RP-1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -527,7 +527,7 @@
   "s1_engine_id": {
     "value": "rd_171m",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -545,7 +545,7 @@
   "s1_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -563,7 +563,7 @@
   "s1_prop_mass_kg": {
     "value": 325000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -581,7 +581,7 @@
   "s1_dry_mass_kg": {
     "value": 28100.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -599,7 +599,7 @@
   "s1_burn_time_s": {
     "value": 144.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -617,7 +617,7 @@
   "s2_propellant": {
     "value": "LOX/RP-1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -635,7 +635,7 @@
   "s2_engine_id": {
     "value": "rd_120",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -653,7 +653,7 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -671,7 +671,7 @@
   "s2_prop_mass_kg": {
     "value": 82400.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -689,7 +689,7 @@
   "s2_dry_mass_kg": {
     "value": 8300.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -707,7 +707,7 @@
   "s2_burn_time_s": {
     "value": 315.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -725,7 +725,7 @@
   "booster_propellant": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -743,7 +743,7 @@
   "booster_engine_id": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -761,7 +761,7 @@
   "booster_engine_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -779,7 +779,7 @@
   "booster_prop_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -797,7 +797,7 @@
   "booster_dry_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -815,7 +815,7 @@
   "booster_burn_time_s": {
     "value": 0.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -833,7 +833,7 @@
   "launch_cost_original_usd": {
     "value": 70000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -851,7 +851,7 @@
   "launch_cost_year": {
     "value": 2012,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -907,7 +907,7 @@
   "development_cost_usd": {
     "value": 1200000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -925,7 +925,7 @@
   "total_launches": {
     "value": 36,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",
@@ -943,7 +943,7 @@
   "successful_launches": {
     "value": 32,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zenit-3SL Sea Launch User's Guide",
       "author": "Yuzhnoye SDO / Sea Launch",

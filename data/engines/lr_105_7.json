@@ -2,7 +2,7 @@
   "id": {
     "value": "lr_105_7",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -20,7 +20,7 @@
   "name": {
     "value": "LR105-NA-7 (MA-5 Sustainer)",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "Rocketdyne",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -56,7 +56,7 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -74,7 +74,7 @@
   "status": {
     "value": "retired",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "liquid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "lox_rp1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "gas_generator",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 2.27,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 269000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 386000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 220.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 316.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 50.0,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 25.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 460.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 2.7,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 1.1,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 3.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 2500000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 140000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Atlas Launch System Mission Planner's Guide (Atlas IIAS / III)",
       "author": "Lockheed Martin / International Launch Services",

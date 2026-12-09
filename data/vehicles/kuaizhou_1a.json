@@ -2,7 +2,7 @@
   "id": {
     "value": "kuaizhou_1a",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Kuaizhou-1A",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "KZ-1A",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "ExPace / CASIC",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -74,7 +74,7 @@
   "country": {
     "value": "China",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "active",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 2017,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": null,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 300.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 20.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 1.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 1.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 1.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 3.5,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -363,7 +363,7 @@
   "glow_kg": {
     "value": 30000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -381,7 +381,7 @@
   "total_dry_mass_kg": {
     "value": 3200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -418,7 +418,7 @@
   "liftoff_thrust_sl_n": {
     "value": 750000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -455,7 +455,7 @@
   "stage_count": {
     "value": 4,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -473,7 +473,7 @@
   "booster_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -491,7 +491,7 @@
   "booster_type": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -509,7 +509,7 @@
   "s1_propellant": {
     "value": "Solid HTPB",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -527,7 +527,7 @@
   "s1_engine_id": {
     "value": "orion_50s_xl",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -545,7 +545,7 @@
   "s1_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -563,7 +563,7 @@
   "s1_prop_mass_kg": {
     "value": 18000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -581,7 +581,7 @@
   "s1_dry_mass_kg": {
     "value": 1800.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -599,7 +599,7 @@
   "s1_burn_time_s": {
     "value": 65.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -617,7 +617,7 @@
   "s2_propellant": {
     "value": "Solid HTPB",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -635,7 +635,7 @@
   "s2_engine_id": {
     "value": "orion_50_xl",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -653,7 +653,7 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -671,7 +671,7 @@
   "s2_prop_mass_kg": {
     "value": 5200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -689,7 +689,7 @@
   "s2_dry_mass_kg": {
     "value": 600.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -707,7 +707,7 @@
   "s2_burn_time_s": {
     "value": 65.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -725,7 +725,7 @@
   "booster_propellant": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -743,7 +743,7 @@
   "booster_engine_id": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -761,7 +761,7 @@
   "booster_engine_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -779,7 +779,7 @@
   "booster_prop_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -797,7 +797,7 @@
   "booster_dry_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -815,7 +815,7 @@
   "booster_burn_time_s": {
     "value": 0.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -833,7 +833,7 @@
   "launch_cost_original_usd": {
     "value": 6000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -851,7 +851,7 @@
   "launch_cost_year": {
     "value": 2021,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -907,7 +907,7 @@
   "development_cost_usd": {
     "value": 120000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -925,7 +925,7 @@
   "total_launches": {
     "value": 29,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",
@@ -943,7 +943,7 @@
   "successful_launches": {
     "value": 26,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Kuaizhou-1A and Ceres-1 Small Solid Launch Vehicle User's Guides",
       "author": "ExPace / Galactic Energy",

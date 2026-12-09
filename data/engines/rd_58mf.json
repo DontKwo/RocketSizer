@@ -2,7 +2,7 @@
   "id": {
     "value": "rd_58mf",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -20,7 +20,7 @@
   "name": {
     "value": "RD-58MF",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "RKK Energia",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -56,7 +56,7 @@
   "country": {
     "value": "Russia",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -74,7 +74,7 @@
   "status": {
     "value": "active",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "liquid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "lox_rp1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "staged_combustion",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 2.48,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 30000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 49000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 200.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 372.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 79.0,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 500.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 7,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 250.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 2.5,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 1.35,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 7.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 3200000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 190000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Energia-Buran and N1-L3 Heavy Launch Vehicle Technical Monograph",
       "author": "B. I. Gubanov / RKK Energia",

@@ -2,7 +2,7 @@
   "id": {
     "value": "diamant_a",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Diamant A",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "SEREB",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "CNES / SEREB",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -74,7 +74,7 @@
   "country": {
     "value": "France",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "retired",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 1965,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": 1967,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 80.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 18.9,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 1.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 1.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 0.65,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 2.1,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -363,7 +363,7 @@
   "glow_kg": {
     "value": 18400.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -381,7 +381,7 @@
   "total_dry_mass_kg": {
     "value": 3200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -418,7 +418,7 @@
   "liftoff_thrust_sl_n": {
     "value": 275000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -455,7 +455,7 @@
   "stage_count": {
     "value": 3,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -473,7 +473,7 @@
   "booster_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -491,7 +491,7 @@
   "booster_type": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -509,7 +509,7 @@
   "s1_propellant": {
     "value": "NTO/UDMH",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -527,7 +527,7 @@
   "s1_engine_id": {
     "value": "rd_214",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -545,7 +545,7 @@
   "s1_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -563,7 +563,7 @@
   "s1_prop_mass_kg": {
     "value": 12800.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -581,7 +581,7 @@
   "s1_dry_mass_kg": {
     "value": 1800.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -599,7 +599,7 @@
   "s1_burn_time_s": {
     "value": 93.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -617,7 +617,7 @@
   "s2_propellant": {
     "value": "Solid HTPB",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -635,7 +635,7 @@
   "s2_engine_id": {
     "value": "orion_38",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -653,7 +653,7 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -671,7 +671,7 @@
   "s2_prop_mass_kg": {
     "value": 2200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -689,7 +689,7 @@
   "s2_dry_mass_kg": {
     "value": 450.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -707,7 +707,7 @@
   "s2_burn_time_s": {
     "value": 44.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -725,7 +725,7 @@
   "booster_propellant": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -743,7 +743,7 @@
   "booster_engine_id": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -761,7 +761,7 @@
   "booster_engine_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -779,7 +779,7 @@
   "booster_prop_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -797,7 +797,7 @@
   "booster_dry_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -815,7 +815,7 @@
   "booster_burn_time_s": {
     "value": 0.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -833,7 +833,7 @@
   "launch_cost_original_usd": {
     "value": 10000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -851,7 +851,7 @@
   "launch_cost_year": {
     "value": 1967,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -907,7 +907,7 @@
   "development_cost_usd": {
     "value": 250000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -925,7 +925,7 @@
   "total_launches": {
     "value": 4,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",
@@ -943,7 +943,7 @@
   "successful_launches": {
     "value": 4,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Thirty Years of Ariane Propulsion (Ariane 1-4, Viking, HM7B, Diamant)",
       "author": "European Space Agency / CNES",

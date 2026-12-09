@@ -2,7 +2,7 @@
   "id": {
     "value": "nk_33",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -20,7 +20,7 @@
   "name": {
     "value": "NK-33 (AJ26)",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "Kuznetsov Samara",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -56,7 +56,7 @@
   "country": {
     "value": "USSR",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -74,7 +74,7 @@
   "status": {
     "value": "retired",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "liquid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "lox_rp1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "staged_combustion",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 2.62,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 1505000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 1680000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 297.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 331.3,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 148.3,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 27.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 50.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 108.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 1222.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 3.71,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 1.49,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 6.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 7000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 900000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NK-33 and NK-43 Closed-Cycle Kerolox Engine Flight Heritage and AJ26 Adaptation",
       "author": "J. D. Haidn / Kuznetsov Samara",

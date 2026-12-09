@@ -2,7 +2,7 @@
   "id": {
     "value": "aeon_r",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Aeon R",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "Relativity Space",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -56,7 +56,7 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -74,7 +74,7 @@
   "status": {
     "value": "development",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "liquid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "lox_ch4",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "gas_generator",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 3.5,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 1148000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 1245000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 302.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 338.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 155.0,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 22.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 40.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 10,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 890.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 2.7,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 1.2,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 8.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 2000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 450000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Terran 1 and Terran R Technical Specifications",
       "author": "Relativity Space",

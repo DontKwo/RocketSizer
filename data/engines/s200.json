@@ -2,7 +2,7 @@
   "id": {
     "value": "s200",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -20,7 +20,7 @@
   "name": {
     "value": "S200",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "ISRO / VSSC",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -56,7 +56,7 @@
   "country": {
     "value": "India",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -74,7 +74,7 @@
   "status": {
     "value": "active",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "solid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "solid_htpb",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "solid_motor",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 0.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 4450000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 5150000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 242.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 274.5,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 58.6,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 8.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 31000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 25.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 3.2,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 5.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 9000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 450000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -510,7 +510,7 @@
   "propellant_mass_kg": {
     "value": 205000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",
@@ -547,7 +547,7 @@
   "burn_time_s": {
     "value": 130.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO LVM3 (GSLV Mk III) and SSLV Payload User's Guides & CE-20 Cryogenic Data",
       "author": "ISRO / VSSC / LPSC",

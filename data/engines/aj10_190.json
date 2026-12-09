@@ -2,7 +2,7 @@
   "id": {
     "value": "aj10_190",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -20,7 +20,7 @@
   "name": {
     "value": "AJ10-190 (Shuttle OMS)",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "Aerojet Rocketdyne",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -56,7 +56,7 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -74,7 +74,7 @@
   "status": {
     "value": "active",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "liquid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "hypergolic_nto_udmh",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "pressure_fed",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 1.65,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 17000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 26700.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 205.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 316.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 8.6,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 55.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 500,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 118.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 1.96,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 1.18,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 6.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 6500000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 200000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Conference / National Space Transportation System Reference",
       "author": "NASA Johnson Space Center",

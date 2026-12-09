@@ -2,7 +2,7 @@
   "id": {
     "value": "rd_0146d",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -20,7 +20,7 @@
   "name": {
     "value": "RD-0146D",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "KBKhA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -56,7 +56,7 @@
   "country": {
     "value": "Russia",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -74,7 +74,7 @@
   "status": {
     "value": "development",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "liquid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "lox_lh2",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "expander",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 6.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 42000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 98100.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 260.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 463.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 77.4,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 210.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 7,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 242.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 2.2,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 1.25,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 4.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 4500000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 260000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "KBKhA Chemical Automatics Design Bureau Engine Compendium (RD-0110, RD-0120, RD-0124, RD-0210)",
       "author": "KBKhA",

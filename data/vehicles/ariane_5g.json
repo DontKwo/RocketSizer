@@ -2,7 +2,7 @@
   "id": {
     "value": "ariane_5g",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Ariane 5G",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "EPS",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "Arianespace",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -74,7 +74,7 @@
   "country": {
     "value": "Europe",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "retired",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 1996,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": 2003,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 18000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 12000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 6900.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 51.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 5.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 12.2,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 5.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 17.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -363,7 +363,7 @@
   "glow_kg": {
     "value": 746000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -381,7 +381,7 @@
   "total_dry_mass_kg": {
     "value": 78000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -418,7 +418,7 @@
   "liftoff_thrust_sl_n": {
     "value": 11600000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -455,7 +455,7 @@
   "stage_count": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -473,7 +473,7 @@
   "booster_count": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -491,7 +491,7 @@
   "booster_type": {
     "value": "solid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -509,7 +509,7 @@
   "s1_propellant": {
     "value": "LOX/LH2",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -527,7 +527,7 @@
   "s1_engine_id": {
     "value": "vulcain_1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -545,7 +545,7 @@
   "s1_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -563,7 +563,7 @@
   "s1_prop_mass_kg": {
     "value": 158000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -581,7 +581,7 @@
   "s1_dry_mass_kg": {
     "value": 12200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -599,7 +599,7 @@
   "s1_burn_time_s": {
     "value": 589.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -617,7 +617,7 @@
   "s2_propellant": {
     "value": "NTO/UDMH",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -635,7 +635,7 @@
   "s2_engine_id": {
     "value": "aestus",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -653,7 +653,7 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -671,7 +671,7 @@
   "s2_prop_mass_kg": {
     "value": 10000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -689,7 +689,7 @@
   "s2_dry_mass_kg": {
     "value": 1200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -707,7 +707,7 @@
   "s2_burn_time_s": {
     "value": 1100.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -725,7 +725,7 @@
   "booster_propellant": {
     "value": "Solid HTPB",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -743,7 +743,7 @@
   "booster_engine_id": {
     "value": "p241",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -761,7 +761,7 @@
   "booster_engine_count": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -779,7 +779,7 @@
   "booster_prop_mass_kg": {
     "value": 237800.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -797,7 +797,7 @@
   "booster_dry_mass_kg": {
     "value": 31000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -815,7 +815,7 @@
   "booster_burn_time_s": {
     "value": 130.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -833,7 +833,7 @@
   "launch_cost_original_usd": {
     "value": 160000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -851,7 +851,7 @@
   "launch_cost_year": {
     "value": 2002,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -907,7 +907,7 @@
   "development_cost_usd": {
     "value": 7000000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -925,7 +925,7 @@
   "total_launches": {
     "value": 16,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",
@@ -943,7 +943,7 @@
   "successful_launches": {
     "value": 14,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 5 User's Manual, Issue 5 Revision 3",
       "author": "Arianespace",

@@ -2,7 +2,7 @@
   "id": {
     "value": "rutherford",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Rutherford",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "Rocket Lab",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -56,7 +56,7 @@
   "country": {
     "value": "New Zealand / USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -74,7 +74,7 @@
   "status": {
     "value": "active",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "liquid",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "lox_rp1",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "electric_pump",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 2.55,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 25800.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 29000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 311.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 343.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 95.0,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 12.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 40.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 2,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 35.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 0.85,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 0.25,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 5.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",

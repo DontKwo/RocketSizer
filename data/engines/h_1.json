@@ -2,7 +2,7 @@
   "id": {
     "value": "h_1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -20,7 +20,7 @@
   "name": {
     "value": "H-1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "Rocketdyne",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -56,7 +56,7 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -74,7 +74,7 @@
   "status": {
     "value": "retired",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "liquid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "lox_rp1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "gas_generator",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 2.23,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 912000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 1020000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 255.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 289.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 48.0,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 8.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 998.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 2.58,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 1.5,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 6.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 3500000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 180000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles",
       "author": "Roger E. Bilstein",

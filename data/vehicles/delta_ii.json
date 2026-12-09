@@ -2,7 +2,7 @@
   "id": {
     "value": "delta_ii",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Delta II",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "7920H",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "ULA / Boeing",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -74,7 +74,7 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "retired",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 1989,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": 2018,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 6100.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 4100.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 2170.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 38.9,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 2.44,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 5.1,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 3.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 8.5,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -344,7 +344,7 @@
   "usable_fairing_vol_m3": {
     "value": 36.0,
     "canonical_unit": "m^3",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -362,7 +362,7 @@
   "glow_kg": {
     "value": 231870.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -380,7 +380,7 @@
   "total_dry_mass_kg": {
     "value": 24100.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -417,7 +417,7 @@
   "liftoff_thrust_sl_n": {
     "value": 4950000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -454,7 +454,7 @@
   "stage_count": {
     "value": 2,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -472,7 +472,7 @@
   "booster_count": {
     "value": 9,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -490,7 +490,7 @@
   "booster_type": {
     "value": "solid",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -508,7 +508,7 @@
   "s1_propellant": {
     "value": "LOX/RP-1",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -526,7 +526,7 @@
   "s1_engine_id": {
     "value": "merlin_1d",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -544,7 +544,7 @@
   "s1_engine_count": {
     "value": 1,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -562,7 +562,7 @@
   "s1_prop_mass_kg": {
     "value": 96100.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -580,7 +580,7 @@
   "s1_dry_mass_kg": {
     "value": 5680.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -598,7 +598,7 @@
   "s1_burn_time_s": {
     "value": 265.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -616,7 +616,7 @@
   "s2_propellant": {
     "value": "NTO/UDMH",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -634,7 +634,7 @@
   "s2_engine_id": {
     "value": "rl_10a",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -652,7 +652,7 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -670,7 +670,7 @@
   "s2_prop_mass_kg": {
     "value": 6004.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -688,7 +688,7 @@
   "s2_dry_mass_kg": {
     "value": 950.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -706,7 +706,7 @@
   "s2_burn_time_s": {
     "value": 431.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -724,7 +724,7 @@
   "booster_propellant": {
     "value": "Solid HTPB",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -742,7 +742,7 @@
   "booster_engine_id": {
     "value": "gem_63xl",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -760,7 +760,7 @@
   "booster_engine_count": {
     "value": 1,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -778,7 +778,7 @@
   "booster_prop_mass_kg": {
     "value": 11765.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -796,7 +796,7 @@
   "booster_dry_mass_kg": {
     "value": 1300.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -814,7 +814,7 @@
   "booster_burn_time_s": {
     "value": 63.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -832,7 +832,7 @@
   "launch_cost_original_usd": {
     "value": 51000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -850,7 +850,7 @@
   "launch_cost_year": {
     "value": 2010,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -924,7 +924,7 @@
   "total_launches": {
     "value": 155,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",
@@ -942,7 +942,7 @@
   "successful_launches": {
     "value": 153,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II",
       "author": "Linda Neuman Ezell",

@@ -2,7 +2,7 @@
   "id": {
     "value": "falcon_9_v10",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Falcon 9",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "v1.0",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "SpaceX",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -74,7 +74,7 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "retired",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 2010,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": 2013,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 10450.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 6800.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 4540.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 54.9,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 3.66,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 5.2,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 5.2,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 13.1,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -363,7 +363,7 @@
   "glow_kg": {
     "value": 333400.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -381,7 +381,7 @@
   "total_dry_mass_kg": {
     "value": 24000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -418,7 +418,7 @@
   "liftoff_thrust_sl_n": {
     "value": 4940000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -455,7 +455,7 @@
   "stage_count": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -473,7 +473,7 @@
   "booster_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -491,7 +491,7 @@
   "booster_type": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -509,7 +509,7 @@
   "s1_propellant": {
     "value": "LOX/RP-1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -527,7 +527,7 @@
   "s1_engine_id": {
     "value": "merlin_1c",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -545,7 +545,7 @@
   "s1_engine_count": {
     "value": 9,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -563,7 +563,7 @@
   "s1_prop_mass_kg": {
     "value": 255000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -581,7 +581,7 @@
   "s1_dry_mass_kg": {
     "value": 19000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -599,7 +599,7 @@
   "s1_burn_time_s": {
     "value": 170.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -617,7 +617,7 @@
   "s2_propellant": {
     "value": "LOX/RP-1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -635,7 +635,7 @@
   "s2_engine_id": {
     "value": "merlin_1c",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -653,7 +653,7 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -671,7 +671,7 @@
   "s2_prop_mass_kg": {
     "value": 52000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -689,7 +689,7 @@
   "s2_dry_mass_kg": {
     "value": 3900.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -707,7 +707,7 @@
   "s2_burn_time_s": {
     "value": 345.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -725,7 +725,7 @@
   "booster_propellant": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -743,7 +743,7 @@
   "booster_engine_id": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -761,7 +761,7 @@
   "booster_engine_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -779,7 +779,7 @@
   "booster_prop_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -797,7 +797,7 @@
   "booster_dry_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -815,7 +815,7 @@
   "booster_burn_time_s": {
     "value": 0.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -833,7 +833,7 @@
   "launch_cost_original_usd": {
     "value": 54000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -851,7 +851,7 @@
   "launch_cost_year": {
     "value": 2012,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -907,7 +907,7 @@
   "development_cost_usd": {
     "value": 300000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -925,7 +925,7 @@
   "total_launches": {
     "value": 5,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",
@@ -943,7 +943,7 @@
   "successful_launches": {
     "value": 5,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Falcon User's Guide",
       "author": "Space Exploration Technologies Corp.",

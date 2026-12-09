@@ -1,8 +1,24 @@
 export type ProvenanceStatus =
   | "primary_source"
+  | "record_reference"
   | "derived"
   | "estimated"
   | "nominal_placeholder";
+
+export function provenanceStatusLabel(status: ProvenanceStatus): string {
+  switch (status) {
+    case "primary_source":
+      return "Verified primary source";
+    case "record_reference":
+      return "Cited reference (page not verified)";
+    case "derived":
+      return "Derived";
+    case "estimated":
+      return "Estimated";
+    case "nominal_placeholder":
+      return "Nominal placeholder";
+  }
+}
 
 export interface Citation {
   document_title: string;

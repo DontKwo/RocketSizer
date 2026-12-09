@@ -2,7 +2,7 @@
   "id": {
     "value": "zhuque_2e",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Zhuque-2E",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "Enhanced",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "LandSpace",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -74,7 +74,7 @@
   "country": {
     "value": "China",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "active",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 2024,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": null,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 6000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 4000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 47.3,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 3.35,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 3.35,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 3.35,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 9.6,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -363,7 +363,7 @@
   "glow_kg": {
     "value": 226000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -381,7 +381,7 @@
   "total_dry_mass_kg": {
     "value": 17200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -418,7 +418,7 @@
   "liftoff_thrust_sl_n": {
     "value": 2820000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -455,7 +455,7 @@
   "stage_count": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -473,7 +473,7 @@
   "booster_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -491,7 +491,7 @@
   "booster_type": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -509,7 +509,7 @@
   "s1_propellant": {
     "value": "LOX/CH4",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -527,7 +527,7 @@
   "s1_engine_id": {
     "value": "tq_12",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -545,7 +545,7 @@
   "s1_engine_count": {
     "value": 4,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -563,7 +563,7 @@
   "s1_prop_mass_kg": {
     "value": 162000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -581,7 +581,7 @@
   "s1_dry_mass_kg": {
     "value": 11800.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -599,7 +599,7 @@
   "s1_burn_time_s": {
     "value": 180.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -617,7 +617,7 @@
   "s2_propellant": {
     "value": "LOX/CH4",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -635,7 +635,7 @@
   "s2_engine_id": {
     "value": "tq_15a",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -653,7 +653,7 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -671,7 +671,7 @@
   "s2_prop_mass_kg": {
     "value": 38000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -689,7 +689,7 @@
   "s2_dry_mass_kg": {
     "value": 3200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -707,7 +707,7 @@
   "s2_burn_time_s": {
     "value": 240.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -725,7 +725,7 @@
   "booster_propellant": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -743,7 +743,7 @@
   "booster_engine_id": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -761,7 +761,7 @@
   "booster_engine_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -779,7 +779,7 @@
   "booster_prop_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -797,7 +797,7 @@
   "booster_dry_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -815,7 +815,7 @@
   "booster_burn_time_s": {
     "value": 0.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -833,7 +833,7 @@
   "launch_cost_original_usd": {
     "value": 22000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -851,7 +851,7 @@
   "launch_cost_year": {
     "value": 2024,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -907,7 +907,7 @@
   "development_cost_usd": {
     "value": 300000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -925,7 +925,7 @@
   "total_launches": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",
@@ -943,7 +943,7 @@
   "successful_launches": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Zhuque-2 Methalox Launch Vehicle and TQ-12 / TQ-15A Propulsion System Performance",
       "author": "LandSpace Technology Corporation",

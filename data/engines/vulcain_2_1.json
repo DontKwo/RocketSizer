@@ -2,7 +2,7 @@
   "id": {
     "value": "vulcain_2_1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Vulcain 2.1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "ArianeGroup",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -56,7 +56,7 @@
   "country": {
     "value": "France",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -74,7 +74,7 @@
   "status": {
     "value": "active",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "liquid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "lox_lh2",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "gas_generator",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 6.1,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 960000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 1371000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 318.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 434.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 117.0,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 58.5,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 2100.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 3.6,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 2.15,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 6.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 11500000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 450000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Ariane 6 User's Manual Issue 2 Revision 0",
       "author": "Arianespace",

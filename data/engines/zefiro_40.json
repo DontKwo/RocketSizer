@@ -2,7 +2,7 @@
   "id": {
     "value": "zefiro_40",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Zefiro 40",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "Avio",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -56,7 +56,7 @@
   "country": {
     "value": "Italy",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -74,7 +74,7 @@
   "status": {
     "value": "active",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "solid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "solid_htpb",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "solid_motor",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 0.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 980000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 1304000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 245.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 293.5,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 115.0,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 37.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 3000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 7.6,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 2.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 7.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 6500000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 290000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -510,7 +510,7 @@
   "propellant_mass_kg": {
     "value": 36200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",
@@ -547,7 +547,7 @@
   "burn_time_s": {
     "value": 92.9,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Vega-C User's Manual Issue 0 Revision 0",
       "author": "Arianespace / Avio",

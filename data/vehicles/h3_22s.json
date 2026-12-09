@@ -2,7 +2,7 @@
   "id": {
     "value": "h3_22s",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -20,7 +20,7 @@
   "name": {
     "value": "H3",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "22S",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "JAXA / MHI",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -74,7 +74,7 @@
   "country": {
     "value": "Japan",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "active",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 2023,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": null,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 12000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 8500.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 4000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 57.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 5.2,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 10.6,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 5.2,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 12.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -363,7 +363,7 @@
   "glow_kg": {
     "value": 422000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -381,7 +381,7 @@
   "total_dry_mass_kg": {
     "value": 42000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -418,7 +418,7 @@
   "liftoff_thrust_sl_n": {
     "value": 7542000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -455,7 +455,7 @@
   "stage_count": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -473,7 +473,7 @@
   "booster_count": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -491,7 +491,7 @@
   "booster_type": {
     "value": "solid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -509,7 +509,7 @@
   "s1_propellant": {
     "value": "LOX/LH2",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -527,7 +527,7 @@
   "s1_engine_id": {
     "value": "le_9",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -545,7 +545,7 @@
   "s1_engine_count": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -563,7 +563,7 @@
   "s1_prop_mass_kg": {
     "value": 195000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -581,7 +581,7 @@
   "s1_dry_mass_kg": {
     "value": 19000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -599,7 +599,7 @@
   "s1_burn_time_s": {
     "value": 300.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -617,7 +617,7 @@
   "s2_propellant": {
     "value": "LOX/LH2",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -635,7 +635,7 @@
   "s2_engine_id": {
     "value": "le_5b",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -653,7 +653,7 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -671,7 +671,7 @@
   "s2_prop_mass_kg": {
     "value": 28000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -689,7 +689,7 @@
   "s2_dry_mass_kg": {
     "value": 3500.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -707,7 +707,7 @@
   "s2_burn_time_s": {
     "value": 740.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -725,7 +725,7 @@
   "booster_propellant": {
     "value": "Solid HTPB",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -743,7 +743,7 @@
   "booster_engine_id": {
     "value": "srb_3",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -761,7 +761,7 @@
   "booster_engine_count": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -779,7 +779,7 @@
   "booster_prop_mass_kg": {
     "value": 66000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -797,7 +797,7 @@
   "booster_dry_mass_kg": {
     "value": 9800.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -815,7 +815,7 @@
   "booster_burn_time_s": {
     "value": 114.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -833,7 +833,7 @@
   "launch_cost_original_usd": {
     "value": 50000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -851,7 +851,7 @@
   "launch_cost_year": {
     "value": 2024,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -907,7 +907,7 @@
   "development_cost_usd": {
     "value": 1500000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -925,7 +925,7 @@
   "total_launches": {
     "value": 4,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",
@@ -943,7 +943,7 @@
   "successful_launches": {
     "value": 3,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H3 Launch Vehicle User's Manual & LE-9 / SRB-3 Propulsion Report",
       "author": "JAXA / Mitsubishi Heavy Industries",

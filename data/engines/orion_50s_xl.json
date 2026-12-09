@@ -2,7 +2,7 @@
   "id": {
     "value": "orion_50s_xl",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Orion 50S XL",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "Northrop Grumman",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -56,7 +56,7 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -74,7 +74,7 @@
   "status": {
     "value": "active",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "solid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "solid_htpb",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "solid_motor",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 0.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 480000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 627000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 260.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 292.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 70.0,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 24.7,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 1180.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 10.2,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 1.27,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 4.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 4000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 140000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -510,7 +510,7 @@
   "propellant_mass_kg": {
     "value": 15014.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",
@@ -547,7 +547,7 @@
   "burn_time_s": {
     "value": 69.1,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Pegasus User's Guide Release 8.0",
       "author": "Northrop Grumman Innovation Systems",

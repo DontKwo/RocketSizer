@@ -2,7 +2,7 @@
   "id": {
     "value": "sls_block_1b",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -20,7 +20,7 @@
   "name": {
     "value": "SLS",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "Block 1B Crew",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "NASA / Boeing",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -74,7 +74,7 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "in_development",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 2028,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": null,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 105000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 80000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 52000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 28000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 38000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 30000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 111.3,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 8.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 16.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 8.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 27.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -363,7 +363,7 @@
   "glow_kg": {
     "value": 2903000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -381,7 +381,7 @@
   "total_dry_mass_kg": {
     "value": 265000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -418,7 +418,7 @@
   "liftoff_thrust_sl_n": {
     "value": 39140000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -455,7 +455,7 @@
   "stage_count": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -473,7 +473,7 @@
   "booster_count": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -491,7 +491,7 @@
   "booster_type": {
     "value": "solid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -509,7 +509,7 @@
   "s1_propellant": {
     "value": "LOX/LH2",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -527,7 +527,7 @@
   "s1_engine_id": {
     "value": "rs_25e",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -545,7 +545,7 @@
   "s1_engine_count": {
     "value": 4,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -563,7 +563,7 @@
   "s1_prop_mass_kg": {
     "value": 987000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -581,7 +581,7 @@
   "s1_dry_mass_kg": {
     "value": 85300.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -599,7 +599,7 @@
   "s1_burn_time_s": {
     "value": 480.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -617,7 +617,7 @@
   "s2_propellant": {
     "value": "LOX/LH2",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -635,7 +635,7 @@
   "s2_engine_id": {
     "value": "rl_10c_1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -653,7 +653,7 @@
   "s2_engine_count": {
     "value": 4,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -671,7 +671,7 @@
   "s2_prop_mass_kg": {
     "value": 129000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -689,7 +689,7 @@
   "s2_dry_mass_kg": {
     "value": 14500.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -707,7 +707,7 @@
   "s2_burn_time_s": {
     "value": 900.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -725,7 +725,7 @@
   "booster_propellant": {
     "value": "Solid HTPB",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -743,7 +743,7 @@
   "booster_engine_id": {
     "value": "sls_fsrb",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -761,7 +761,7 @@
   "booster_engine_count": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -779,7 +779,7 @@
   "booster_prop_mass_kg": {
     "value": 626000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -797,7 +797,7 @@
   "booster_dry_mass_kg": {
     "value": 99000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -815,7 +815,7 @@
   "booster_burn_time_s": {
     "value": 126.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -833,7 +833,7 @@
   "launch_cost_original_usd": {
     "value": 2200000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -851,7 +851,7 @@
   "launch_cost_year": {
     "value": 2024,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -907,7 +907,7 @@
   "development_cost_usd": {
     "value": 28000000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -925,7 +925,7 @@
   "total_launches": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",
@@ -943,7 +943,7 @@
   "successful_launches": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA Marshall Space Flight Center",

@@ -140,17 +140,27 @@ export function HeritageVehiclesView({
   const [subView, setSubView] = useState<"catalog" | "validation">("catalog");
   const [validation, setValidation] = useState<HeritageValidationSummary | null>(null);
   const [validationLoading, setValidationLoading] = useState<boolean>(false);
-  const [valFilter, setValFilter] = useState<"all" | "benchmark" | "calibration" | "holdout">("all");
+  const [validationUnavailable, setValidationUnavailable] = useState<boolean>(false);
+  const [valFilter, setValFilter] = useState<"all" | "benchmark" | "calibration" | "outside">("all");
 
   useEffect(() => {
-    if (subView === "validation" && !validation && !validationLoading) {
+    if (subView === "validation" && !validation && !validationLoading && !validationUnavailable) {
       setValidationLoading(true);
       validateHeritageModels()
-        .then((res) => setValidation(res))
-        .catch((err) => console.error("Validation fetch error:", err))
+        .then((res) => {
+          if (res === null) {
+            setValidationUnavailable(true);
+          } else {
+            setValidation(res);
+          }
+        })
+        .catch((err) => {
+          console.error("Validation fetch error:", err);
+          setValidationUnavailable(true);
+        })
         .finally(() => setValidationLoading(false));
     }
-  }, [subView, validation, validationLoading]);
+  }, [subView, validation, validationLoading, validationUnavailable]);
 
   const filteredValidationEntries = useMemo((): HeritageVehicleValidationEntry[] => {
     if (!validation) return [];
@@ -160,7 +170,7 @@ export function HeritageVehiclesView({
     if (valFilter === "calibration") {
       return validation.entries.filter((e) => e.is_calibration_set);
     }
-    if (valFilter === "holdout") {
+    if (valFilter === "outside") {
       return validation.entries.filter((e) => !e.is_calibration_set && e.total_launches > 0);
     }
     return validation.entries.filter((e) => e.total_launches > 0);
@@ -308,6 +318,8 @@ export function HeritageVehiclesView({
   ): React.ReactElement => {
     const badge = provenance.status === "primary_source"
       ? "border-emerald-500/60 bg-slate-900"
+      : provenance.status === "record_reference"
+      ? "prov-ref bg-slate-900"
       : "border-slate-700 bg-slate-900";
     return (
       <button data-testid="heritage_vehicles.inspect_cell" type="button" onClick={() => onInspect({ entityName: `${vehicle.name.value} ${vehicle.variant.value}`.trim(), fieldLabel, fieldKey, provenance })} title={`Inspect data provenance and source citation for ${fieldLabel}`} className={`rounded border px-2 py-1 text-left font-mono text-xs text-slate-100 hover:bg-slate-800 hover:border-sky-400 ${badge}`}>
@@ -607,7 +619,7 @@ export function HeritageVehiclesView({
                   : "text-slate-400 hover:text-slate-200"
               }`}
             >
-              Model Validation &amp; Holdouts
+              Model Validation
             </button>
           </div>
 
@@ -654,8 +666,8 @@ export function HeritageVehiclesView({
                   ["all", "All Vehicles"],
                   ["benchmark", "16-Vehicle Benchmark"],
                   ["calibration", "In-Sample Calibration"],
-                  ["holdout", "Independent Holdouts"],
-                ] as Array<["all" | "benchmark" | "calibration" | "holdout", string]>
+                  ["outside", "Outside calibration set"],
+                ] as Array<["all" | "benchmark" | "calibration" | "outside", string]>
               ).map(([key, lbl]) => (
                 <button
                   key={key}
@@ -1082,7 +1094,7 @@ export function HeritageVehiclesView({
       </div>
       )}
 
-      {/* Dedicated Validation & Holdout Benchmark Dashboard */}
+      {/* Dedicated Model Validation Dashboard */}
       {subView === "validation" && (
         <div className="space-y-3">
           {/* Executive Summary Badges */}
@@ -1095,11 +1107,11 @@ export function HeritageVehiclesView({
               <div className="text-micro text-slate-500">Tuned coefficient baseline</div>
             </div>
             <div className="panel-card p-3">
-              <div className="text-micro uppercase tracking-wide text-slate-400">Independent Holdouts</div>
+              <div className="text-micro uppercase tracking-wide text-slate-400">Outside calibration set</div>
               <div className="font-mono text-base font-bold text-emerald-300">
                 {validation?.out_of_sample_structural_mape_pct ? `${validation.out_of_sample_structural_mape_pct.toFixed(2)}%` : "-"}
               </div>
-              <div className="text-micro text-slate-500">Untuned holdout test cases</div>
+              <div className="text-micro text-slate-500">Vehicles outside calibration set</div>
             </div>
             <div className="panel-card p-3">
               <div className="text-micro uppercase tracking-wide text-slate-400">Structural Dry MdAPE</div>
@@ -1133,7 +1145,11 @@ export function HeritageVehiclesView({
             </div>
           </div>
 
-          {validationLoading ? (
+          {validationUnavailable ? (
+            <div className="panel-card p-6 text-center text-xs text-amber-300">
+              Validation data unavailable: the Rust core did not answer.
+            </div>
+          ) : validationLoading ? (
             <div className="panel-card p-6 text-center text-xs text-slate-400">
               Running bottom-up structural synthesis and TRANSCOST CER evaluations across operational fleet...
             </div>
@@ -1171,7 +1187,7 @@ export function HeritageVehiclesView({
                                 : "border-emerald-700/60 bg-emerald-950/50 text-emerald-300"
                             }`}
                           >
-                            {ev.is_calibration_set ? "Calibration" : "Holdout"}
+                            {ev.is_calibration_set ? "Calibration" : "Outside calibration set"}
                           </span>
                         </td>
                         <td className="px-3 py-2 font-sans text-slate-400">{ev.category}</td>

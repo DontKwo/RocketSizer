@@ -2,7 +2,7 @@
   "id": {
     "value": "h_iia_204",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -20,7 +20,7 @@
   "name": {
     "value": "H-IIA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "204",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "JAXA / MHI",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -74,7 +74,7 @@
   "country": {
     "value": "Japan",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "retired",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 2006,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": 2023,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 15000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 11000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 6000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 53.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 4.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 10.6,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 5.1,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 12.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -363,7 +363,7 @@
   "glow_kg": {
     "value": 443000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -381,7 +381,7 @@
   "total_dry_mass_kg": {
     "value": 52000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -418,7 +418,7 @@
   "liftoff_thrust_sl_n": {
     "value": 9470000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -455,7 +455,7 @@
   "stage_count": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -473,7 +473,7 @@
   "booster_count": {
     "value": 4,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -491,7 +491,7 @@
   "booster_type": {
     "value": "solid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -509,7 +509,7 @@
   "s1_propellant": {
     "value": "LOX/LH2",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -527,7 +527,7 @@
   "s1_engine_id": {
     "value": "le_7a",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -545,7 +545,7 @@
   "s1_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -563,7 +563,7 @@
   "s1_prop_mass_kg": {
     "value": 101100.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -581,7 +581,7 @@
   "s1_dry_mass_kg": {
     "value": 12500.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -599,7 +599,7 @@
   "s1_burn_time_s": {
     "value": 390.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -617,7 +617,7 @@
   "s2_propellant": {
     "value": "LOX/LH2",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -635,7 +635,7 @@
   "s2_engine_id": {
     "value": "le_5b",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -653,7 +653,7 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -671,7 +671,7 @@
   "s2_prop_mass_kg": {
     "value": 16900.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -689,7 +689,7 @@
   "s2_dry_mass_kg": {
     "value": 3100.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -707,7 +707,7 @@
   "s2_burn_time_s": {
     "value": 530.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -725,7 +725,7 @@
   "booster_propellant": {
     "value": "Solid HTPB",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -743,7 +743,7 @@
   "booster_engine_id": {
     "value": "srb_a3",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -761,7 +761,7 @@
   "booster_engine_count": {
     "value": 4,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -779,7 +779,7 @@
   "booster_prop_mass_kg": {
     "value": 65900.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -797,7 +797,7 @@
   "booster_dry_mass_kg": {
     "value": 10500.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -815,7 +815,7 @@
   "booster_burn_time_s": {
     "value": 100.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -833,7 +833,7 @@
   "launch_cost_original_usd": {
     "value": 120000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -851,7 +851,7 @@
   "launch_cost_year": {
     "value": 2018,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -907,7 +907,7 @@
   "development_cost_usd": {
     "value": 1500000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -925,7 +925,7 @@
   "total_launches": {
     "value": 5,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",
@@ -943,7 +943,7 @@
   "successful_launches": {
     "value": 5,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "H-IIA and H-IIB Launch Vehicle User's Manual (Rev. 4.1)",
       "author": "Mitsubishi Heavy Industries / JAXA",

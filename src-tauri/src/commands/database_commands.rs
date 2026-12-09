@@ -127,7 +127,7 @@ pub fn validate_heritage_models() -> Result<HeritageValidationSummary, String> {
         let sample_type = if is_cal {
             "Calibration".to_string()
         } else {
-            "Holdout Validation".to_string()
+            "Outside calibration set".to_string()
         };
 
         if veh.total_launches.value > 0 && veh.operational_status.value != "in_development" {

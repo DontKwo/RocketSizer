@@ -2,7 +2,7 @@
   "id": {
     "value": "lr_79",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -20,7 +20,7 @@
   "name": {
     "value": "LR79-NA-11 (S-3D)",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "Rocketdyne",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -56,7 +56,7 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -74,7 +74,7 @@
   "status": {
     "value": "retired",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "liquid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "lox_rp1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "gas_generator",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 2.25,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 756000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 845000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 248.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 282.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 40.5,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 8.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 905.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 3.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 1.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 7.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 2800000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 150000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NASA Historical Data Book Vol. II: Launch Systems (Vanguard, Juno, Redstone, Scout)",
       "author": "Linda Neuman Ezell",
