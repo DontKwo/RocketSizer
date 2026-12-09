@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo } from "react";
+import React, { useEffect, useMemo, useRef } from "react";
 import { computeDynamicConstraintDefaults } from "../../config/formatters";
 import { convertFromSi, convertToSi, unitLabel, type UnitQuantity, type UnitSystem } from "../../config/units";
 import type { ConstraintEnvelope, VehicleConfiguration } from "../../types/sizing";
@@ -130,8 +130,16 @@ export function ConstraintOverridePanel({
     ]
   );
 
+  const triggerKey = `${config.payload_mass_kg}|${config.orbit.altitude_m}|${config.orbit.apogee_altitude_m ?? ""}|${config.required_delta_v_m_s ?? ""}|${config.stages[0]?.recovery_mode ?? ""}`;
+  const prevTriggerKeyRef = useRef<string>(triggerKey);
+
   useEffect(() => {
-    if (!autoDefaults) return;
+    if (!autoDefaults) {
+      prevTriggerKeyRef.current = triggerKey;
+      return;
+    }
+    if (prevTriggerKeyRef.current === triggerKey) return;
+    prevTriggerKeyRef.current = triggerKey;
     // Preserve per-stage engine/propellant/cycle whitelists managed by AdvancedStageConstraintsPanel.
     const nextConstraints: ConstraintEnvelope = {
       ...preset.constraints,
@@ -148,7 +156,7 @@ export function ConstraintOverridePanel({
     };
     if (JSON.stringify(nextConstraints) === JSON.stringify(config.constraints)) return;
     onChangeConfig({ ...config, constraints: nextConstraints, g_limit: nextConstraints.max_g_limit });
-  }, [autoDefaults, preset, config, onChangeConfig]);
+  }, [autoDefaults, triggerKey, preset, config, onChangeConfig]);
 
   const massUnit = unitLabel("mass", unitSystem);
   const lenUnit = unitLabel("length", unitSystem);

@@ -641,6 +641,7 @@ export function HeritageVehiclesView({
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
+                aria-label="Search heritage vehicles"
                 placeholder="Search vehicle, manufacturer, engine..."
                 className="input-field w-64 text-xs"
               />

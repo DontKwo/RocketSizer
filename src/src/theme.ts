@@ -34,3 +34,15 @@ export const PALETTE = {
   blueprint800: "#111E36",
   blueprint700: "#1D3258",
 } as const;
+
+export const TAILWIND_SAFELIST: string[] = [
+  "min-h-[2rem]", "px-1", "hover:bg-slate-800/50", "focus:ring-0", "min-h-[2.25rem]", "md:flex-row", "md:items-center",
+  "min-w-[160px]", "justify-start", "md:justify-end", "mt-auto", "max-h-36", "border-amber-800/40", "text-amber-200/90",
+  "pl-1.5", "lg:grid-cols-6", "bg-sky-950/60", "hover:bg-sky-900/60", "hover:text-rose-300", "mr-1", "bg-sky-950",
+  "bg-amber-950", "border-amber-700/60", "bg-emerald-950", "border-emerald-700/60", "bg-purple-950", "border-purple-700/60",
+  "text-purple-200", "text-purple-400", "bg-cyan-950", "text-cyan-200", "text-cyan-400", "lg:flex-row", "lg:w-56",
+  "text-sky-600", "text-amber-600", "text-emerald-600", "text-purple-600", "min-h-[50vh]", "bg-rose-950/80", "bg-rose-700",
+  "hover:bg-rose-600", "bg-amber-950/25", "pb-1", "border-slate-800/90", "bg-slate-900/40", "pl-5", "bg-amber-950/20",
+  "text-amber-200/80", "bg-indigo-950", "border-indigo-700/60", "text-indigo-200", "text-indigo-400", "capitalize",
+  "max-h-[650px]", "min-w-[1050px]", "border-sky-700/50",
+];

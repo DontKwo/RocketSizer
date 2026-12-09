@@ -273,6 +273,7 @@ export const AdvancedStageConstraintsPanel: React.FC<AdvancedStageConstraintsPan
               value={engineQuery}
               onChange={(e) => setEngineQuery(e.target.value)}
               placeholder="Search engines (e.g. RS-68A, Raptor, RL10)..."
+              aria-label="Search heritage engines whitelist"
               title="Filter heritage engines by name, propellant, or power cycle"
               className="input-field w-56"
             />

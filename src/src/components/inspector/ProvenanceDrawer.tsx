@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { useDismissOnEscape } from "../../hooks/useDismissOnEscape";
 import { X, BookOpen, Calculator, ShieldCheck, ExternalLink } from "../common/Icons";
 import type { InspectorTarget } from "../../types/provenance";
 import { provenanceStatusLabel } from "../../types/provenance";
@@ -18,6 +19,7 @@ export function ProvenanceDrawer({
   const [correctedVal, setCorrectedVal] = useState("");
   const [rationale, setRationale] = useState("");
   const [submittedMsg, setSubmittedMsg] = useState("");
+  useDismissOnEscape(target !== null, onClose);
 
   if (!target) return null;
 
