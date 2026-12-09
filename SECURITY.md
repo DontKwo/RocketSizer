@@ -24,6 +24,10 @@ If you discover a security vulnerability in `DontKwo/RocketSizer`:
 2. Open a [Private Vulnerability Report](https://github.com/DontKwo/RocketSizer/security/advisories/new) on GitHub (or contact `@DontKwo` via GitHub).
 3. Include reproduction steps, OS/architecture details, and any suggested fix.
 
+## Local Server
+
+The desktop app serves its interface on `127.0.0.1` only and rejects requests whose `Host` or `Origin` is not its own address.
+
 ## Related Documentation
 
 - [Project Overview](README.md)

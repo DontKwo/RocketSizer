@@ -48,6 +48,21 @@ RocketSizer keeps a browser profile for its window in the system temp folder (`r
 
 ---
 
+## Verifying a download
+
+Builds are not code signed yet. Each release includes a `SHA256SUMS.txt` file.
+
+### Windows
+Run `Get-FileHash .\RocketSizer-Windows.exe -Algorithm SHA256` in PowerShell and compare the result with the matching line in `SHA256SUMS.txt`.
+
+### macOS
+Run `shasum -a 256 RocketSizer-macOS.zip` in Terminal and compare.
+
+### Linux
+Run `sha256sum -c SHA256SUMS.txt --ignore-missing` in the download folder.
+
+---
+
 ## Related Documentation
 
 - [Project Overview](../README.md)
