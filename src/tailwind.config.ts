@@ -1,8 +1,9 @@
 import type { Config } from "tailwindcss";
-import { PALETTE } from "./src/theme";
+import { PALETTE, TAILWIND_SAFELIST } from "./src/theme";
 
 const config: Config = {
-  content: ["./index.html", "./src/**/*.{ts,tsx}"],
+  content: [],
+  safelist: TAILWIND_SAFELIST,
   theme: {
     extend: {
       colors: {

@@ -1,5 +1,7 @@
-import React, { useEffect, useState } from "react";
+import React, { useCallback, useEffect, useState } from "react";
+import { useDismissOnEscape } from "./hooks/useDismissOnEscape";
 import type { UnitSystem } from "./config/units";
+import { TOOLTIP_REGISTRY } from "./config/tooltipRegistry";
 import { ORBIT_REGIME_GUIDE } from "./config/formatters";
 import {
   createDefaultVehicleConfiguration,
@@ -148,6 +150,11 @@ export function App(): React.ReactElement {
   const [currencyYear, setCurrencyYear] = useState<number>(2026);
   const [selectedPreset, setSelectedPreset] = useState<string>("saturn_v");
   const [showHelpModal, setShowHelpModal] = useState<boolean>(false);
+  const closeHelp = useCallback((): void => {
+    setShowHelpModal(false);
+    document.getElementById("header.help_btn")?.focus();
+  }, []);
+  useDismissOnEscape(showHelpModal, closeHelp);
   const [uiScalePct, setUiScalePct] = useState<number>(() => {
     const stored = typeof window !== "undefined" ? Number(window.localStorage.getItem("rocketsizer.ui_scale")) : 0;
     return UI_SCALE_STEPS.includes(stored) ? stored : 100;
@@ -468,11 +475,11 @@ export function App(): React.ReactElement {
       />
 
       {showHelpModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm">
+        <div role="dialog" aria-modal="true" aria-labelledby="help-dialog-title" onMouseDown={(event) => { if (event.target === event.currentTarget) closeHelp(); }} className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm">
           <div className="max-h-[85vh] w-full max-w-2xl overflow-y-auto rounded-xl border border-slate-700 bg-slate-900 p-5 shadow-2xl">
             <div className="mb-3 flex items-center justify-between border-b border-slate-800 pb-2">
-              <h2 className="text-base font-bold text-sky-300">RocketSizer In-App Quick Start Guide</h2>
-              <button id="header.help_close_btn" type="button" onClick={() => setShowHelpModal(false)} aria-label="Close Quick Start Guide" title="Close the Quick Start Guide modal" className="rounded p-1 text-slate-400 hover:bg-slate-800 hover:text-white">
+              <h2 id="help-dialog-title" className="text-base font-bold text-sky-300">RocketSizer In-App Quick Start Guide</h2>
+              <button id="header.help_close_btn" type="button" autoFocus onClick={closeHelp} aria-label="Close Quick Start Guide" title={TOOLTIP_REGISTRY["header.help_close_btn"]} className="rounded p-2 text-slate-400 hover:bg-slate-800 hover:text-white">
                 <X className="h-4 w-4" />
               </button>
             </div>

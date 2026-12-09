@@ -511,7 +511,7 @@ export function SizingStudioView({
 
           <div className="grid grid-cols-2 gap-2.5">
             <div>
-              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.perigee_alt"]}>
+              <label htmlFor="sizing_studio.perigee_alt" className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.perigee_alt"]}>
                 Perigee Alt ({altUnit})
               </label>
               <input
@@ -527,7 +527,7 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.apogee_alt"]}>
+              <label htmlFor="sizing_studio.apogee_alt" className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.apogee_alt"]}>
                 Apogee Alt ({altUnit})
               </label>
               <input
@@ -543,7 +543,7 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.eccentricity"]}>
+              <label htmlFor="sizing_studio.eccentricity" className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.eccentricity"]}>
                 Eccentricity (e)
               </label>
               <input
@@ -560,7 +560,7 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.inclination"]}>
+              <label htmlFor="sizing_studio.inclination" className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.inclination"]}>
                 Inclination (deg)
               </label>
               <input
@@ -577,7 +577,7 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.launch_lat"]}>
+              <label htmlFor="sizing_studio.launch_lat" className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.launch_lat"]}>
                 Launch Lat (deg)
               </label>
               <input
@@ -594,7 +594,7 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.payload_mass"]}>
+              <label htmlFor="sizing_studio.payload_mass" className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.payload_mass"]}>
                 Payload ({mUnit})
               </label>
               <input
@@ -663,7 +663,7 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.payload_dia"]}>
+              <label htmlFor="sizing_studio.payload_dia" className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.payload_dia"]}>
                 Payload Dia ({lenUnit})
               </label>
               <input
@@ -678,7 +678,7 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.dv_margin_pct"]}>
+              <label htmlFor="sizing_studio.dv_margin_pct" className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.dv_margin_pct"]}>
                 Delta-V Margin (%)
               </label>
               <input
@@ -700,7 +700,7 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.core_dia"]}>
+              <label htmlFor="sizing_studio.core_dia" className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.core_dia"]}>
                 Core Dia ({lenUnit})
               </label>
               <input
@@ -1022,7 +1022,7 @@ export function SizingStudioView({
 
           <div className="grid grid-cols-2 gap-2 border-t border-slate-800 pt-2">
             <div>
-              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.expected_reuses"]}>
+              <label htmlFor="sizing_studio.expected_reuses" className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.expected_reuses"]}>
                 Reuses per Booster
               </label>
               <input
@@ -1038,7 +1038,7 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.mass_margin"]}>
+              <label htmlFor="sizing_studio.mass_margin" className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.mass_margin"]}>
                 Mass Margin (%)
               </label>
               <input

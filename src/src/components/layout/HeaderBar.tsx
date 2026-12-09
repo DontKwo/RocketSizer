@@ -94,7 +94,7 @@ export function HeaderBar({
             <Rocket className="h-5 w-5" />
           </div>
           <div>
-            <div className="text-sm font-bold tracking-wide text-slate-100">RocketSizer</div>
+            <h1 className="text-sm font-bold tracking-wide text-slate-100">RocketSizer</h1>
             <input
               id="header.project_title"
               type="text"
@@ -106,7 +106,7 @@ export function HeaderBar({
           </div>
         </div>
 
-        <nav className="flex flex-wrap items-center gap-1 rounded-lg bg-slate-900 p-1 border border-slate-800">
+        <nav aria-label="Workspaces" className="flex flex-wrap items-center gap-1 rounded-lg bg-slate-900 p-1 border border-slate-800">
           {navItems.map((item) => {
             const Icon = item.icon;
             const active = activeTab === item.id;

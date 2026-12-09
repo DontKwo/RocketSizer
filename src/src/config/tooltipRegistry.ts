@@ -1,5 +1,6 @@
 export const TOOLTIP_REGISTRY: Record<string, string> = {
   "header.unit_toggle": "Switch all dimensions, masses, forces, pressures, and plots between Metric (SI) and Imperial (US) units.",
+  "header.help_close_btn": "Close the Quick Start Guide modal",
   "header.currency_year": "Adjust historical vehicle launch costs and parametric estimates for aerospace inflation.",
   "sizing.optimize_btn": "Execute the combinatorial multi-stage search across heritage engines, boosters, and delta-V splits.",
   "sizing.export_brief": "Download a structured Markdown engineering brief for the active launch vehicle design.",

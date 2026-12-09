@@ -495,7 +495,7 @@ export function HeritageEnginesView({
           </p>
           <div className="grid grid-cols-3 gap-2">
             <div>
-              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["heritage_engines.rubber_ref_label"]}>
+              <label htmlFor="heritage_engines.rubber_ref" className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["heritage_engines.rubber_ref_label"]}>
                 Baseline Engine
               </label>
               <select
@@ -513,7 +513,7 @@ export function HeritageEnginesView({
               </select>
             </div>
             <div>
-              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["heritage_engines.rubber_thrust_label"]}>
+              <label htmlFor="heritage_engines.rubber_thrust" className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["heritage_engines.rubber_thrust_label"]}>
                 Vac Thrust ({unitLabel("force", unitSystem)})
               </label>
               <input
@@ -529,7 +529,7 @@ export function HeritageEnginesView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["heritage_engines.rubber_pc_label"]}>
+              <label htmlFor="heritage_engines.rubber_pc" className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["heritage_engines.rubber_pc_label"]}>
                 Pc ({unitLabel("pressure", unitSystem)})
               </label>
               <input
@@ -605,6 +605,7 @@ export function HeritageEnginesView({
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
+            aria-label="Search heritage engines"
             placeholder="Search engine or manufacturer..."
             className="input-field w-64 text-xs"
           />

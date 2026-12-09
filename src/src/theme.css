@@ -583,6 +583,12 @@ svg {
   border-color: rgba(245, 158, 11, 0.45);
 }
 
+.badge-sky {
+  background-color: rgba(8, 47, 73, 0.6);
+  color: #7dd3fc;
+  border-color: rgba(3, 105, 161, 0.6);
+}
+
 .btn-primary {
   background-color: #0284c7;
   color: #ffffff;
@@ -690,3 +696,18 @@ tr:hover .sticky-col-cell {
 .hover\:border-slate-500:hover { border-color: #64748b; }
 .prov-ref { border-color: rgba(3, 105, 161, 0.6); color: #7dd3fc; }
 .degraded-banner { background-color: #451a03; color: #fde68a; border-bottom: 1px solid #b45309; padding: 0.5rem 1rem; font-size: 0.75rem; }
+
+header h1 { margin: 0; font-size: 1rem; line-height: inherit; }
+
+@media (pointer: coarse) {
+  button, select, [role="tab"], input:not([type="checkbox"]):not([type="radio"]) { min-height: 44px; }
+  input[type="checkbox"], input[type="radio"] { min-width: 24px; min-height: 24px; }
+}
+
+@media (max-width: 639px) {
+  [id="header.scale_down"], [id="header.scale_reset"], [id="header.scale_up"], header [aria-label="Interface scale"] { display: none; }
+  header nav[aria-label="Workspaces"] { display: flex; flex-wrap: nowrap; overflow-x: auto; width: 100%; }
+  header nav[aria-label="Workspaces"] button { flex: 0 0 auto; white-space: nowrap; }
+}
+
+@tailwind utilities;

@@ -1,4 +1,5 @@
 import React from "react";
+import { useDismissOnEscape } from "../../hooks/useDismissOnEscape";
 import { ORBIT_REGIME_GUIDE, type OrbitRegimeGuideEntry } from "../../config/formatters";
 import { convertFromSi, unitLabel, type UnitSystem } from "../../config/units";
 import { X } from "../common/Icons";
@@ -12,6 +13,7 @@ interface OrbitGuideModalProps {
 const NMI_TO_M = 1852.0;
 
 export function OrbitGuideModal({ unitSystem, onApply, onClose }: OrbitGuideModalProps): React.ReactElement {
+  useDismissOnEscape(true, onClose);
   const velUnit = unitLabel("velocity", unitSystem);
   const fmtAlt = (nmi: number): string =>
     unitSystem === "imperial"
@@ -36,6 +38,7 @@ export function OrbitGuideModal({ unitSystem, onApply, onClose }: OrbitGuideModa
           <button
             id="orbit_guide.close"
             type="button"
+            autoFocus
             onClick={onClose}
             aria-label="Close orbit guide"
             title="Close the Orbit Guide reference table"

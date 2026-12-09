@@ -211,6 +211,7 @@ export function OptimizationSearchView({
   const [autoConstraints, setAutoConstraints] = useState<boolean>(true);
   const [showOrbitGuide, setShowOrbitGuide] = useState<boolean>(false);
   const [isSearching, setIsSearching] = useState<boolean>(false);
+  const [searchProgress, setSearchProgress] = useState<string>("");
   const [searchError, setSearchError] = useState<string | null>(null);
   const [archResults, setArchResults] = useState<Record<ArchitectureClassKey, ArchitectureSearchEntry | null>>({
     "2_stage": null,
@@ -364,34 +365,34 @@ export function OptimizationSearchView({
         "3_stage": null,
         "3_5_stage": null,
       };
-      let firstFeasible: ArchitectureClassKey | null = null;
-
-      for (const def of keysToRun) {
-        if (searchRunRef.current !== currentRun) return;
-        const archCfg = buildArchConfig(activeCfg, def.stageCount, def.includeBoosters);
-        const resp = await runCombinatorialSizing({
-          base_config: archCfg,
-          strategy: activeStrat,
-          glow_weight: activeGlowW,
-          cost_weight: activeCostW,
-          dry_mass_weight: 0.05,
-          allow_same_engine_stages: true,
-          enforce_same_engine_stages: enforceEngineStages,
-          enforce_same_fuel_stages: enforceFuelStages,
-          include_boosters: def.includeBoosters,
-          dv_grid_steps: 5,
-          max_results: 24,
-        });
-        nextEntries[def.key] = {
-          ...def,
-          config: archCfg,
-          response: resp,
-        };
-        if (!firstFeasible && resp.best_result) {
-          firstFeasible = def.key;
-        }
-        setArchResults({ ...nextEntries });
-      }
+      const runOrder: ArchitectureClassKey[] = ["2_stage", "3_stage", "3_5_stage", "2_5_stage"];
+      const queue = [...keysToRun].sort((a, b) => runOrder.indexOf(a.key) - runOrder.indexOf(b.key));
+      let finished = 0;
+      setSearchProgress(`0 of ${queue.length} classes done`);
+      await Promise.all(
+        queue.map(async (def): Promise<void> => {
+          const archCfg = buildArchConfig(activeCfg, def.stageCount, def.includeBoosters);
+          const resp = await runCombinatorialSizing({
+            base_config: archCfg,
+            strategy: activeStrat,
+            glow_weight: activeGlowW,
+            cost_weight: activeCostW,
+            dry_mass_weight: 0.05,
+            allow_same_engine_stages: true,
+            enforce_same_engine_stages: enforceEngineStages,
+            enforce_same_fuel_stages: enforceFuelStages,
+            include_boosters: def.includeBoosters,
+            dv_grid_steps: 5,
+            max_results: 24,
+          });
+          if (searchRunRef.current !== currentRun) return;
+          nextEntries[def.key] = { ...def, config: archCfg, response: resp };
+          finished += 1;
+          setSearchProgress(`${finished} of ${queue.length} classes done`);
+          setArchResults({ ...nextEntries });
+        })
+      );
+      const firstFeasible = ARCH_DEFS.map((d) => d.key).find((key) => nextEntries[key]?.response?.best_result) ?? null;
       if (firstFeasible && !nextEntries[selectedArchKey]?.response?.best_result) {
         setSelectedArchKey(firstFeasible);
       }
@@ -931,7 +932,7 @@ export function OptimizationSearchView({
           </div>
           <div className="font-mono text-xs text-slate-400">
             {isSearching
-              ? "Evaluating vehicle combinations..."
+              ? `Searching: ${searchProgress}`
               : `${activeTotalFeasible} feasible of ${activeTotalEvaluated} evaluated`}
           </div>
         </div>

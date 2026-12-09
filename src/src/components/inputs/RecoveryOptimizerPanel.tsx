@@ -222,6 +222,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
           <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5">
             <label
+              htmlFor="recovery.production_qty"
               className="text-micro font-semibold text-slate-300 leading-tight mb-1 flex items-center"
               title="Total planned launches across program lifetime for amortizing development and ground infrastructure costs."
             >
@@ -249,6 +250,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
 
           <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5">
             <label
+              htmlFor="recovery.expected_reuses"
               className="text-micro font-semibold text-slate-300 leading-tight mb-1 flex items-center"
               title="Target flight count before hardware retirement for each recovered booster or stage core."
             >
@@ -276,6 +278,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
 
           <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5">
             <label
+              htmlFor="recovery.refurb_pct"
               className="text-micro font-semibold text-slate-300 leading-tight mb-1 flex items-center"
               title="Turnaround inspection and replacement cost per flight as a percentage of first-unit stage hardware cost."
             >
@@ -309,6 +312,7 @@ export const RecoveryOptimizerPanel: React.FC<RecoveryOptimizerPanelProps> = ({
 
           <div className="flex flex-col justify-between rounded-lg border border-slate-800 bg-slate-900/60 p-2.5">
             <label
+              htmlFor="recovery.ops_per_flight"
               className="text-micro font-semibold text-slate-300 leading-tight mb-1 flex items-center"
               title="Autonomous spaceport drone ship, tugboat fleet, or landing pad recovery crew operations cost per flight."
             >

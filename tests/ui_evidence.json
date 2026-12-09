@@ -91,7 +91,7 @@
       "test_node_id": "cdp::OptimizationSearchView::header.help_close_btn",
       "sequence_number": 9,
       "screen_state_id": "OptimizationSearchView",
-      "source_hash": "954aee3adb9e71e5"
+      "source_hash": "2c4327c7e5336093"
     },
     {
       "control_id": "opt.orbit_guide_btn",
@@ -131,7 +131,7 @@
       "test_node_id": "cdp::OrbitGuideModal::orbit_guide.close",
       "sequence_number": 13,
       "screen_state_id": "OrbitGuideModal",
-      "source_hash": "7148cac0d28cddf8"
+      "source_hash": "ab1fc1edc6e7e69e"
     },
     {
       "control_id": "opt.clear_stage_filters",
@@ -201,7 +201,7 @@
       "test_node_id": "cdp::OptimizationSearchView::opt.stage_engine_search",
       "sequence_number": 20,
       "screen_state_id": "OptimizationSearchView",
-      "source_hash": "3850ec0e96e4dac7"
+      "source_hash": "8c38c3be7cab8d62"
     },
     {
       "control_id": "opt.toggle_whitelisted_engine",
@@ -1811,7 +1811,7 @@
       "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.search",
       "sequence_number": 181,
       "screen_state_id": "HeritageVehiclesView",
-      "source_hash": "8e079f64f6732d96"
+      "source_hash": "7518df454fc369cc"
     },
     {
       "control_id": "heritage_vehicles.manuf_search",
@@ -2281,7 +2281,7 @@
       "test_node_id": "cdp::HeritageEnginesView::heritage_engines.search",
       "sequence_number": 228,
       "screen_state_id": "HeritageEnginesView",
-      "source_hash": "3880d5d52033c136"
+      "source_hash": "d19e0de1cf58d5d3"
     },
     {
       "control_id": "heritage_engines.manufacturer_search",

@@ -22,4 +22,10 @@ export default defineConfig({
   build: {
     outDir: process.env.VITE_OUT_DIR || "dist-pages",
   },
+  worker: {
+    format: "es",
+    rollupOptions: {
+      external: process.env.VITE_WASM_DEMO === "true" ? [] : [/rocket_sizer_wasm/],
+    },
+  },
 });
