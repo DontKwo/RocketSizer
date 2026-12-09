@@ -14,11 +14,14 @@ RocketSizer is licensed under the [MIT License](LICENSE) (`Copyright (c) 2026 Do
 - TanStack Table & TanStack Virtual: MIT License.
 - Recharts: MIT License.
 - Lucide Icons: ISC License.
-- Tauri API: Apache License 2.0 / MIT License.
 
 ## Reference Catalogs & Engineering Literature
 
 - Historical vehicle and rocket engine datasets (`data/vehicles/`, `data/engines/`, `data/citations/`) compile public reference data attributed directly inside each record's `Provenance` citation metadata.
+
+## Catalog data
+
+The launch vehicle and engine catalog is compiled by this project from publicly available documents: launch vehicle user's guides, agency and manufacturer fact sheets, published papers and reference books. Each record names its reference. Short excerpts are quoted for attribution. The compiled catalog is released under the MIT License with the rest of the repository. Names of vehicles, engines and organizations belong to their owners and are used for identification only. If you hold rights in a quoted excerpt and object to it, open an issue and it will be removed.
 
 ## Related Documentation
 
