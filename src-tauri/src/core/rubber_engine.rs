@@ -24,8 +24,7 @@ pub fn scale_rubber_engine_spec(
     let beta_mass = -0.15;
     let thrust_ratio = target_thrust_vac_n / t_ref_n;
     let pressure_ratio = p_chamber_bar / p_ref_bar;
-    let m_dry_scaled_kg =
-        ref_spec.dry_mass_kg * thrust_ratio.powf(alpha_mass) * pressure_ratio.powf(beta_mass);
+    let m_dry_scaled_kg = ref_spec.dry_mass_kg * thrust_ratio.powf(alpha_mass) * pressure_ratio.powf(beta_mass);
 
     let p_chamber_pa = p_chamber_bar * 1.0e5;
     let ref_p_pa = p_ref_bar * 1.0e5;

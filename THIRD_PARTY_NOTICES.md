@@ -11,10 +11,10 @@ RocketSizer is licensed under the [MIT License](LICENSE) (`Copyright (c) 2026 Do
 - **React & React DOM**: MIT License. Copyright (c) Meta Platforms, Inc. and affiliates.
 - **TypeScript & Vite**: Apache License 2.0 / MIT License.
 - **Tailwind CSS**: MIT License.
-- **TanStack Table & TanStack Virtual**: MIT License.
-- **Recharts**: MIT License.
-- **Lucide Icons**: ISC License.
-- **Tauri API**: Apache License 2.0 / MIT License.
+- TanStack Table & TanStack Virtual: MIT License.
+- Recharts: MIT License.
+- Lucide Icons: ISC License.
+- Tauri API: Apache License 2.0 / MIT License.
 
 ## Reference Catalogs & Engineering Literature
 

@@ -45,7 +45,7 @@ export function OrbitGuideModal({ unitSystem, onApply, onClose }: OrbitGuideModa
           </button>
         </div>
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[680px] border-collapse text-left text-sm">
+          <table className="w-full min-w-table-sm border-collapse text-left text-sm">
             <thead>
               <tr className="border-b border-slate-700 text-slate-300">
                 <th className="px-2 py-2">Regime</th>
@@ -71,6 +71,7 @@ export function OrbitGuideModal({ unitSystem, onApply, onClose }: OrbitGuideModa
                   <td className="px-2 py-2">
                     <button
                       id={`orbit_guide.apply_${entry.id}`}
+                      data-testid="orbit_guide.apply"
                       type="button"
                       onClick={() => {
                         onApply(entry);

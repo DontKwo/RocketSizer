@@ -2,6 +2,7 @@ import React, { useMemo } from "react";
 import { convertFromSi, unitLabel, type UnitSystem } from "../../config/units";
 import type { VehicleSizingResult } from "../../types/sizing";
 import type { ProvenanceVehicle } from "../../types/vehicle";
+import { PALETTE } from "../../theme";
 
 interface ScaleLineupProps {
   activeResult: VehicleSizingResult | null;
@@ -73,10 +74,10 @@ export function ScaleLineup({
   const svgW = Math.max(840, entries.length * colW + 104);
 
   const isBp = themeMode === "blueprint";
-  const bg = isBp ? "#020617" : "#f8fafc";
-  const gridColor = isBp ? "#1e293b" : "#cbd5e1";
-  const textColor = isBp ? "#e2e8f0" : "#0f172a";
-  const mutedColor = isBp ? "#94a3b8" : "#475569";
+  const bg = isBp ? PALETTE.slate950 : PALETTE.slate50;
+  const gridColor = isBp ? PALETTE.slate800 : PALETTE.slate300;
+  const textColor = isBp ? PALETTE.slate200 : PALETTE.slate900;
+  const mutedColor = isBp ? PALETTE.slate400 : PALETTE.slate600;
 
   const stepM = unitSystem === "metric" ? 10 : 15.24;
   const gridLines: number[] = [];
@@ -86,7 +87,7 @@ export function ScaleLineup({
 
   return (
     <div className="panel-card overflow-x-auto p-3">
-      <svg ref={svgRef} viewBox={`0 0 ${svgW} ${svgH}`} className="h-[430px] w-full min-w-[680px]">
+      <svg ref={svgRef} viewBox={`0 0 ${svgW} ${svgH}`} className="h-chart-lg w-full min-w-table-sm">
         <rect x="0" y="0" width={svgW} height={svgH} fill={bg} />
 
         {gridLines.map((mVal, idx) => {
@@ -112,8 +113,8 @@ export function ScaleLineup({
           const noseH = Math.min(hPx * 0.18, coreW * 2.1);
           const bodyTopY = groundY - hPx + noseH;
           const tipY = groundY - hPx;
-          const fill = item.isActive ? "#0284c7" : isBp ? "#1e293b" : "#334155";
-          const stroke = item.isActive ? "#38bdf8" : isBp ? "#cbd5e1" : "#0f172a";
+          const fill = item.isActive ? PALETTE.sky600 : isBp ? PALETTE.slate800 : PALETTE.slate700;
+          const stroke = item.isActive ? PALETTE.sky400 : isBp ? PALETTE.slate300 : PALETTE.slate900;
 
           const hStr = `${convertFromSi(item.heightM, "length", unitSystem).toFixed(1)} ${unitLabel("length", unitSystem)}`;
           const glowStr = `${Math.round(convertFromSi(item.glowKg, "mass", unitSystem)).toLocaleString("en-US")} ${unitLabel("mass", unitSystem)}`;
@@ -160,10 +161,10 @@ export function ScaleLineup({
                 </>
               )}
 
-              <text x={cx} y={tipY - 7} textAnchor="middle" fill={item.isActive ? "#38bdf8" : textColor} fontSize="12" fontFamily="monospace" fontWeight={item.isActive ? "bold" : "normal"}>
+              <text x={cx} y={tipY - 7} textAnchor="middle" fill={item.isActive ? PALETTE.sky400 : textColor} fontSize="12" fontFamily="monospace" fontWeight={item.isActive ? "bold" : "normal"}>
                 {hStr}
               </text>
-              <text x={cx} y={groundY + 16} textAnchor="middle" fill={item.isActive ? "#38bdf8" : textColor} fontSize="12" fontWeight="600">
+              <text x={cx} y={groundY + 16} textAnchor="middle" fill={item.isActive ? PALETTE.sky400 : textColor} fontSize="12" fontWeight="600">
                 {item.label.slice(0, 16)}
               </text>
               <text x={cx} y={groundY + 32} textAnchor="middle" fill={mutedColor} fontSize="12" fontFamily="monospace">

@@ -267,8 +267,7 @@ pub fn size_stage_tank_geometry(
     let shell_vol_m3 = wetted_area_m2 * wall_thickness_m * buckling_stiffening_factor;
     let dome_area_m2 = (if common_bulkhead { 3.0 } else { 4.0 }) * 1.38 * cyl_area_m2;
     let dome_vol_m3 = dome_area_m2 * wall_thickness_m;
-    let tank_structural_mass_kg =
-        (shell_vol_m3 + dome_vol_m3) * mat.density_kg_m3 * 1.18 + pressurant_mass_kg;
+    let tank_structural_mass_kg = (shell_vol_m3 + dome_vol_m3) * mat.density_kg_m3 * 1.18 + pressurant_mass_kg;
 
     TankGeometrySummary {
         radius_m,
@@ -608,9 +607,7 @@ pub fn estimate_stage_structural_breakdown(
         0.0
     } else {
         let term_lines_kg = 0.15 * mdot_tot_kg_s * (1.0 + 0.014 * l_downcomer_m);
-        let term_manifold_kg = 18.0
-            * (inputs.engine_count.max(1) as f64).powf(0.82)
-            * (mdot_tot_kg_s / 100.0).max(0.15).powf(0.55);
+        let term_manifold_kg = 18.0 * (inputs.engine_count.max(1) as f64).powf(0.82) * (mdot_tot_kg_s / 100.0).max(0.15).powf(0.55);
         term_lines_kg + term_manifold_kg
     };
 
@@ -716,10 +713,8 @@ pub fn estimate_stage_structural_breakdown(
         + inputs.strapon_inert_real_kg;
     let margin_reserve_kg = predicted_dry_unmargined_kg * inputs.mass_margin_frac.max(0.0);
     let predicted_dry_margined_kg = predicted_dry_unmargined_kg + margin_reserve_kg;
-    let predicted_pmf_unmargined =
-        inputs.m_core_prop_kg / (inputs.m_core_prop_kg + predicted_dry_unmargined_kg).max(1.0);
-    let predicted_pmf_margined =
-        inputs.m_core_prop_kg / (inputs.m_core_prop_kg + predicted_dry_margined_kg).max(1.0);
+    let predicted_pmf_unmargined = inputs.m_core_prop_kg / (inputs.m_core_prop_kg + predicted_dry_unmargined_kg).max(1.0);
+    let predicted_pmf_margined = inputs.m_core_prop_kg / (inputs.m_core_prop_kg + predicted_dry_margined_kg).max(1.0);
 
     let tank_geom = TankGeometrySummary {
         radius_m,
@@ -1226,11 +1221,6 @@ pub fn predict_heritage_vehicle_structure(
     } else {
         0.0
     };
-    let pred_total_dry_kg = pred_s1_dry_kg
-        + pred_s2_dry_kg
-        + booster_total_dry_kg
-        + fairing_mass_kg
-        + s3_allowance_kg
-        + s4_allowance_kg;
+    let pred_total_dry_kg = pred_s1_dry_kg + pred_s2_dry_kg + booster_total_dry_kg + fairing_mass_kg + s3_allowance_kg + s4_allowance_kg;
     Some((pred_s1_dry_kg, s1_bd, pred_s2_dry_kg, s2_breakdown_opt, pred_total_dry_kg))
 }

@@ -32,9 +32,7 @@ export const FeasibilityBadge: React.FC<FeasibilityBadgeProps> = ({
     : [];
   const failedCount = checks.filter((c) => !c.passed).length;
   const passedCount = checks.filter((c) => c.passed).length;
-  const rejectionEntries = rejectionSummary
-    ? Object.entries(rejectionSummary).sort((a, b) => b[1] - a[1])
-    : [];
+  const rejectionEntries = rejectionSummary ? Object.entries(rejectionSummary).sort((a, b) => b[1] - a[1]) : [];
 
   const updatePosition = (): void => {
     if (!triggerRef.current) return;
@@ -71,6 +69,7 @@ export const FeasibilityBadge: React.FC<FeasibilityBadgeProps> = ({
   return (
     <span className="inline-flex items-center">
       <button
+        id="feasibility.badge_btn"
         ref={triggerRef}
         type="button"
         onMouseEnter={handleEnter}
@@ -108,7 +107,7 @@ export const FeasibilityBadge: React.FC<FeasibilityBadgeProps> = ({
                 Constraint Check Audit
               </div>
               {checks.length > 0 && (
-                <div className="text-[11px] text-slate-400">
+                <div className="text-micro text-slate-400">
                   {failedCount > 0 ? (
                     <span className="text-rose-300 font-semibold">{failedCount} Failed</span>
                   ) : (
@@ -121,6 +120,7 @@ export const FeasibilityBadge: React.FC<FeasibilityBadgeProps> = ({
             </div>
             {pinned && (
               <button
+                id="feasibility.close_btn"
                 type="button"
                 onClick={(ev) => {
                   ev.stopPropagation();
@@ -128,7 +128,7 @@ export const FeasibilityBadge: React.FC<FeasibilityBadgeProps> = ({
                   setOpen(false);
                 }}
                 title="Close constraint breakdown"
-                className="btn-secondary text-[11px] px-2 py-0.5"
+                className="btn-secondary text-micro px-2 py-0.5"
               >
                 Close
               </button>
@@ -150,11 +150,11 @@ export const FeasibilityBadge: React.FC<FeasibilityBadgeProps> = ({
                     <span className={`font-semibold ${chk.passed ? "text-emerald-300" : "text-rose-300"}`}>
                       {chk.passed ? "PASS" : "FAIL"}: {chk.label}
                     </span>
-                    <span className="font-mono text-[11px] text-slate-200">
+                    <span className="font-mono text-micro text-slate-200">
                       {chk.actualStr}
                     </span>
                   </div>
-                  <div className="flex items-center justify-between gap-2 text-[11px] text-slate-400 mt-0.5">
+                  <div className="flex items-center justify-between gap-2 text-micro text-slate-400 mt-0.5">
                     <span>{chk.detail}</span>
                     <span className="font-mono text-slate-300">Limit: {chk.limitStr}</span>
                   </div>
@@ -169,10 +169,10 @@ export const FeasibilityBadge: React.FC<FeasibilityBadgeProps> = ({
 
           {rejectionEntries.length > 0 && (
             <div className="mt-2 pt-2 border-t border-slate-700">
-              <div className="text-[11px] uppercase tracking-wider font-semibold text-amber-300 mb-1">
+              <div className="text-micro uppercase tracking-wider font-semibold text-amber-300 mb-1">
                 Rejected Sweep Candidates Breakdown
               </div>
-              <div className="grid grid-cols-2 gap-1 text-[11px]">
+              <div className="grid grid-cols-2 gap-1 text-micro">
                 {rejectionEntries.slice(0, 8).map(([key, count]) => (
                   <div key={key} className="flex justify-between gap-2 px-1.5 py-0.5 rounded bg-slate-900/70">
                     <span className="text-slate-300 truncate">{key}</span>

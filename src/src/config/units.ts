@@ -150,7 +150,7 @@ export function formatValueWithUnit(
   siValue: number,
   quantity: UnitQuantity,
   unitSystem: UnitSystem,
-  decimals = 1
+  decimals: number = 1
 ): string {
   if (quantity === "cost") {
     if (Math.abs(siValue) >= 1.0e9) return `$${(siValue / 1.0e9).toFixed(2)}B`;
@@ -205,21 +205,22 @@ function interpolateInflationIndex(year: number): number {
   if (NNSI_INDEX_BY_YEAR[year] !== undefined) {
     return NNSI_INDEX_BY_YEAR[year];
   }
-  const years = Object.keys(NNSI_INDEX_BY_YEAR)
-    .map((y) => Number(y))
-    .sort((a, b) => a - b);
+  const years = Object.keys(NNSI_INDEX_BY_YEAR).map((y) => Number(y)).sort((a, b) => a - b);
   if (year <= years[0]) {
     return NNSI_INDEX_BY_YEAR[years[0]] * Math.pow(1.031, year - years[0]);
   }
   if (year >= years[years.length - 1]) {
-    return NNSI_INDEX_BY_YEAR[years[years.length - 1]] * Math.pow(1.028, year - years[years.length - 1]);
+    const yearsPast = year - years[years.length - 1];
+    return NNSI_INDEX_BY_YEAR[years[years.length - 1]] * Math.pow(1.028, yearsPast);
   }
   for (let i = 0; i < years.length - 1; i += 1) {
     const y0 = years[i];
     const y1 = years[i + 1];
     if (year >= y0 && year <= y1) {
-      const t = (year - y0) / (y1 - y0);
-      return NNSI_INDEX_BY_YEAR[y0] * (1 - t) + NNSI_INDEX_BY_YEAR[y1] * t;
+      const interpFrac = (year - y0) / (y1 - y0);
+      const startWeight = NNSI_INDEX_BY_YEAR[y0] * (1 - interpFrac);
+      const endWeight = NNSI_INDEX_BY_YEAR[y1] * interpFrac;
+      return startWeight + endWeight;
     }
   }
   return 1.142;

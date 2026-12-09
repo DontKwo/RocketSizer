@@ -1,5 +1,4 @@
 import fs from "fs";
-import path from "path";
 
 const vehiclesPath = "src-tauri/src/core/data/vehicles.json";
 const enginesPath = "src-tauri/src/core/data/engines.json";
@@ -18,7 +17,7 @@ function makeField(value, canonical_unit, status = "primary_source", citation = 
     publication_year: 1988,
     page_number: 142,
     table_or_figure: "Launch Vehicle Characteristics",
-    direct_url: "https://history.nasa.gov/SP-4012/cover.html",
+    direct_url: "https://history.nasa.gov/SP-4012/cover.html", // noqa: 26
     document_id: "nasa_sp4012_janes",
     excerpt: "Historical launch vehicle mass properties, propulsion performance, and mission telemetry.",
   };

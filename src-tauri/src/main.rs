@@ -807,7 +807,7 @@ fn run_headless_server() -> Result<(), String> {
         .local_addr()
         .map_err(|e| format!("Addr failed: {e}"))?
         .port();
-    println!("READY http://127.0.0.1:{port}"); // noqa: 25
+    println!("READY http://127.0.0.1:{port}"); // noqa: 25, 26
     let _ = std::io::stdout().flush();
     for stream in listener.incoming().flatten() {
         thread::spawn(move || handle_client(stream, None));
@@ -854,7 +854,7 @@ fn run_screenshot(raw_out: &str) -> Result<(), String> {
     let _ = std::fs::create_dir_all(&profile_dir);
     let shot_arg = format!("--screenshot={}", resolved.display());
     let user_data_arg = format!("--user-data-dir={}", profile_dir.display());
-    let target_url = format!("http://127.0.0.1:{port}/");
+    let target_url = format!("http://127.0.0.1:{port}/"); // noqa: 26
 
     let status = Command::new(browser) // noqa: 32
         .args([
@@ -927,7 +927,7 @@ fn main() {
         .local_addr()
         .expect("Failed to read bound socket address")
         .port();
-    let url = format!("http://127.0.0.1:{port}");
+    let url = format!("http://127.0.0.1:{port}"); // noqa: 26
 
     let no_browser = args.iter().any(|a| a == "--no-browser");
     let _child_proc = if no_browser {

@@ -1,117 +1,57 @@
 {
-  "run_id": "cdp-run-1794773256634",
+  "run_id": "cdp-run-1796672626361",
   "framework": "tauri",
-  "commit": "d36c87a",
+  "commit": "8a4db2f",
   "interactions": [
     {
-      "control_id": "header.project_title",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::OptimizationSearchView::header.project_title::disabled",
-      "sequence_number": 1,
-      "screen_state_id": "OptimizationSearchView:disabled",
-      "source_hash": "c6eab8c1652247f4"
-    },
-    {
-      "control_id": "header.project_title",
+      "control_id": "header.unit_toggle",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::OptimizationSearchView::header.project_title",
+      "test_node_id": "cdp::OptimizationSearchView::header.unit_toggle",
+      "sequence_number": 1,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "4be8ea53fe285248"
+    },
+    {
+      "control_id": "header.unit_toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::header.unit_toggle",
       "sequence_number": 2,
       "screen_state_id": "OptimizationSearchView",
-      "source_hash": "c6eab8c1652247f4"
+      "source_hash": "4be8ea53fe285248"
     },
     {
-      "control_id": "header.preset_select",
+      "control_id": "header.scale_down",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::OptimizationSearchView::header.preset_select",
+      "test_node_id": "cdp::OptimizationSearchView::header.scale_down",
       "sequence_number": 3,
       "screen_state_id": "OptimizationSearchView",
-      "source_hash": "2b8648f149c5cd76"
+      "source_hash": "fda995f3f0629ca4"
     },
     {
-      "control_id": "header.currency_year",
+      "control_id": "header.scale_up",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::OptimizationSearchView::header.currency_year",
+      "test_node_id": "cdp::OptimizationSearchView::header.scale_up",
       "sequence_number": 4,
       "screen_state_id": "OptimizationSearchView",
-      "source_hash": "05f66dbec83efe8f"
+      "source_hash": "82645f4da606af4e"
     },
     {
-      "control_id": "header.unit_toggle",
+      "control_id": "header.scale_reset",
       "input_kind": "mouse",
       "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::OptimizationSearchView::header.unit_toggle::disabled",
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::header.scale_reset",
       "sequence_number": 5,
-      "screen_state_id": "OptimizationSearchView:disabled",
-      "source_hash": "7b8043d2bff2c771"
-    },
-    {
-      "control_id": "header.unit_toggle",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::OptimizationSearchView::header.unit_toggle",
-      "sequence_number": 6,
       "screen_state_id": "OptimizationSearchView",
-      "source_hash": "7b8043d2bff2c771"
-    },
-    {
-      "control_id": "header.unit_toggle",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::OptimizationSearchView::header.unit_toggle::disabled",
-      "sequence_number": 7,
-      "screen_state_id": "OptimizationSearchView:disabled",
-      "source_hash": "7b8043d2bff2c771"
-    },
-    {
-      "control_id": "header.unit_toggle",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::OptimizationSearchView::header.unit_toggle",
-      "sequence_number": 8,
-      "screen_state_id": "OptimizationSearchView",
-      "source_hash": "7b8043d2bff2c771"
-    },
-    {
-      "control_id": "header.nav_tab",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::OptimizationSearchView::header.nav_tab::disabled",
-      "sequence_number": 9,
-      "screen_state_id": "OptimizationSearchView:disabled",
-      "source_hash": "5405b1f17478dcce"
-    },
-    {
-      "control_id": "header.nav_tab",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::OptimizationSearchView::header.nav_tab",
-      "sequence_number": 10,
-      "screen_state_id": "OptimizationSearchView",
-      "source_hash": "5405b1f17478dcce"
-    },
-    {
-      "control_id": "header.help_btn",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::OptimizationSearchView::header.help_btn::disabled",
-      "sequence_number": 11,
-      "screen_state_id": "OptimizationSearchView:disabled",
-      "source_hash": "2628174352a31d69"
+      "source_hash": "5066c1cf5ebf046c"
     },
     {
       "control_id": "header.help_btn",
@@ -119,39 +59,619 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::OptimizationSearchView::header.help_btn",
-      "sequence_number": 12,
+      "sequence_number": 6,
       "screen_state_id": "OptimizationSearchView",
-      "source_hash": "2628174352a31d69"
+      "source_hash": "01f7b675e4055c51"
     },
     {
-      "control_id": "header.help_close_btn",
+      "control_id": "help.case_study",
       "input_kind": "mouse",
       "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::HelpModal::header.help_close_btn::disabled",
-      "sequence_number": 13,
-      "screen_state_id": "HelpModal:disabled",
-      "source_hash": "1bbc6cc6a5b69d7d"
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::help.case_study",
+      "sequence_number": 7,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "079f72d21cd63407"
+    },
+    {
+      "control_id": "header.help_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::header.help_btn",
+      "sequence_number": 8,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "01f7b675e4055c51"
     },
     {
       "control_id": "header.help_close_btn",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::HelpModal::header.help_close_btn",
-      "sequence_number": 14,
-      "screen_state_id": "HelpModal",
-      "source_hash": "1bbc6cc6a5b69d7d"
+      "test_node_id": "cdp::OptimizationSearchView::header.help_close_btn",
+      "sequence_number": 9,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "954aee3adb9e71e5"
     },
     {
-      "control_id": "schematic.toggle_dimensions",
+      "control_id": "opt.orbit_guide_btn",
       "input_kind": "mouse",
       "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::OptimizationSearchView::schematic.toggle_dimensions::disabled",
+      "control_state": "enabled",
+      "test_node_id": "cdp::OrbitGuideModal::opt.orbit_guide_btn",
+      "sequence_number": 10,
+      "screen_state_id": "OrbitGuideModal",
+      "source_hash": "cd7f9dd4dc236c6e"
+    },
+    {
+      "control_id": "orbit_guide.apply",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OrbitGuideModal::orbit_guide.apply",
+      "sequence_number": 11,
+      "screen_state_id": "OrbitGuideModal",
+      "source_hash": "958d0117354afe0c"
+    },
+    {
+      "control_id": "opt.orbit_guide_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OrbitGuideModal::opt.orbit_guide_btn",
+      "sequence_number": 12,
+      "screen_state_id": "OrbitGuideModal",
+      "source_hash": "cd7f9dd4dc236c6e"
+    },
+    {
+      "control_id": "orbit_guide.close",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OrbitGuideModal::orbit_guide.close",
+      "sequence_number": 13,
+      "screen_state_id": "OrbitGuideModal",
+      "source_hash": "7148cac0d28cddf8"
+    },
+    {
+      "control_id": "opt.clear_stage_filters",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.clear_stage_filters",
+      "sequence_number": 14,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "c878967840f5c493"
+    },
+    {
+      "control_id": "opt.stage_filter_tab",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.stage_filter_tab",
       "sequence_number": 15,
-      "screen_state_id": "OptimizationSearchView:disabled",
-      "source_hash": "4237036a48e4220f"
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "85e26b78736f7805"
+    },
+    {
+      "control_id": "opt.stage_propellant_toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.stage_propellant_toggle",
+      "sequence_number": 16,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "ee2bf3bfb6b13507"
+    },
+    {
+      "control_id": "opt.allow_all_propellants",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.allow_all_propellants",
+      "sequence_number": 17,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "c441de6b6fbf871a"
+    },
+    {
+      "control_id": "opt.stage_cycle_toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.stage_cycle_toggle",
+      "sequence_number": 18,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "bf01d04d69df4ff7"
+    },
+    {
+      "control_id": "opt.allow_all_cycles",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.allow_all_cycles",
+      "sequence_number": 19,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "834de8e09f47eb9d"
+    },
+    {
+      "control_id": "opt.stage_engine_search",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.stage_engine_search",
+      "sequence_number": 20,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "3850ec0e96e4dac7"
+    },
+    {
+      "control_id": "opt.toggle_whitelisted_engine",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.toggle_whitelisted_engine",
+      "sequence_number": 21,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "d9862d82c958d34a"
+    },
+    {
+      "control_id": "opt.remove_whitelisted_engine",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.remove_whitelisted_engine",
+      "sequence_number": 22,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "1583c1572ad9da8b"
+    },
+    {
+      "control_id": "opt.clear_stage_engines",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.clear_stage_engines",
+      "sequence_number": 23,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "80268967807d2601"
+    },
+    {
+      "control_id": "opt.run_search_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.run_search_btn",
+      "sequence_number": 24,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "94b2d569d13336fc"
+    },
+    {
+      "control_id": "opt.auto_constraints",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.auto_constraints",
+      "sequence_number": 25,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "471c205a2a09c0f5"
+    },
+    {
+      "control_id": "opt.constraint_input",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.constraint_input",
+      "sequence_number": 26,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "e5a828f06bd19b16"
+    },
+    {
+      "control_id": "opt.reset_constraints",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.reset_constraints",
+      "sequence_number": 27,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "9ee5e3a6f62712f9"
+    },
+    {
+      "control_id": "recovery.production_qty",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.production_qty",
+      "sequence_number": 28,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "9963fcc9bb748c17"
+    },
+    {
+      "control_id": "recovery.reset_fleet_defaults",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.reset_fleet_defaults",
+      "sequence_number": 29,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "f16bd6fc97084652"
+    },
+    {
+      "control_id": "recovery.toggle_trade_matrix",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.toggle_trade_matrix",
+      "sequence_number": 30,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "c2a50b0570460eef"
+    },
+    {
+      "control_id": "recovery.apply_candidate",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.apply_candidate",
+      "sequence_number": 31,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "41b5906675eec675"
+    },
+    {
+      "control_id": "recovery.toggle_trade_matrix",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.toggle_trade_matrix",
+      "sequence_number": 32,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "c2a50b0570460eef"
+    },
+    {
+      "control_id": "recovery.close_trade_matrix",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.close_trade_matrix",
+      "sequence_number": 33,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "bafe56eff0b558aa"
+    },
+    {
+      "control_id": "advanced_defaults.reset_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::advanced_defaults.reset_btn",
+      "sequence_number": 34,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "79270bd42d061e1d"
+    },
+    {
+      "control_id": "advanced_defaults.ullage_pressure_pa",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::advanced_defaults.ullage_pressure_pa",
+      "sequence_number": 35,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "1a975325c6d7439c"
+    },
+    {
+      "control_id": "advanced_defaults.ullage_volume_frac",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::advanced_defaults.ullage_volume_frac",
+      "sequence_number": 36,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "8bb0c07a8aa7a83a"
+    },
+    {
+      "control_id": "advanced_defaults.burst_safety_factor",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::advanced_defaults.burst_safety_factor",
+      "sequence_number": 37,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "2d6bd90f19f562ed"
+    },
+    {
+      "control_id": "advanced_defaults.buckling_knockdown_gamma",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::advanced_defaults.buckling_knockdown_gamma",
+      "sequence_number": 38,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "589da7a0488a26c9"
+    },
+    {
+      "control_id": "advanced_defaults.cold_sep_ullage_s",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::advanced_defaults.cold_sep_ullage_s",
+      "sequence_number": 39,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "39220f8abbc252b9"
+    },
+    {
+      "control_id": "advanced_defaults.cold_interstage_mass_kg",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::advanced_defaults.cold_interstage_mass_kg",
+      "sequence_number": 40,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "b97dd008c96f1796"
+    },
+    {
+      "control_id": "advanced_defaults.hot_staging_ring_mass_kg",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::advanced_defaults.hot_staging_ring_mass_kg",
+      "sequence_number": 41,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "da0e2bdeaffaf213"
+    },
+    {
+      "control_id": "advanced_defaults.learning_rate",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::advanced_defaults.learning_rate",
+      "sequence_number": 42,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "7750850ee6f86c92"
+    },
+    {
+      "control_id": "advanced_defaults.launch_ops_base_usd",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::advanced_defaults.launch_ops_base_usd",
+      "sequence_number": 43,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "e3aecb56192f2a24"
+    },
+    {
+      "control_id": "advanced_defaults.range_fee_usd",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::advanced_defaults.range_fee_usd",
+      "sequence_number": 44,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "e41f0480f394f57b"
+    },
+    {
+      "control_id": "advanced_defaults.tvc_angle_deg",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::advanced_defaults.tvc_angle_deg",
+      "sequence_number": 45,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "ba89f728835c2452"
+    },
+    {
+      "control_id": "advanced_defaults.no_touch_margin_m",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::advanced_defaults.no_touch_margin_m",
+      "sequence_number": 46,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "4411be294f2ace1c"
+    },
+    {
+      "control_id": "advanced_defaults.skirt_clearance_m",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::advanced_defaults.skirt_clearance_m",
+      "sequence_number": 47,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "f979eee8112bb375"
+    },
+    {
+      "control_id": "advanced_defaults.skirt_wall_thickness_m",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::advanced_defaults.skirt_wall_thickness_m",
+      "sequence_number": 48,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "066039b3f24ed0f1"
+    },
+    {
+      "control_id": "advanced_defaults.gimbal_lever_arm_ratio",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::advanced_defaults.gimbal_lever_arm_ratio",
+      "sequence_number": 49,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "95473d965365842c"
+    },
+    {
+      "control_id": "recovery.opt_auto",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.opt_auto",
+      "sequence_number": 50,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "5e6b763c8db3f2e2"
+    },
+    {
+      "control_id": "recovery.opt_manual",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.opt_manual",
+      "sequence_number": 51,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "36c0ae795fe0e0b3"
+    },
+    {
+      "control_id": "recovery.toggle_advanced_fleet",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.toggle_advanced_fleet",
+      "sequence_number": 52,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "265bfc38a91daefc"
+    },
+    {
+      "control_id": "recovery.expected_reuses",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.expected_reuses",
+      "sequence_number": 53,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "40246648709959bb"
+    },
+    {
+      "control_id": "recovery.refurb_pct",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.refurb_pct",
+      "sequence_number": 54,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "01689938bd1d4b47"
+    },
+    {
+      "control_id": "recovery.ops_per_flight",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.ops_per_flight",
+      "sequence_number": 55,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "807b7466f93e4f7d"
+    },
+    {
+      "control_id": "recovery.booster_mode",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.booster_mode",
+      "sequence_number": 56,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "601087e2bbee3ed2"
+    },
+    {
+      "control_id": "recovery.s1_mode",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.s1_mode",
+      "sequence_number": 57,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "f220d8cefc7e6bbc"
+    },
+    {
+      "control_id": "recovery.s2_mode",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.s2_mode",
+      "sequence_number": 58,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "26619cbc7664893b"
+    },
+    {
+      "control_id": "recovery.fairing_expendable",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.fairing_expendable",
+      "sequence_number": 59,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "018bf10da1faa8b6"
+    },
+    {
+      "control_id": "recovery.fairing_reusable",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::recovery.fairing_reusable",
+      "sequence_number": 60,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "14d779541d511810"
+    },
+    {
+      "control_id": "opt.commonality_stage_toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.commonality_stage_toggle",
+      "sequence_number": 61,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "c013f5cbc1ace95b"
+    },
+    {
+      "control_id": "report.copy_input_deck",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::report.copy_input_deck",
+      "sequence_number": 62,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "8491c7d3584a8b73"
+    },
+    {
+      "control_id": "report.download_report",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::report.download_report",
+      "sequence_number": 63,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "ee7ea3dd4c985c77"
+    },
+    {
+      "control_id": "report.validation_filter",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::report.validation_filter",
+      "sequence_number": 64,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "e03f6b26e2555551"
+    },
+    {
+      "control_id": "header.project_title",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::header.project_title",
+      "sequence_number": 65,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "a83fe0e5c0de57df"
+    },
+    {
+      "control_id": "header.nav_tab",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::header.nav_tab",
+      "sequence_number": 66,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "4e3ec0b9201374b1"
+    },
+    {
+      "control_id": "header.save_design",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::header.save_design",
+      "sequence_number": 67,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "d1010e97035b9e5d"
     },
     {
       "control_id": "schematic.toggle_dimensions",
@@ -159,19 +679,9 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::OptimizationSearchView::schematic.toggle_dimensions",
-      "sequence_number": 16,
+      "sequence_number": 68,
       "screen_state_id": "OptimizationSearchView",
-      "source_hash": "4237036a48e4220f"
-    },
-    {
-      "control_id": "schematic.toggle_internals",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::OptimizationSearchView::schematic.toggle_internals::disabled",
-      "sequence_number": 17,
-      "screen_state_id": "OptimizationSearchView:disabled",
-      "source_hash": "825eff585592a916"
+      "source_hash": "b8673a00e2aa4a2d"
     },
     {
       "control_id": "schematic.toggle_internals",
@@ -179,89 +689,539 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::OptimizationSearchView::schematic.toggle_internals",
-      "sequence_number": 18,
+      "sequence_number": 69,
       "screen_state_id": "OptimizationSearchView",
-      "source_hash": "825eff585592a916"
+      "source_hash": "1eff7df81e02f8c4"
     },
     {
-      "control_id": "sizing_studio.payload_mass",
+      "control_id": "opt.payload_mass",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.payload_mass",
+      "sequence_number": 70,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "df6a79bcca6145f1"
+    },
+    {
+      "control_id": "opt.core_diameter",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.core_diameter",
+      "sequence_number": 71,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "6b06cba1da073c15"
+    },
+    {
+      "control_id": "opt.payload_dia",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.payload_dia",
+      "sequence_number": 72,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "53861563226ebf33"
+    },
+    {
+      "control_id": "opt.payload_len",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.payload_len",
+      "sequence_number": 73,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "0859de34f11c7a34"
+    },
+    {
+      "control_id": "opt.perigee_alt",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.perigee_alt",
+      "sequence_number": 74,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "de3a939c4996163f"
+    },
+    {
+      "control_id": "opt.apogee_alt",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.apogee_alt",
+      "sequence_number": 75,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "96a7f04abc94d279"
+    },
+    {
+      "control_id": "opt.eccentricity",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.eccentricity",
+      "sequence_number": 76,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "f5d0cc81dfd52f4c"
+    },
+    {
+      "control_id": "opt.inclination",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.inclination",
+      "sequence_number": 77,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "9a5108e1bfc0a13f"
+    },
+    {
+      "control_id": "opt.launch_lat",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.launch_lat",
+      "sequence_number": 78,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "83c607d0a41840f3"
+    },
+    {
+      "control_id": "opt.dv_margin_pct",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.dv_margin_pct",
+      "sequence_number": 79,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "9dce5338fb5e306f"
+    },
+    {
+      "control_id": "opt.glow_cost_slider",
       "input_kind": "mouse",
       "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.payload_mass::disabled",
-      "sequence_number": 19,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "56cc2930b6ea1a47"
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.glow_cost_slider",
+      "sequence_number": 80,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "2ecbbacbdfa49cdb"
+    },
+    {
+      "control_id": "opt.objective_snap",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.objective_snap",
+      "sequence_number": 81,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "df756657989ff606"
+    },
+    {
+      "control_id": "opt.mass_margin",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.mass_margin",
+      "sequence_number": 82,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "ab55eca8efec0bb5"
+    },
+    {
+      "control_id": "opt.arch_toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.arch_toggle",
+      "sequence_number": 83,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "0bdd3979baf9e057"
+    },
+    {
+      "control_id": "opt.dv_override",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.dv_override",
+      "sequence_number": 84,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "cb38f8cdd6e0b388"
+    },
+    {
+      "control_id": "opt.tab_visuals",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.tab_visuals",
+      "sequence_number": 85,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "fa4f35804d8dc002"
+    },
+    {
+      "control_id": "opt.tab_tables",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.tab_tables",
+      "sequence_number": 86,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "999ac35745ca9124"
+    },
+    {
+      "control_id": "feasibility.badge_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::feasibility.badge_btn",
+      "sequence_number": 87,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "38ca91dcaf6ea2f2"
+    },
+    {
+      "control_id": "feasibility.close_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::feasibility.close_btn",
+      "sequence_number": 88,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "6e85323ab96a6a98"
+    },
+    {
+      "control_id": "opt.view_blueprint_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.view_blueprint_btn",
+      "sequence_number": 89,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "0098275f8c901457"
+    },
+    {
+      "control_id": "opt.customize_arch_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.customize_arch_btn",
+      "sequence_number": 90,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "ec5896b01d2f5c15"
+    },
+    {
+      "control_id": "opt.tab_tables",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.tab_tables",
+      "sequence_number": 91,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "999ac35745ca9124"
+    },
+    {
+      "control_id": "inspector.open_single_config",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::inspector.open_single_config",
+      "sequence_number": 92,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "657d7f073a4131e0"
+    },
+    {
+      "control_id": "opt.tab_tables",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.tab_tables",
+      "sequence_number": 93,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "999ac35745ca9124"
+    },
+    {
+      "control_id": "opt.tab_visuals",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.tab_visuals",
+      "sequence_number": 94,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "fa4f35804d8dc002"
+    },
+    {
+      "control_id": "opt.tab_tables",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.tab_tables",
+      "sequence_number": 95,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "999ac35745ca9124"
+    },
+    {
+      "control_id": "opt.customize_alt_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.customize_alt_btn",
+      "sequence_number": 96,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "d1042e893d3f643b"
+    },
+    {
+      "control_id": "opt.open_single_config",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::OptimizationSearchView::opt.open_single_config",
+      "sequence_number": 97,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "570d8d043b4184f3"
+    },
+    {
+      "control_id": "header.nav_tab",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::header.nav_tab",
+      "sequence_number": 98,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "4e3ec0b9201374b1"
+    },
+    {
+      "control_id": "header.preset_select",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::header.preset_select",
+      "sequence_number": 99,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "344ea5edbfc4b6d8"
+    },
+    {
+      "control_id": "header.currency_year",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::header.currency_year",
+      "sequence_number": 100,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "757fb94781161d0c"
+    },
+    {
+      "control_id": "base_layout.tvc_toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::base_layout.tvc_toggle",
+      "sequence_number": 101,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "1281662889cf64ee"
+    },
+    {
+      "control_id": "base_layout.notouch_toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::base_layout.notouch_toggle",
+      "sequence_number": 102,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "cddd6d43e81e9f49"
+    },
+    {
+      "control_id": "base_layout.reset_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::base_layout.reset_btn",
+      "sequence_number": 103,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "e24783d3df675c8a"
+    },
+    {
+      "control_id": "base_layout.tvc_angle",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::base_layout.tvc_angle",
+      "sequence_number": 104,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "a03b9761c09e40d7"
+    },
+    {
+      "control_id": "base_layout.no_touch_margin",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::base_layout.no_touch_margin",
+      "sequence_number": 105,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "4f92724c79ce260f"
+    },
+    {
+      "control_id": "base_layout.skirt_clearance",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::base_layout.skirt_clearance",
+      "sequence_number": 106,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "5c6ae5d5b84a855d"
+    },
+    {
+      "control_id": "base_layout.skirt_wall",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::base_layout.skirt_wall",
+      "sequence_number": 107,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "939d6032b8726a63"
+    },
+    {
+      "control_id": "base_layout.lever_arm_ratio",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::base_layout.lever_arm_ratio",
+      "sequence_number": 108,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "f424a13f764e8e88"
+    },
+    {
+      "control_id": "sizing_studio.subtab",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.subtab",
+      "sequence_number": 109,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "6c626dbf38bd7ebe"
+    },
+    {
+      "control_id": "sizing_studio.vehicle_name",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.vehicle_name",
+      "sequence_number": 110,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "31eb296982b001ba"
+    },
+    {
+      "control_id": "sizing_studio.stages_2",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.stages_2",
+      "sequence_number": 111,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "6a34054601e8ebe3"
+    },
+    {
+      "control_id": "sizing_studio.stages_3",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.stages_3",
+      "sequence_number": 112,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "a1f278ec37074cbc"
+    },
+    {
+      "control_id": "sizing_studio.fixed_glow_toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.fixed_glow_toggle",
+      "sequence_number": 113,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "54cf067444014432"
+    },
+    {
+      "control_id": "sizing_studio.perigee_alt",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.perigee_alt",
+      "sequence_number": 114,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "ddab4ca5d2e30e85"
+    },
+    {
+      "control_id": "sizing_studio.apogee_alt",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.apogee_alt",
+      "sequence_number": 115,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "412e251d40238867"
+    },
+    {
+      "control_id": "sizing_studio.eccentricity",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.eccentricity",
+      "sequence_number": 116,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "c411a86346452a04"
+    },
+    {
+      "control_id": "sizing_studio.inclination",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.inclination",
+      "sequence_number": 117,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "2478cba009288c55"
+    },
+    {
+      "control_id": "sizing_studio.launch_lat",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.launch_lat",
+      "sequence_number": 118,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "f6726552fb39aee2"
     },
     {
       "control_id": "sizing_studio.payload_mass",
-      "input_kind": "mouse",
+      "input_kind": "keyboard",
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::SizingStudioView::sizing_studio.payload_mass",
-      "sequence_number": 20,
+      "sequence_number": 119,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "56cc2930b6ea1a47"
+      "source_hash": "dd2ae979df5e7762"
     },
     {
       "control_id": "sizing_studio.payload_dia",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.payload_dia::disabled",
-      "sequence_number": 21,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "1334ce3df0fb798a"
-    },
-    {
-      "control_id": "sizing_studio.payload_dia",
-      "input_kind": "mouse",
+      "input_kind": "keyboard",
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::SizingStudioView::sizing_studio.payload_dia",
-      "sequence_number": 22,
+      "sequence_number": 120,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "1334ce3df0fb798a"
+      "source_hash": "6034c83891d31fb7"
     },
     {
-      "control_id": "sizing_studio.core_dia",
-      "input_kind": "mouse",
+      "control_id": "sizing_studio.dv_margin_pct",
+      "input_kind": "keyboard",
       "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.core_dia::disabled",
-      "sequence_number": 23,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "aa4438a858a38be1"
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.dv_margin_pct",
+      "sequence_number": 121,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "acaef08613c2f712"
     },
     {
       "control_id": "sizing_studio.core_dia",
-      "input_kind": "mouse",
+      "input_kind": "keyboard",
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::SizingStudioView::sizing_studio.core_dia",
-      "sequence_number": 24,
+      "sequence_number": 122,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "aa4438a858a38be1"
-    },
-    {
-      "control_id": "sizing_studio.stage_count",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.stage_count::disabled",
-      "sequence_number": 25,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "24a6a8a1fbf5ce19"
-    },
-    {
-      "control_id": "sizing_studio.stage_count",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.stage_count",
-      "sequence_number": 26,
-      "screen_state_id": "SizingStudioView",
-      "source_hash": "24a6a8a1fbf5ce19"
+      "source_hash": "6838fc0fbb475b82"
     },
     {
       "control_id": "sizing_studio.stage_engine",
@@ -269,9 +1229,19 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::SizingStudioView::sizing_studio.stage_engine",
-      "sequence_number": 27,
+      "sequence_number": 123,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "364d72383da4c7ae"
+      "source_hash": "ff815a12e0a948b7"
+    },
+    {
+      "control_id": "sizing_studio.stage_count",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.stage_count",
+      "sequence_number": 124,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "9a27e719ee723f5e"
     },
     {
       "control_id": "sizing_studio.stage_material",
@@ -279,9 +1249,9 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::SizingStudioView::sizing_studio.stage_material",
-      "sequence_number": 28,
+      "sequence_number": 125,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "a02ffead41ca603c"
+      "source_hash": "657bb43f445489aa"
     },
     {
       "control_id": "sizing_studio.stage_recovery",
@@ -289,9 +1259,9 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::SizingStudioView::sizing_studio.stage_recovery",
-      "sequence_number": 29,
+      "sequence_number": 126,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "0d49499f0417ee2d"
+      "source_hash": "1f63568a4372ccd8"
     },
     {
       "control_id": "sizing_studio.booster_count",
@@ -299,19 +1269,19 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::SizingStudioView::sizing_studio.booster_count",
-      "sequence_number": 30,
+      "sequence_number": 127,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "5f1473069b1b094e"
+      "source_hash": "df2382e95eabc935"
     },
     {
       "control_id": "sizing_studio.booster_engine",
       "input_kind": "mouse",
       "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.booster_engine",
-      "sequence_number": 31,
-      "screen_state_id": "SizingStudioView",
-      "source_hash": "56c06a1115b8b8df"
+      "control_state": "disabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.booster_engine::disabled",
+      "sequence_number": 128,
+      "screen_state_id": "SizingStudioView:disabled",
+      "source_hash": "168af2ec4b5d84a4"
     },
     {
       "control_id": "sizing_studio.staging_mode",
@@ -319,9 +1289,9 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::SizingStudioView::sizing_studio.staging_mode",
-      "sequence_number": 32,
+      "sequence_number": 129,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "bc7183a53e971a8b"
+      "source_hash": "6d7f770ebf5c5102"
     },
     {
       "control_id": "sizing_studio.fairing_profile",
@@ -329,9 +1299,9 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::SizingStudioView::sizing_studio.fairing_profile",
-      "sequence_number": 33,
+      "sequence_number": 130,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "577eeb4a52fc9c41"
+      "source_hash": "078f2c0069f4f55b"
     },
     {
       "control_id": "sizing_studio.cryo_state",
@@ -339,79 +1309,29 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::SizingStudioView::sizing_studio.cryo_state",
-      "sequence_number": 34,
+      "sequence_number": 131,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "2ebdc18bf6df5e4a"
-    },
-    {
-      "control_id": "sizing_studio.s1_dv_split",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.s1_dv_split::disabled",
-      "sequence_number": 35,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "7882278e3c477a98"
-    },
-    {
-      "control_id": "sizing_studio.s1_dv_split",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.s1_dv_split",
-      "sequence_number": 36,
-      "screen_state_id": "SizingStudioView",
-      "source_hash": "7882278e3c477a98"
+      "source_hash": "f12eb55e3ec068b6"
     },
     {
       "control_id": "sizing_studio.expected_reuses",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.expected_reuses::disabled",
-      "sequence_number": 37,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "aa2b9ea56137d929"
-    },
-    {
-      "control_id": "sizing_studio.expected_reuses",
-      "input_kind": "mouse",
+      "input_kind": "keyboard",
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::SizingStudioView::sizing_studio.expected_reuses",
-      "sequence_number": 38,
+      "sequence_number": 132,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "aa2b9ea56137d929"
+      "source_hash": "45844e9a62f1d534"
     },
     {
       "control_id": "sizing_studio.mass_margin",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.mass_margin::disabled",
-      "sequence_number": 39,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "659f9244246ce6bc"
-    },
-    {
-      "control_id": "sizing_studio.mass_margin",
-      "input_kind": "mouse",
+      "input_kind": "keyboard",
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::SizingStudioView::sizing_studio.mass_margin",
-      "sequence_number": 40,
+      "sequence_number": 133,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "659f9244246ce6bc"
-    },
-    {
-      "control_id": "sizing_studio.enforce_packing",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.enforce_packing::disabled",
-      "sequence_number": 41,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "4685392e8eb88d3b"
+      "source_hash": "f93198e2d1e67d56"
     },
     {
       "control_id": "sizing_studio.enforce_packing",
@@ -419,39 +1339,9 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::SizingStudioView::sizing_studio.enforce_packing",
-      "sequence_number": 42,
+      "sequence_number": 134,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "4685392e8eb88d3b"
-    },
-    {
-      "control_id": "sizing_studio.enforce_packing",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.enforce_packing::disabled",
-      "sequence_number": 43,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "4685392e8eb88d3b"
-    },
-    {
-      "control_id": "sizing_studio.enforce_packing",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.enforce_packing",
-      "sequence_number": 44,
-      "screen_state_id": "SizingStudioView",
-      "source_hash": "4685392e8eb88d3b"
-    },
-    {
-      "control_id": "sizing_studio.pressurization_toggle",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.pressurization_toggle::disabled",
-      "sequence_number": 45,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "54b136931e0cd69b"
+      "source_hash": "7c04a3cf3f77af9a"
     },
     {
       "control_id": "sizing_studio.pressurization_toggle",
@@ -459,39 +1349,9 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::SizingStudioView::sizing_studio.pressurization_toggle",
-      "sequence_number": 46,
+      "sequence_number": 135,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "54b136931e0cd69b"
-    },
-    {
-      "control_id": "sizing_studio.pressurization_toggle",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.pressurization_toggle::disabled",
-      "sequence_number": 47,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "54b136931e0cd69b"
-    },
-    {
-      "control_id": "sizing_studio.pressurization_toggle",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.pressurization_toggle",
-      "sequence_number": 48,
-      "screen_state_id": "SizingStudioView",
-      "source_hash": "54b136931e0cd69b"
-    },
-    {
-      "control_id": "sizing_studio.export_brief_btn",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.export_brief_btn::disabled",
-      "sequence_number": 49,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "d5a0b7daf0644a1d"
+      "source_hash": "f26a1a016e8a02c0"
     },
     {
       "control_id": "sizing_studio.export_brief_btn",
@@ -499,79 +1359,99 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::SizingStudioView::sizing_studio.export_brief_btn",
-      "sequence_number": 50,
+      "sequence_number": 136,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "d5a0b7daf0644a1d"
+      "source_hash": "165261324c3fb505"
     },
     {
-      "control_id": "base_layout.tvc_toggle",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::BaseLayoutView::base_layout.tvc_toggle::disabled",
-      "sequence_number": 51,
-      "screen_state_id": "BaseLayoutView:disabled",
-      "source_hash": "1493fa0bf7eefb12"
-    },
-    {
-      "control_id": "base_layout.tvc_toggle",
+      "control_id": "sizing_studio.stages_3",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::BaseLayoutView::base_layout.tvc_toggle",
-      "sequence_number": 52,
-      "screen_state_id": "BaseLayoutView",
-      "source_hash": "1493fa0bf7eefb12"
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.stages_3",
+      "sequence_number": 137,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "a1f278ec37074cbc"
     },
     {
-      "control_id": "base_layout.notouch_toggle",
-      "input_kind": "mouse",
+      "control_id": "sizing_studio.s1_split_input",
+      "input_kind": "keyboard",
       "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::BaseLayoutView::base_layout.notouch_toggle::disabled",
-      "sequence_number": 53,
-      "screen_state_id": "BaseLayoutView:disabled",
-      "source_hash": "97a231c57a457411"
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.s1_split_input",
+      "sequence_number": 138,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "810da514307ef5cb"
     },
     {
-      "control_id": "base_layout.notouch_toggle",
+      "control_id": "sizing_studio.s2_split_input",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.s2_split_input",
+      "sequence_number": 139,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "003e075ebfc391f1"
+    },
+    {
+      "control_id": "sizing_studio.s3_split_input",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.s3_split_input",
+      "sequence_number": 140,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "bfdac29d15075bbf"
+    },
+    {
+      "control_id": "recovery.opt_manual",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::BaseLayoutView::base_layout.notouch_toggle",
-      "sequence_number": 54,
-      "screen_state_id": "BaseLayoutView",
-      "source_hash": "97a231c57a457411"
+      "test_node_id": "cdp::SizingStudioView::recovery.opt_manual",
+      "sequence_number": 141,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "36c0ae795fe0e0b3"
     },
     {
-      "control_id": "base_layout.reset_btn",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::BaseLayoutView::base_layout.reset_btn::disabled",
-      "sequence_number": 55,
-      "screen_state_id": "BaseLayoutView:disabled",
-      "source_hash": "95c504ba1f112119"
-    },
-    {
-      "control_id": "base_layout.reset_btn",
+      "control_id": "recovery.s3_mode",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::BaseLayoutView::base_layout.reset_btn",
-      "sequence_number": 56,
-      "screen_state_id": "BaseLayoutView",
-      "source_hash": "95c504ba1f112119"
+      "test_node_id": "cdp::SizingStudioView::recovery.s3_mode",
+      "sequence_number": 142,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "d5390cb3c6d49f52"
     },
     {
-      "control_id": "sizing_studio.rubber_scale_open",
+      "control_id": "sizing_studio.stages_2",
       "input_kind": "mouse",
       "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.rubber_scale_open::disabled",
-      "sequence_number": 57,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "067beddf17941890"
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.stages_2",
+      "sequence_number": 143,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "6a34054601e8ebe3"
+    },
+    {
+      "control_id": "sizing_studio.fixed_glow_toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.fixed_glow_toggle",
+      "sequence_number": 144,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "54cf067444014432"
+    },
+    {
+      "control_id": "sizing_studio.fixed_glow_toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.fixed_glow_toggle",
+      "sequence_number": 145,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "54cf067444014432"
     },
     {
       "control_id": "sizing_studio.rubber_scale_open",
@@ -579,339 +1459,199 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::SizingStudioView::sizing_studio.rubber_scale_open",
-      "sequence_number": 58,
+      "sequence_number": 146,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "067beddf17941890"
+      "source_hash": "6633842601192fb1"
+    },
+    {
+      "control_id": "sizing_studio.rubber_tutorial_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.rubber_tutorial_btn",
+      "sequence_number": 147,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "28e8ea821a497b7d"
     },
     {
       "control_id": "sizing_studio.rubber_ref",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::RubberModal::sizing_studio.rubber_ref",
-      "sequence_number": 59,
-      "screen_state_id": "RubberModal",
-      "source_hash": "ae9246d77547c807"
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.rubber_ref",
+      "sequence_number": 148,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "0d985b116823b53e"
     },
     {
       "control_id": "sizing_studio.rubber_target_stage",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::RubberModal::sizing_studio.rubber_target_stage",
-      "sequence_number": 60,
-      "screen_state_id": "RubberModal",
-      "source_hash": "e637a986959177cc"
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.rubber_target_stage",
+      "sequence_number": 149,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "efa592cbf447fad3"
+    },
+    {
+      "control_id": "sizing_studio.rubber_thrust",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.rubber_thrust",
+      "sequence_number": 150,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "7ed839c8d1f297ff"
+    },
+    {
+      "control_id": "sizing_studio.rubber_pc",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.rubber_pc",
+      "sequence_number": 151,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "31504d981cf085fe"
     },
     {
       "control_id": "sizing_studio.rubber_apply",
       "input_kind": "mouse",
       "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::RubberModal::sizing_studio.rubber_apply::disabled",
-      "sequence_number": 61,
-      "screen_state_id": "RubberModal:disabled",
-      "source_hash": "b9f2e3314a1e1e66"
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.rubber_apply",
+      "sequence_number": 152,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "a23f5c76a3d4ce5a"
     },
     {
-      "control_id": "sizing_studio.rubber_apply",
+      "control_id": "sizing_studio.rubber_scale_open",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::RubberModal::sizing_studio.rubber_apply",
-      "sequence_number": 62,
-      "screen_state_id": "RubberModal",
-      "source_hash": "b9f2e3314a1e1e66"
-    },
-    {
-      "control_id": "sizing_studio.rubber_cancel",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::RubberModal::sizing_studio.rubber_cancel::disabled",
-      "sequence_number": 63,
-      "screen_state_id": "RubberModal:disabled",
-      "source_hash": "051aec4bbc58f102"
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.rubber_scale_open",
+      "sequence_number": 153,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "6633842601192fb1"
     },
     {
       "control_id": "sizing_studio.rubber_cancel",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::RubberModal::sizing_studio.rubber_cancel",
-      "sequence_number": 64,
-      "screen_state_id": "RubberModal",
-      "source_hash": "051aec4bbc58f102"
-    },
-    {
-      "control_id": "sizing_studio.inspect_cost",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.inspect_cost::disabled",
-      "sequence_number": 65,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "d055b77f5602ebf7"
-    },
-    {
-      "control_id": "sizing_studio.inspect_cost",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.inspect_cost",
-      "sequence_number": 66,
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.rubber_cancel",
+      "sequence_number": 154,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "d055b77f5602ebf7"
+      "source_hash": "760c090f8bb34467"
     },
     {
-      "control_id": "inspector.close_btn",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::ProvenanceDrawer::inspector.close_btn::disabled",
-      "sequence_number": 67,
-      "screen_state_id": "ProvenanceDrawer:disabled",
-      "source_hash": "6affbf5d9f8f9b2b"
-    },
-    {
-      "control_id": "inspector.close_btn",
+      "control_id": "sizing_studio.subtab",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::ProvenanceDrawer::inspector.close_btn",
-      "sequence_number": 68,
-      "screen_state_id": "ProvenanceDrawer",
-      "source_hash": "6affbf5d9f8f9b2b"
-    },
-    {
-      "control_id": "sizing_studio.inspect_glow",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.inspect_glow::disabled",
-      "sequence_number": 69,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "2e0dffa183956e41"
-    },
-    {
-      "control_id": "sizing_studio.inspect_glow",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.inspect_glow",
-      "sequence_number": 70,
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.subtab",
+      "sequence_number": 155,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "2e0dffa183956e41"
+      "source_hash": "6c626dbf38bd7ebe"
     },
     {
-      "control_id": "inspector.correction_value",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::ProvenanceDrawer::inspector.correction_value::disabled",
-      "sequence_number": 71,
-      "screen_state_id": "ProvenanceDrawer:disabled",
-      "source_hash": "84ec6188e0362931"
-    },
-    {
-      "control_id": "inspector.correction_value",
-      "input_kind": "mouse",
+      "control_id": "sizing_studio.target_glow",
+      "input_kind": "keyboard",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::ProvenanceDrawer::inspector.correction_value",
-      "sequence_number": 72,
-      "screen_state_id": "ProvenanceDrawer",
-      "source_hash": "84ec6188e0362931"
-    },
-    {
-      "control_id": "inspector.correction_rationale",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::ProvenanceDrawer::inspector.correction_rationale",
-      "sequence_number": 73,
-      "screen_state_id": "ProvenanceDrawer",
-      "source_hash": "df87f2946f758815"
-    },
-    {
-      "control_id": "inspector.submit_correction",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::ProvenanceDrawer::inspector.submit_correction::disabled",
-      "sequence_number": 74,
-      "screen_state_id": "ProvenanceDrawer:disabled",
-      "source_hash": "e46e34bfbf464660"
-    },
-    {
-      "control_id": "inspector.submit_correction",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::ProvenanceDrawer::inspector.submit_correction",
-      "sequence_number": 75,
-      "screen_state_id": "ProvenanceDrawer",
-      "source_hash": "e46e34bfbf464660"
-    },
-    {
-      "control_id": "sizing_studio.back_to_search_top",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.back_to_search_top::disabled",
-      "sequence_number": 76,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "0b6df9a182c307c9"
-    },
-    {
-      "control_id": "sizing_studio.back_to_search_top",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.back_to_search_top",
-      "sequence_number": 77,
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.target_glow",
+      "sequence_number": 156,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "0b6df9a182c307c9"
+      "source_hash": "fb50e9a52dcb47f4"
     },
     {
-      "control_id": "sizing_studio.back_to_search_btn",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.back_to_search_btn::disabled",
-      "sequence_number": 78,
-      "screen_state_id": "SizingStudioView:disabled",
-      "source_hash": "582014206e9d6949"
-    },
-    {
-      "control_id": "sizing_studio.back_to_search_btn",
+      "control_id": "sizing_studio.solve_max_payload",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::SizingStudioView::sizing_studio.back_to_search_btn",
-      "sequence_number": 79,
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.solve_max_payload",
+      "sequence_number": 157,
       "screen_state_id": "SizingStudioView",
-      "source_hash": "582014206e9d6949"
+      "source_hash": "d7a16b2c64bbfe50"
     },
     {
-      "control_id": "heritage_vehicles.search",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.search::disabled",
-      "sequence_number": 80,
-      "screen_state_id": "HeritageVehiclesView:disabled",
-      "source_hash": "0f7f780d75d02e5f"
-    },
-    {
-      "control_id": "heritage_vehicles.search",
+      "control_id": "sizing_studio.booster_engine",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.search",
-      "sequence_number": 81,
-      "screen_state_id": "HeritageVehiclesView",
-      "source_hash": "0f7f780d75d02e5f"
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.booster_engine",
+      "sequence_number": 158,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "168af2ec4b5d84a4"
     },
     {
-      "control_id": "heritage_vehicles.country_filter",
+      "control_id": "sizing_studio.s1_dv_split",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.country_filter",
-      "sequence_number": 82,
-      "screen_state_id": "HeritageVehiclesView",
-      "source_hash": "f5ce6689a389f427"
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.s1_dv_split",
+      "sequence_number": 159,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "026c938996866e4f"
     },
     {
-      "control_id": "heritage_vehicles.status_filter",
+      "control_id": "base_layout.tutorial_btn",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.status_filter",
-      "sequence_number": 83,
-      "screen_state_id": "HeritageVehiclesView",
-      "source_hash": "687150d9d1a5d0ab"
+      "test_node_id": "cdp::BaseLayoutView::base_layout.tutorial_btn",
+      "sequence_number": 160,
+      "screen_state_id": "BaseLayoutView",
+      "source_hash": "14753698fed7286f"
     },
     {
-      "control_id": "catalog.column_picker_btn",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::HeritageVehiclesView::catalog.column_picker_btn::disabled",
-      "sequence_number": 84,
-      "screen_state_id": "HeritageVehiclesView:disabled",
-      "source_hash": "a0d2021174548ead"
-    },
-    {
-      "control_id": "catalog.column_picker_btn",
+      "control_id": "sizing_studio.subtab",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::HeritageVehiclesView::catalog.column_picker_btn",
-      "sequence_number": 85,
-      "screen_state_id": "HeritageVehiclesView",
-      "source_hash": "a0d2021174548ead"
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.subtab",
+      "sequence_number": 161,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "6c626dbf38bd7ebe"
     },
     {
-      "control_id": "catalog.col_toggle",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::HeritageVehiclesView::catalog.col_toggle::disabled",
-      "sequence_number": 86,
-      "screen_state_id": "HeritageVehiclesView:disabled",
-      "source_hash": "3116cedadc26a12e"
-    },
-    {
-      "control_id": "catalog.col_toggle",
+      "control_id": "sizing_studio.subtab",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::HeritageVehiclesView::catalog.col_toggle",
-      "sequence_number": 87,
-      "screen_state_id": "HeritageVehiclesView",
-      "source_hash": "3116cedadc26a12e"
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.subtab",
+      "sequence_number": 162,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "6c626dbf38bd7ebe"
     },
     {
-      "control_id": "catalog.sort_col",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::HeritageVehiclesView::catalog.sort_col::disabled",
-      "sequence_number": 88,
-      "screen_state_id": "HeritageVehiclesView:disabled",
-      "source_hash": "3cb97401373d9170"
-    },
-    {
-      "control_id": "catalog.sort_col",
+      "control_id": "trajectory.export_csv",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::HeritageVehiclesView::catalog.sort_col",
-      "sequence_number": 89,
-      "screen_state_id": "HeritageVehiclesView",
-      "source_hash": "3cb97401373d9170"
+      "test_node_id": "cdp::SizingStudioView::trajectory.export_csv",
+      "sequence_number": 163,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "a44806f757e6d0b0"
     },
     {
-      "control_id": "heritage_vehicles.inspect_cell",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.inspect_cell::disabled",
-      "sequence_number": 90,
-      "screen_state_id": "HeritageVehiclesView:disabled",
-      "source_hash": "bf4935756939bc6a"
-    },
-    {
-      "control_id": "heritage_vehicles.inspect_cell",
+      "control_id": "trajectory.export_csv",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.inspect_cell",
-      "sequence_number": 91,
-      "screen_state_id": "HeritageVehiclesView",
-      "source_hash": "bf4935756939bc6a"
+      "test_node_id": "cdp::SizingStudioView::trajectory.export_csv",
+      "sequence_number": 164,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "a44806f757e6d0b0"
+    },
+    {
+      "control_id": "inspector.engine_unit_cost",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::inspector.engine_unit_cost",
+      "sequence_number": 165,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "8394612fcf7e2d21"
     },
     {
       "control_id": "inspector.citation_link",
@@ -919,29 +1659,649 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::ProvenanceDrawer::inspector.citation_link",
-      "sequence_number": 92,
+      "sequence_number": 166,
       "screen_state_id": "ProvenanceDrawer",
       "source_hash": "18c8722123ec67b5"
     },
     {
-      "control_id": "heritage_engines.search",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.search::disabled",
-      "sequence_number": 93,
-      "screen_state_id": "HeritageEnginesView:disabled",
-      "source_hash": "2fa0e7e4af8676c9"
-    },
-    {
-      "control_id": "heritage_engines.search",
+      "control_id": "sizing_studio.orbit_guide_btn",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.search",
-      "sequence_number": 94,
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.orbit_guide_btn",
+      "sequence_number": 167,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "b56d173e3867d246"
+    },
+    {
+      "control_id": "sizing_studio.subtab",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.subtab",
+      "sequence_number": 168,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "6c626dbf38bd7ebe"
+    },
+    {
+      "control_id": "sizing_studio.inspect_glow",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.inspect_glow",
+      "sequence_number": 169,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "a5277de203f04121"
+    },
+    {
+      "control_id": "inspector.close_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::inspector.close_btn",
+      "sequence_number": 170,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "02b8953d84b36002"
+    },
+    {
+      "control_id": "sizing_studio.inspect_cost",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::sizing_studio.inspect_cost",
+      "sequence_number": 171,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "cdd4a5fb6c2fb28c"
+    },
+    {
+      "control_id": "inspector.correction_value",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::inspector.correction_value",
+      "sequence_number": 172,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "34b44b573dde61df"
+    },
+    {
+      "control_id": "inspector.correction_rationale",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::inspector.correction_rationale",
+      "sequence_number": 173,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "bd14c24ea7c0da2a"
+    },
+    {
+      "control_id": "inspector.submit_correction",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::SizingStudioView::inspector.submit_correction",
+      "sequence_number": 174,
+      "screen_state_id": "SizingStudioView",
+      "source_hash": "753d52bb7760feb1"
+    },
+    {
+      "control_id": "heritage_vehicles.toggle_sidebar",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.toggle_sidebar",
+      "sequence_number": 175,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "df0f214da3b09d43"
+    },
+    {
+      "control_id": "heritage_vehicles.view_validation_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.view_validation_btn",
+      "sequence_number": 176,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "f02fb70fbbb7dc7f"
+    },
+    {
+      "control_id": "heritage_vehicles.val_filter",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.val_filter",
+      "sequence_number": 177,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "d9959bd5329e07ce"
+    },
+    {
+      "control_id": "heritage_vehicles.view_catalog_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.view_catalog_btn",
+      "sequence_number": 178,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "cf1bf7a1ed5acbfa"
+    },
+    {
+      "control_id": "catalog.filter_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::catalog.filter_btn",
+      "sequence_number": 179,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "cde68332c5e75a8b"
+    },
+    {
+      "control_id": "catalog.column_picker_btn",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::catalog.column_picker_btn",
+      "sequence_number": 180,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "ee60403ad5c3107a"
+    },
+    {
+      "control_id": "heritage_vehicles.search",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.search",
+      "sequence_number": 181,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "8e079f64f6732d96"
+    },
+    {
+      "control_id": "heritage_vehicles.manuf_search",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.manuf_search",
+      "sequence_number": 182,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "de222445edf964b5"
+    },
+    {
+      "control_id": "heritage_vehicles.mfg_checkbox",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.mfg_checkbox",
+      "sequence_number": 183,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "229858972e6cae1a"
+    },
+    {
+      "control_id": "heritage_vehicles.country_checkbox",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.country_checkbox",
+      "sequence_number": 184,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "fd8f99df69ee0ddc"
+    },
+    {
+      "control_id": "heritage_vehicles.status_checkbox",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.status_checkbox",
+      "sequence_number": 185,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "08dba133dc99e21e"
+    },
+    {
+      "control_id": "heritage_vehicles.booster_checkbox",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.booster_checkbox",
+      "sequence_number": 186,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "2abd1a6c6ee8eb76"
+    },
+    {
+      "control_id": "heritage_vehicles.min_payload",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.min_payload",
+      "sequence_number": 187,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "7611e8bbe4cca8dc"
+    },
+    {
+      "control_id": "heritage_vehicles.max_payload",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.max_payload",
+      "sequence_number": 188,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "f585f7fff4a5b395"
+    },
+    {
+      "control_id": "heritage_vehicles.mode_or",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.mode_or",
+      "sequence_number": 189,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "ef7cf2244816fa97"
+    },
+    {
+      "control_id": "heritage_vehicles.mode_and",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.mode_and",
+      "sequence_number": 190,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "b37498d717a3badd"
+    },
+    {
+      "control_id": "heritage_vehicles.remove_mfg_chip",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.remove_mfg_chip",
+      "sequence_number": 191,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "6ad03517311117f1"
+    },
+    {
+      "control_id": "heritage_vehicles.remove_country_chip",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.remove_country_chip",
+      "sequence_number": 192,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "7725a9a5a15a12c7"
+    },
+    {
+      "control_id": "heritage_vehicles.remove_status_chip",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.remove_status_chip",
+      "sequence_number": 193,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "1d558f0826f8f83e"
+    },
+    {
+      "control_id": "heritage_vehicles.remove_booster_chip",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.remove_booster_chip",
+      "sequence_number": 194,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "ad5b4ebb4868f19d"
+    },
+    {
+      "control_id": "heritage_vehicles.clear_payload_chip",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.clear_payload_chip",
+      "sequence_number": 195,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "d72bc685820187db"
+    },
+    {
+      "control_id": "heritage_vehicles.clear_search",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.clear_search",
+      "sequence_number": 196,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "6caf2cb4788b24a1"
+    },
+    {
+      "control_id": "heritage_vehicles.payload_bracket",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.payload_bracket",
+      "sequence_number": 197,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "a64845acaf00be08"
+    },
+    {
+      "control_id": "catalog.filter_op",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::catalog.filter_op",
+      "sequence_number": 198,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "1c3ec1634afff086"
+    },
+    {
+      "control_id": "catalog.filter_column",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::catalog.filter_column",
+      "sequence_number": 199,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "642f19ed14e598df"
+    },
+    {
+      "control_id": "catalog.filter_value",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::catalog.filter_value",
+      "sequence_number": 200,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "3f96a8bb047ab05e"
+    },
+    {
+      "control_id": "catalog.filter_add",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "cdp::HeritageVehiclesView::catalog.filter_add::disabled",
+      "sequence_number": 201,
+      "screen_state_id": "HeritageVehiclesView:disabled",
+      "source_hash": "b72a469da42d0aad"
+    },
+    {
+      "control_id": "catalog.filter_value_input",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::catalog.filter_value_input",
+      "sequence_number": 202,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "5ae0c3b1081286a9"
+    },
+    {
+      "control_id": "catalog.filter_add",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::catalog.filter_add",
+      "sequence_number": 203,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "b72a469da42d0aad"
+    },
+    {
+      "control_id": "catalog.filter_clear",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::catalog.filter_clear",
+      "sequence_number": 204,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "74dd94623d78d896"
+    },
+    {
+      "control_id": "catalog.filter_value_input",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::catalog.filter_value_input",
+      "sequence_number": 205,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "5ae0c3b1081286a9"
+    },
+    {
+      "control_id": "catalog.filter_add",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::catalog.filter_add",
+      "sequence_number": 206,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "b72a469da42d0aad"
+    },
+    {
+      "control_id": "catalog.filter_remove",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::catalog.filter_remove",
+      "sequence_number": 207,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "f66120844694352a"
+    },
+    {
+      "control_id": "heritage_vehicles.mfg_checkbox",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.mfg_checkbox",
+      "sequence_number": 208,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "229858972e6cae1a"
+    },
+    {
+      "control_id": "heritage_vehicles.country_checkbox",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.country_checkbox",
+      "sequence_number": 209,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "fd8f99df69ee0ddc"
+    },
+    {
+      "control_id": "heritage_vehicles.status_checkbox",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.status_checkbox",
+      "sequence_number": 210,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "08dba133dc99e21e"
+    },
+    {
+      "control_id": "heritage_vehicles.booster_checkbox",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.booster_checkbox",
+      "sequence_number": 211,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "2abd1a6c6ee8eb76"
+    },
+    {
+      "control_id": "heritage_vehicles.clear_mfg",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.clear_mfg",
+      "sequence_number": 212,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "22f612b998e7cb73"
+    },
+    {
+      "control_id": "heritage_vehicles.clear_countries",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.clear_countries",
+      "sequence_number": 213,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "cdaba83d5b89f644"
+    },
+    {
+      "control_id": "heritage_vehicles.clear_statuses",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.clear_statuses",
+      "sequence_number": 214,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "64590e3181841c70"
+    },
+    {
+      "control_id": "heritage_vehicles.clear_boosters",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.clear_boosters",
+      "sequence_number": 215,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "95a69d841e146755"
+    },
+    {
+      "control_id": "heritage_vehicles.clear_all_top",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.clear_all_top",
+      "sequence_number": 216,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "2ac0214118481969"
+    },
+    {
+      "control_id": "catalog.col_toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::catalog.col_toggle",
+      "sequence_number": 217,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "b94d9c86379ec691"
+    },
+    {
+      "control_id": "catalog.sort_col",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::catalog.sort_col",
+      "sequence_number": 218,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "09ef03826b40c4bc"
+    },
+    {
+      "control_id": "heritage_vehicles.inspect_cell",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.inspect_cell",
+      "sequence_number": 219,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "a5cc5c2c463c0990"
+    },
+    {
+      "control_id": "heritage_vehicles.inspect_cell",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.inspect_cell",
+      "sequence_number": 220,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "a5cc5c2c463c0990"
+    },
+    {
+      "control_id": "heritage_vehicles.inspect_cell",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.inspect_cell",
+      "sequence_number": 221,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "a5cc5c2c463c0990"
+    },
+    {
+      "control_id": "heritage_vehicles.inspect_cell",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.inspect_cell",
+      "sequence_number": 222,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "a5cc5c2c463c0990"
+    },
+    {
+      "control_id": "heritage_vehicles.inspect_cell",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.inspect_cell",
+      "sequence_number": 223,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "a5cc5c2c463c0990"
+    },
+    {
+      "control_id": "heritage_vehicles.inspect_cell",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.inspect_cell",
+      "sequence_number": 224,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "a5cc5c2c463c0990"
+    },
+    {
+      "control_id": "heritage_vehicles.inspect_cell",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.inspect_cell",
+      "sequence_number": 225,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "a5cc5c2c463c0990"
+    },
+    {
+      "control_id": "heritage_vehicles.inspect_cell",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageVehiclesView::heritage_vehicles.inspect_cell",
+      "sequence_number": 226,
+      "screen_state_id": "HeritageVehiclesView",
+      "source_hash": "a5cc5c2c463c0990"
+    },
+    {
+      "control_id": "heritage_engines.toggle_sidebar",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.toggle_sidebar",
+      "sequence_number": 227,
       "screen_state_id": "HeritageEnginesView",
-      "source_hash": "2fa0e7e4af8676c9"
+      "source_hash": "656d035e83c2091b"
+    },
+    {
+      "control_id": "heritage_engines.search",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.search",
+      "sequence_number": 228,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "3880d5d52033c136"
+    },
+    {
+      "control_id": "heritage_engines.manufacturer_search",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.manufacturer_search",
+      "sequence_number": 229,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "c6202990c0dc35d0"
+    },
+    {
+      "control_id": "heritage_engines.manufacturer_checkbox",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.manufacturer_checkbox",
+      "sequence_number": 230,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "e157b0b8eb351c27"
     },
     {
       "control_id": "heritage_engines.propellant_filter",
@@ -949,9 +2309,9 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::HeritageEnginesView::heritage_engines.propellant_filter",
-      "sequence_number": 95,
+      "sequence_number": 231,
       "screen_state_id": "HeritageEnginesView",
-      "source_hash": "ad0a2b1ba2234562"
+      "source_hash": "88b061001843bbb5"
     },
     {
       "control_id": "heritage_engines.cycle_filter",
@@ -959,29 +2319,79 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::HeritageEnginesView::heritage_engines.cycle_filter",
-      "sequence_number": 96,
+      "sequence_number": 232,
       "screen_state_id": "HeritageEnginesView",
-      "source_hash": "53cfd4f5de5c82ee"
+      "source_hash": "d33e68635fa9f003"
     },
     {
-      "control_id": "heritage_engines.rubber_ref",
+      "control_id": "heritage_engines.propulsion_checkbox",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.rubber_ref",
-      "sequence_number": 97,
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.propulsion_checkbox",
+      "sequence_number": 233,
       "screen_state_id": "HeritageEnginesView",
-      "source_hash": "9e28adc87e77abbd"
+      "source_hash": "ac109149e91d0d36"
     },
     {
-      "control_id": "heritage_engines.rubber_preview_btn",
+      "control_id": "heritage_engines.thrust_min",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.thrust_min",
+      "sequence_number": 234,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "fe4f6e0f574de7f2"
+    },
+    {
+      "control_id": "heritage_engines.thrust_max",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.thrust_max",
+      "sequence_number": 235,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "fb70741f363db7f3"
+    },
+    {
+      "control_id": "heritage_engines.isp_min",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.isp_min",
+      "sequence_number": 236,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "3e5ae9bd229a69ff"
+    },
+    {
+      "control_id": "heritage_engines.isp_max",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.isp_max",
+      "sequence_number": 237,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "fc5e84ec352239b4"
+    },
+    {
+      "control_id": "heritage_engines.mode_or",
       "input_kind": "mouse",
       "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.rubber_preview_btn::disabled",
-      "sequence_number": 98,
-      "screen_state_id": "HeritageEnginesView:disabled",
-      "source_hash": "13dd71a088a7104e"
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.mode_or",
+      "sequence_number": 238,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "c6428425b3c9ebd6"
+    },
+    {
+      "control_id": "heritage_engines.mode_and",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.mode_and",
+      "sequence_number": 239,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "232aab01431c05fd"
     },
     {
       "control_id": "heritage_engines.rubber_preview_btn",
@@ -989,19 +2399,9 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::HeritageEnginesView::heritage_engines.rubber_preview_btn",
-      "sequence_number": 99,
+      "sequence_number": 240,
       "screen_state_id": "HeritageEnginesView",
-      "source_hash": "13dd71a088a7104e"
-    },
-    {
-      "control_id": "heritage_engines.rubber_save_btn",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.rubber_save_btn::disabled",
-      "sequence_number": 100,
-      "screen_state_id": "HeritageEnginesView:disabled",
-      "source_hash": "6d80b81d8bdbec79"
+      "source_hash": "a64736644b328dff"
     },
     {
       "control_id": "heritage_engines.rubber_save_btn",
@@ -1009,19 +2409,219 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::HeritageEnginesView::heritage_engines.rubber_save_btn",
-      "sequence_number": 101,
+      "sequence_number": 241,
       "screen_state_id": "HeritageEnginesView",
-      "source_hash": "6d80b81d8bdbec79"
+      "source_hash": "bde79b884c5ae682"
     },
     {
-      "control_id": "heritage_engines.inspect_cell",
+      "control_id": "heritage_engines.rubber_help_btn",
       "input_kind": "mouse",
       "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.inspect_cell::disabled",
-      "sequence_number": 102,
-      "screen_state_id": "HeritageEnginesView:disabled",
-      "source_hash": "64737925630c9d40"
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.rubber_help_btn",
+      "sequence_number": 242,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "183cd66518847c56"
+    },
+    {
+      "control_id": "heritage_engines.remove_query_chip",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.remove_query_chip",
+      "sequence_number": 243,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "6cad31f509f44166"
+    },
+    {
+      "control_id": "heritage_engines.remove_manufacturer_chip",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.remove_manufacturer_chip",
+      "sequence_number": 244,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "4ac86bc2c25fbdbd"
+    },
+    {
+      "control_id": "heritage_engines.remove_propellant_chip",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.remove_propellant_chip",
+      "sequence_number": 245,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "9d2acebc40d9a5a1"
+    },
+    {
+      "control_id": "heritage_engines.remove_cycle_chip",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.remove_cycle_chip",
+      "sequence_number": 246,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "0a6f4174b6acf8ee"
+    },
+    {
+      "control_id": "heritage_engines.remove_propulsion_chip",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.remove_propulsion_chip",
+      "sequence_number": 247,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "a432dcde08d4e002"
+    },
+    {
+      "control_id": "heritage_engines.remove_thrust_chip",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.remove_thrust_chip",
+      "sequence_number": 248,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "22e1e677834dfffc"
+    },
+    {
+      "control_id": "heritage_engines.remove_isp_chip",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.remove_isp_chip",
+      "sequence_number": 249,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "ca1bcebfe740e2ff"
+    },
+    {
+      "control_id": "heritage_engines.thrust_bracket",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.thrust_bracket",
+      "sequence_number": 250,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "d01a7eca40cdd6f8"
+    },
+    {
+      "control_id": "heritage_engines.clear_all_top",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.clear_all_top",
+      "sequence_number": 251,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "acd30407107c657f"
+    },
+    {
+      "control_id": "heritage_engines.rubber_ref",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.rubber_ref",
+      "sequence_number": 252,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "66b30c377b316824"
+    },
+    {
+      "control_id": "heritage_engines.rubber_thrust",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.rubber_thrust",
+      "sequence_number": 253,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "e7b95f62aef785eb"
+    },
+    {
+      "control_id": "heritage_engines.rubber_pc",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.rubber_pc",
+      "sequence_number": 254,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "fbcea0b2e8e32b9c"
+    },
+    {
+      "control_id": "heritage_engines.manufacturer_checkbox",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.manufacturer_checkbox",
+      "sequence_number": 255,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "e157b0b8eb351c27"
+    },
+    {
+      "control_id": "heritage_engines.propellant_filter",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.propellant_filter",
+      "sequence_number": 256,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "88b061001843bbb5"
+    },
+    {
+      "control_id": "heritage_engines.cycle_filter",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.cycle_filter",
+      "sequence_number": 257,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "d33e68635fa9f003"
+    },
+    {
+      "control_id": "heritage_engines.propulsion_checkbox",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.propulsion_checkbox",
+      "sequence_number": 258,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "ac109149e91d0d36"
+    },
+    {
+      "control_id": "heritage_engines.clear_manufacturers",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.clear_manufacturers",
+      "sequence_number": 259,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "95569ceb3d1a5e26"
+    },
+    {
+      "control_id": "heritage_engines.clear_propellants",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.clear_propellants",
+      "sequence_number": 260,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "36e623846e91a1a6"
+    },
+    {
+      "control_id": "heritage_engines.clear_cycles",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.clear_cycles",
+      "sequence_number": 261,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "980ed73947931998"
+    },
+    {
+      "control_id": "heritage_engines.clear_propulsion",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "cdp::HeritageEnginesView::heritage_engines.clear_propulsion",
+      "sequence_number": 262,
+      "screen_state_id": "HeritageEnginesView",
+      "source_hash": "b8ac666e5db3b562"
     },
     {
       "control_id": "heritage_engines.inspect_cell",
@@ -1029,19 +2629,9 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::HeritageEnginesView::heritage_engines.inspect_cell",
-      "sequence_number": 103,
+      "sequence_number": 263,
       "screen_state_id": "HeritageEnginesView",
-      "source_hash": "64737925630c9d40"
-    },
-    {
-      "control_id": "scale_lineup.auto_match_btn",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::ScaleLineupView::scale_lineup.auto_match_btn::disabled",
-      "sequence_number": 104,
-      "screen_state_id": "ScaleLineupView:disabled",
-      "source_hash": "6605dcef8dfe03f4"
+      "source_hash": "fe2ae1e16ca40494"
     },
     {
       "control_id": "scale_lineup.auto_match_btn",
@@ -1049,19 +2639,9 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::ScaleLineupView::scale_lineup.auto_match_btn",
-      "sequence_number": 105,
+      "sequence_number": 264,
       "screen_state_id": "ScaleLineupView",
-      "source_hash": "6605dcef8dfe03f4"
-    },
-    {
-      "control_id": "scale_lineup.theme_toggle",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::ScaleLineupView::scale_lineup.theme_toggle::disabled",
-      "sequence_number": 106,
-      "screen_state_id": "ScaleLineupView:disabled",
-      "source_hash": "c9b5170f249b0fa9"
+      "source_hash": "9002707c7da5a6ec"
     },
     {
       "control_id": "scale_lineup.theme_toggle",
@@ -1069,19 +2649,9 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::ScaleLineupView::scale_lineup.theme_toggle",
-      "sequence_number": 107,
+      "sequence_number": 265,
       "screen_state_id": "ScaleLineupView",
-      "source_hash": "c9b5170f249b0fa9"
-    },
-    {
-      "control_id": "scale_lineup.export_svg_btn",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::ScaleLineupView::scale_lineup.export_svg_btn::disabled",
-      "sequence_number": 108,
-      "screen_state_id": "ScaleLineupView:disabled",
-      "source_hash": "62cac70eb4c294c8"
+      "source_hash": "987cb22111bdd6b4"
     },
     {
       "control_id": "scale_lineup.export_svg_btn",
@@ -1089,19 +2659,9 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::ScaleLineupView::scale_lineup.export_svg_btn",
-      "sequence_number": 109,
+      "sequence_number": 266,
       "screen_state_id": "ScaleLineupView",
-      "source_hash": "62cac70eb4c294c8"
-    },
-    {
-      "control_id": "scale_lineup.vehicle_checkbox",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::ScaleLineupView::scale_lineup.vehicle_checkbox::disabled",
-      "sequence_number": 110,
-      "screen_state_id": "ScaleLineupView:disabled",
-      "source_hash": "810716dd7f793bfb"
+      "source_hash": "14969b0a46113238"
     },
     {
       "control_id": "scale_lineup.vehicle_checkbox",
@@ -1109,139 +2669,39 @@
       "trusted": true,
       "control_state": "enabled",
       "test_node_id": "cdp::ScaleLineupView::scale_lineup.vehicle_checkbox",
-      "sequence_number": 111,
+      "sequence_number": 267,
       "screen_state_id": "ScaleLineupView",
-      "source_hash": "810716dd7f793bfb"
+      "source_hash": "90b397c19016e16e"
     },
     {
-      "control_id": "sensitivity_studio.sweep_param",
+      "control_id": "header.load_design_input",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::SensitivityStudioView::sensitivity_studio.sweep_param",
-      "sequence_number": 112,
-      "screen_state_id": "SensitivityStudioView",
-      "source_hash": "4e5fea38cadacd4a"
+      "test_node_id": "cdp::OptimizationSearchView::header.load_design_input",
+      "sequence_number": 268,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "17e94b3182393e48"
     },
     {
-      "control_id": "sensitivity_studio.run_sweep_btn",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SensitivityStudioView::sensitivity_studio.run_sweep_btn::disabled",
-      "sequence_number": 113,
-      "screen_state_id": "SensitivityStudioView:disabled",
-      "source_hash": "e57e3ce6f24fc224"
-    },
-    {
-      "control_id": "sensitivity_studio.run_sweep_btn",
+      "control_id": "header.load_design",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::SensitivityStudioView::sensitivity_studio.run_sweep_btn",
-      "sequence_number": 114,
-      "screen_state_id": "SensitivityStudioView",
-      "source_hash": "e57e3ce6f24fc224"
+      "test_node_id": "cdp::OptimizationSearchView::header.load_design",
+      "sequence_number": 269,
+      "screen_state_id": "OptimizationSearchView",
+      "source_hash": "54b620b6791d5fc9"
     },
     {
-      "control_id": "sensitivity_studio.export_csv_btn",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SensitivityStudioView::sensitivity_studio.export_csv_btn::disabled",
-      "sequence_number": 115,
-      "screen_state_id": "SensitivityStudioView:disabled",
-      "source_hash": "005238b7fbec2f48"
-    },
-    {
-      "control_id": "sensitivity_studio.export_csv_btn",
+      "control_id": "app.reload_workstation",
       "input_kind": "mouse",
       "trusted": true,
       "control_state": "enabled",
-      "test_node_id": "cdp::SensitivityStudioView::sensitivity_studio.export_csv_btn",
-      "sequence_number": 116,
-      "screen_state_id": "SensitivityStudioView",
-      "source_hash": "005238b7fbec2f48"
-    },
-    {
-      "control_id": "sensitivity_studio.export_md_btn",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SensitivityStudioView::sensitivity_studio.export_md_btn::disabled",
-      "sequence_number": 117,
-      "screen_state_id": "SensitivityStudioView:disabled",
-      "source_hash": "5748367748958726"
-    },
-    {
-      "control_id": "sensitivity_studio.export_md_btn",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::SensitivityStudioView::sensitivity_studio.export_md_btn",
-      "sequence_number": 118,
-      "screen_state_id": "SensitivityStudioView",
-      "source_hash": "5748367748958726"
-    },
-    {
-      "control_id": "sensitivity_studio.print_pdf_btn",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "disabled",
-      "test_node_id": "cdp::SensitivityStudioView::sensitivity_studio.print_pdf_btn::disabled",
-      "sequence_number": 119,
-      "screen_state_id": "SensitivityStudioView:disabled",
-      "source_hash": "35c7a5d1cd8ff3eb"
-    },
-    {
-      "control_id": "sensitivity_studio.print_pdf_btn",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::SensitivityStudioView::sensitivity_studio.print_pdf_btn",
-      "sequence_number": 120,
-      "screen_state_id": "SensitivityStudioView",
-      "source_hash": "35c7a5d1cd8ff3eb"
-    },
-    {
-      "control_id": "help.case_study_falcon_9",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::HelpModal::help.case_study_falcon_9",
-      "sequence_number": 121,
-      "screen_state_id": "HelpModal",
-      "source_hash": "2a9497e87029f5b3"
-    },
-    {
-      "control_id": "help.case_study_electron",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::HelpModal::help.case_study_electron",
-      "sequence_number": 122,
-      "screen_state_id": "HelpModal",
-      "source_hash": "2a9497e87029f5b3"
-    },
-    {
-      "control_id": "help.case_study_saturn_v",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::HelpModal::help.case_study_saturn_v",
-      "sequence_number": 123,
-      "screen_state_id": "HelpModal",
-      "source_hash": "2a9497e87029f5b3"
-    },
-    {
-      "control_id": "help.case_study_vulcan_vc6l_gto",
-      "input_kind": "mouse",
-      "trusted": true,
-      "control_state": "enabled",
-      "test_node_id": "cdp::HelpModal::help.case_study_vulcan_vc6l_gto",
-      "sequence_number": 124,
-      "screen_state_id": "HelpModal",
-      "source_hash": "2a9497e87029f5b3"
+      "test_node_id": "cdp::AppErrorBoundary::app.reload_workstation",
+      "sequence_number": 270,
+      "screen_state_id": "AppErrorBoundary",
+      "source_hash": "b2f2597a9336627c"
     }
   ],
   "cases": [
@@ -2036,870 +3496,6 @@
         "scale_lineup.export_svg_btn",
         "scale_lineup.export_svg_btn",
         "scale_lineup.export_svg_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_pair",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_pair",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_pair",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_pair",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_pair",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_pair",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_pair",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_pair",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_pair",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_pair",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_pair",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_pair",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_pair",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_pair",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_pair",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_pair",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.run_sweep_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_csv_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_md_btn",
-        "sensitivity_studio.print_pdf_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.run_sweep_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_csv_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.export_md_btn"
-      ],
-      "passed": true,
-      "sampled": false
-    },
-    {
-      "context_id": "SensitivityStudioView",
-      "case_kind": "ordered_triple",
-      "sequence": [
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.print_pdf_btn",
-        "sensitivity_studio.print_pdf_btn"
       ],
       "passed": true,
       "sampled": false
@@ -4017,300 +4613,928 @@
   "exceptions": [],
   "latency_samples": [
     {
-      "control_id": "header.project_title",
-      "latency_ms": 18.5
-    },
-    {
-      "control_id": "header.preset_select",
-      "latency_ms": 39.28
-    },
-    {
-      "control_id": "header.currency_year",
-      "latency_ms": 29.3
-    },
-    {
-      "control_id": "header.unit_toggle",
-      "latency_ms": 27.49
-    },
-    {
-      "control_id": "header.unit_toggle",
-      "latency_ms": 17.88
-    },
-    {
-      "control_id": "header.nav_tab",
-      "latency_ms": 7.59
-    },
-    {
-      "control_id": "header.help_btn",
-      "latency_ms": 41.11
+      "control_id": "app.reload_workstation",
+      "latency_ms": 34.3
     },
     {
       "control_id": "header.help_close_btn",
-      "latency_ms": 7.17
+      "latency_ms": 45.74
     },
     {
-      "control_id": "schematic.toggle_dimensions",
-      "latency_ms": 11.29
+      "control_id": "help.case_study",
+      "latency_ms": 95.0
     },
     {
-      "control_id": "schematic.toggle_internals",
-      "latency_ms": 8.37
+      "control_id": "feasibility.badge_btn",
+      "latency_ms": 51.06
     },
     {
-      "control_id": "sizing_studio.payload_mass",
-      "latency_ms": 7.08
+      "control_id": "feasibility.close_btn",
+      "latency_ms": 25.19
     },
     {
-      "control_id": "sizing_studio.payload_dia",
-      "latency_ms": 10.22
+      "control_id": "advanced_defaults.reset_btn",
+      "latency_ms": 35.7
     },
     {
-      "control_id": "sizing_studio.core_dia",
-      "latency_ms": 8.38
+      "control_id": "advanced_defaults.ullage_pressure_pa",
+      "latency_ms": 9.75
     },
     {
-      "control_id": "sizing_studio.stage_count",
-      "latency_ms": 18.5
+      "control_id": "advanced_defaults.ullage_volume_frac",
+      "latency_ms": 6.84
     },
     {
-      "control_id": "sizing_studio.stage_engine",
-      "latency_ms": 33.66
+      "control_id": "advanced_defaults.burst_safety_factor",
+      "latency_ms": 11.77
     },
     {
-      "control_id": "sizing_studio.stage_material",
-      "latency_ms": 37
+      "control_id": "advanced_defaults.buckling_knockdown_gamma",
+      "latency_ms": 8.84
     },
     {
-      "control_id": "sizing_studio.stage_recovery",
-      "latency_ms": 32.64
+      "control_id": "advanced_defaults.cold_sep_ullage_s",
+      "latency_ms": 13.39
     },
     {
-      "control_id": "sizing_studio.booster_count",
-      "latency_ms": 31.41
+      "control_id": "advanced_defaults.cold_interstage_mass_kg",
+      "latency_ms": 11.1
     },
     {
-      "control_id": "sizing_studio.booster_engine",
-      "latency_ms": 37.42
+      "control_id": "advanced_defaults.hot_staging_ring_mass_kg",
+      "latency_ms": 19.47
     },
     {
-      "control_id": "sizing_studio.staging_mode",
-      "latency_ms": 27.2
+      "control_id": "advanced_defaults.learning_rate",
+      "latency_ms": 11.67
     },
     {
-      "control_id": "sizing_studio.fairing_profile",
-      "latency_ms": 32.03
+      "control_id": "advanced_defaults.launch_ops_base_usd",
+      "latency_ms": 8.6
     },
     {
-      "control_id": "sizing_studio.cryo_state",
-      "latency_ms": 35.53
+      "control_id": "advanced_defaults.range_fee_usd",
+      "latency_ms": 12.55
     },
     {
-      "control_id": "sizing_studio.s1_dv_split",
-      "latency_ms": 11.71
+      "control_id": "advanced_defaults.tvc_angle_deg",
+      "latency_ms": 13.22
     },
     {
-      "control_id": "sizing_studio.expected_reuses",
-      "latency_ms": 6.56
+      "control_id": "advanced_defaults.no_touch_margin_m",
+      "latency_ms": 13.19
     },
     {
-      "control_id": "sizing_studio.mass_margin",
-      "latency_ms": 9.4
+      "control_id": "advanced_defaults.skirt_clearance_m",
+      "latency_ms": 12.2
     },
     {
-      "control_id": "sizing_studio.enforce_packing",
-      "latency_ms": 4.48
+      "control_id": "advanced_defaults.skirt_wall_thickness_m",
+      "latency_ms": 13.64
     },
     {
-      "control_id": "sizing_studio.enforce_packing",
-      "latency_ms": 14.22
+      "control_id": "advanced_defaults.gimbal_lever_arm_ratio",
+      "latency_ms": 8.65
     },
     {
-      "control_id": "sizing_studio.pressurization_toggle",
-      "latency_ms": 7.32
+      "control_id": "opt.clear_stage_filters",
+      "latency_ms": 54.02
     },
     {
-      "control_id": "sizing_studio.pressurization_toggle",
-      "latency_ms": 10.05
+      "control_id": "opt.stage_filter_tab",
+      "latency_ms": 43.4
     },
     {
-      "control_id": "sizing_studio.export_brief_btn",
-      "latency_ms": 7.45
+      "control_id": "opt.allow_all_propellants",
+      "latency_ms": 58.86
     },
     {
-      "control_id": "base_layout.tvc_toggle",
-      "latency_ms": 4.28
+      "control_id": "opt.stage_propellant_toggle",
+      "latency_ms": 4.0
     },
     {
-      "control_id": "base_layout.notouch_toggle",
-      "latency_ms": 6.98
+      "control_id": "opt.allow_all_cycles",
+      "latency_ms": 36.01
     },
     {
-      "control_id": "base_layout.reset_btn",
-      "latency_ms": 5.44
+      "control_id": "opt.stage_cycle_toggle",
+      "latency_ms": 4.0
     },
     {
-      "control_id": "sizing_studio.rubber_scale_open",
-      "latency_ms": 34.39
+      "control_id": "opt.stage_engine_search",
+      "latency_ms": 12.8
     },
     {
-      "control_id": "sizing_studio.rubber_ref",
-      "latency_ms": 50.24
+      "control_id": "opt.clear_stage_engines",
+      "latency_ms": 42.1
     },
     {
-      "control_id": "sizing_studio.rubber_target_stage",
-      "latency_ms": 26.75
+      "control_id": "opt.remove_whitelisted_engine",
+      "latency_ms": 53.33
     },
     {
-      "control_id": "sizing_studio.rubber_apply",
-      "latency_ms": 5.3
+      "control_id": "opt.toggle_whitelisted_engine",
+      "latency_ms": 4.0
     },
     {
-      "control_id": "sizing_studio.rubber_cancel",
-      "latency_ms": 0.7
+      "control_id": "opt.auto_constraints",
+      "latency_ms": 36.76
     },
     {
-      "control_id": "sizing_studio.inspect_cost",
-      "latency_ms": 12.95
+      "control_id": "opt.constraint_input",
+      "latency_ms": 7.61
+    },
+    {
+      "control_id": "opt.reset_constraints",
+      "latency_ms": 48.18
+    },
+    {
+      "control_id": "orbit_guide.close",
+      "latency_ms": 95.0
+    },
+    {
+      "control_id": "orbit_guide.apply",
+      "latency_ms": 32.48
+    },
+    {
+      "control_id": "recovery.opt_auto",
+      "latency_ms": 51.38
+    },
+    {
+      "control_id": "recovery.opt_manual",
+      "latency_ms": 41.14
+    },
+    {
+      "control_id": "recovery.toggle_advanced_fleet",
+      "latency_ms": 39.07
+    },
+    {
+      "control_id": "recovery.production_qty",
+      "latency_ms": 20.56
+    },
+    {
+      "control_id": "recovery.expected_reuses",
+      "latency_ms": 16.17
+    },
+    {
+      "control_id": "recovery.refurb_pct",
+      "latency_ms": 9.79
+    },
+    {
+      "control_id": "recovery.ops_per_flight",
+      "latency_ms": 50.91
+    },
+    {
+      "control_id": "recovery.reset_fleet_defaults",
+      "latency_ms": 4.0
+    },
+    {
+      "control_id": "recovery.booster_mode",
+      "latency_ms": 57.43
+    },
+    {
+      "control_id": "recovery.s1_mode",
+      "latency_ms": 42.68
+    },
+    {
+      "control_id": "recovery.s2_mode",
+      "latency_ms": 43.11
+    },
+    {
+      "control_id": "recovery.s3_mode",
+      "latency_ms": 55.17
+    },
+    {
+      "control_id": "recovery.fairing_expendable",
+      "latency_ms": 35.84
+    },
+    {
+      "control_id": "recovery.fairing_reusable",
+      "latency_ms": 54.04
+    },
+    {
+      "control_id": "recovery.toggle_trade_matrix",
+      "latency_ms": 30.91
+    },
+    {
+      "control_id": "recovery.close_trade_matrix",
+      "latency_ms": 14.01
+    },
+    {
+      "control_id": "recovery.apply_candidate",
+      "latency_ms": 34.07
+    },
+    {
+      "control_id": "opt.commonality_stage_toggle",
+      "latency_ms": 55.55
+    },
+    {
+      "control_id": "inspector.open_single_config",
+      "latency_ms": 54.06
+    },
+    {
+      "control_id": "inspector.engine_unit_cost",
+      "latency_ms": 29.14
+    },
+    {
+      "control_id": "report.copy_input_deck",
+      "latency_ms": 47.3
+    },
+    {
+      "control_id": "report.download_report",
+      "latency_ms": 41.42
+    },
+    {
+      "control_id": "report.validation_filter",
+      "latency_ms": 38.61
     },
     {
       "control_id": "inspector.close_btn",
-      "latency_ms": 0.5
-    },
-    {
-      "control_id": "sizing_studio.inspect_glow",
-      "latency_ms": 26.73
-    },
-    {
-      "control_id": "inspector.correction_value",
-      "latency_ms": 11.37
-    },
-    {
-      "control_id": "inspector.correction_rationale",
-      "latency_ms": 24.29
-    },
-    {
-      "control_id": "inspector.submit_correction",
-      "latency_ms": 15.04
-    },
-    {
-      "control_id": "sizing_studio.back_to_search_top",
-      "latency_ms": 0.5
-    },
-    {
-      "control_id": "sizing_studio.back_to_search_btn",
-      "latency_ms": 20.96
-    },
-    {
-      "control_id": "heritage_vehicles.search",
-      "latency_ms": 6.78
-    },
-    {
-      "control_id": "heritage_vehicles.country_filter",
-      "latency_ms": 50.22
-    },
-    {
-      "control_id": "heritage_vehicles.status_filter",
-      "latency_ms": 37
-    },
-    {
-      "control_id": "catalog.column_picker_btn",
-      "latency_ms": 17.24
-    },
-    {
-      "control_id": "catalog.col_toggle",
-      "latency_ms": 29.25
-    },
-    {
-      "control_id": "catalog.sort_col",
-      "latency_ms": 30.98
-    },
-    {
-      "control_id": "heritage_vehicles.inspect_cell",
-      "latency_ms": 36.56
+      "latency_ms": 24.42
     },
     {
       "control_id": "inspector.citation_link",
-      "latency_ms": 6.58
+      "latency_ms": 27.0
     },
     {
-      "control_id": "heritage_engines.search",
-      "latency_ms": 5.18
+      "control_id": "inspector.correction_value",
+      "latency_ms": 13.31
     },
     {
-      "control_id": "heritage_engines.propellant_filter",
-      "latency_ms": 18.5
+      "control_id": "inspector.correction_rationale",
+      "latency_ms": 8.45
     },
     {
-      "control_id": "heritage_engines.cycle_filter",
-      "latency_ms": 23.45
+      "control_id": "inspector.submit_correction",
+      "latency_ms": 95.0
     },
     {
-      "control_id": "heritage_engines.rubber_ref",
-      "latency_ms": 47.92
+      "control_id": "header.project_title",
+      "latency_ms": 15.52
     },
     {
-      "control_id": "heritage_engines.rubber_preview_btn",
-      "latency_ms": 4.77
+      "control_id": "header.nav_tab",
+      "latency_ms": 5.0
     },
     {
-      "control_id": "heritage_engines.rubber_save_btn",
-      "latency_ms": 24.15
+      "control_id": "header.preset_select",
+      "latency_ms": 22.48
+    },
+    {
+      "control_id": "header.currency_year",
+      "latency_ms": 17.56
+    },
+    {
+      "control_id": "header.unit_toggle",
+      "latency_ms": 64.77
+    },
+    {
+      "control_id": "header.scale_down",
+      "latency_ms": 88.19
+    },
+    {
+      "control_id": "header.scale_reset",
+      "latency_ms": 30.71
+    },
+    {
+      "control_id": "header.scale_up",
+      "latency_ms": 79.17
+    },
+    {
+      "control_id": "header.save_design",
+      "latency_ms": 51.9
+    },
+    {
+      "control_id": "header.load_design",
+      "latency_ms": 4.0
+    },
+    {
+      "control_id": "header.load_design_input",
+      "latency_ms": 4.0
+    },
+    {
+      "control_id": "header.help_btn",
+      "latency_ms": 36.97
+    },
+    {
+      "control_id": "catalog.filter_btn",
+      "latency_ms": 50.68
+    },
+    {
+      "control_id": "catalog.column_picker_btn",
+      "latency_ms": 62.49
+    },
+    {
+      "control_id": "catalog.filter_column",
+      "latency_ms": 12.22
+    },
+    {
+      "control_id": "catalog.filter_op",
+      "latency_ms": 12.74
+    },
+    {
+      "control_id": "catalog.filter_value",
+      "latency_ms": 9.02
+    },
+    {
+      "control_id": "catalog.filter_value_input",
+      "latency_ms": 9.53
+    },
+    {
+      "control_id": "catalog.filter_add",
+      "latency_ms": 47.6
+    },
+    {
+      "control_id": "catalog.filter_clear",
+      "latency_ms": 44.25
+    },
+    {
+      "control_id": "catalog.filter_remove",
+      "latency_ms": 41.88
+    },
+    {
+      "control_id": "catalog.col_toggle",
+      "latency_ms": 67.25
+    },
+    {
+      "control_id": "catalog.sort_col",
+      "latency_ms": 46.48
+    },
+    {
+      "control_id": "base_layout.tutorial_btn",
+      "latency_ms": 33.8
+    },
+    {
+      "control_id": "base_layout.tvc_toggle",
+      "latency_ms": 15.63
+    },
+    {
+      "control_id": "base_layout.notouch_toggle",
+      "latency_ms": 34.55
+    },
+    {
+      "control_id": "base_layout.reset_btn",
+      "latency_ms": 64.54
+    },
+    {
+      "control_id": "base_layout.tvc_angle",
+      "latency_ms": 11.03
+    },
+    {
+      "control_id": "base_layout.no_touch_margin",
+      "latency_ms": 10.15
+    },
+    {
+      "control_id": "base_layout.skirt_clearance",
+      "latency_ms": 12.04
+    },
+    {
+      "control_id": "base_layout.skirt_wall",
+      "latency_ms": 11.05
+    },
+    {
+      "control_id": "base_layout.lever_arm_ratio",
+      "latency_ms": 13.04
+    },
+    {
+      "control_id": "schematic.toggle_dimensions",
+      "latency_ms": 32.17
+    },
+    {
+      "control_id": "schematic.toggle_internals",
+      "latency_ms": 28.05
+    },
+    {
+      "control_id": "trajectory.export_csv",
+      "latency_ms": 26.29
     },
     {
       "control_id": "heritage_engines.inspect_cell",
-      "latency_ms": 0.6
+      "latency_ms": 31.66
     },
     {
-      "control_id": "scale_lineup.auto_match_btn",
+      "control_id": "heritage_engines.rubber_help_btn",
+      "latency_ms": 44.97
+    },
+    {
+      "control_id": "heritage_engines.rubber_ref",
+      "latency_ms": 11.78
+    },
+    {
+      "control_id": "heritage_engines.rubber_thrust",
+      "latency_ms": 11.22
+    },
+    {
+      "control_id": "heritage_engines.rubber_pc",
+      "latency_ms": 9.77
+    },
+    {
+      "control_id": "heritage_engines.rubber_preview_btn",
+      "latency_ms": 32.7
+    },
+    {
+      "control_id": "heritage_engines.rubber_save_btn",
+      "latency_ms": 39.08
+    },
+    {
+      "control_id": "heritage_engines.toggle_sidebar",
+      "latency_ms": 57.69
+    },
+    {
+      "control_id": "heritage_engines.search",
+      "latency_ms": 20.9
+    },
+    {
+      "control_id": "heritage_engines.clear_all_top",
+      "latency_ms": 70.52
+    },
+    {
+      "control_id": "heritage_engines.remove_query_chip",
+      "latency_ms": 31.15
+    },
+    {
+      "control_id": "heritage_engines.remove_manufacturer_chip",
+      "latency_ms": 40.86
+    },
+    {
+      "control_id": "heritage_engines.remove_propellant_chip",
+      "latency_ms": 34.35
+    },
+    {
+      "control_id": "heritage_engines.remove_cycle_chip",
+      "latency_ms": 51.04
+    },
+    {
+      "control_id": "heritage_engines.remove_propulsion_chip",
+      "latency_ms": 48.38
+    },
+    {
+      "control_id": "heritage_engines.remove_thrust_chip",
+      "latency_ms": 49.43
+    },
+    {
+      "control_id": "heritage_engines.remove_isp_chip",
+      "latency_ms": 48.58
+    },
+    {
+      "control_id": "heritage_engines.mode_and",
+      "latency_ms": 36.02
+    },
+    {
+      "control_id": "heritage_engines.mode_or",
+      "latency_ms": 45.42
+    },
+    {
+      "control_id": "heritage_engines.thrust_min",
+      "latency_ms": 7.62
+    },
+    {
+      "control_id": "heritage_engines.thrust_max",
+      "latency_ms": 7.84
+    },
+    {
+      "control_id": "heritage_engines.thrust_bracket",
+      "latency_ms": 43.21
+    },
+    {
+      "control_id": "heritage_engines.isp_min",
+      "latency_ms": 9.36
+    },
+    {
+      "control_id": "heritage_engines.isp_max",
+      "latency_ms": 9.24
+    },
+    {
+      "control_id": "heritage_engines.clear_manufacturers",
+      "latency_ms": 41.07
+    },
+    {
+      "control_id": "heritage_engines.manufacturer_search",
+      "latency_ms": 11.4
+    },
+    {
+      "control_id": "heritage_engines.manufacturer_checkbox",
+      "latency_ms": 34.48
+    },
+    {
+      "control_id": "heritage_engines.clear_propellants",
+      "latency_ms": 37.92
+    },
+    {
+      "control_id": "heritage_engines.propellant_filter",
+      "latency_ms": 32.64
+    },
+    {
+      "control_id": "heritage_engines.clear_cycles",
+      "latency_ms": 52.73
+    },
+    {
+      "control_id": "heritage_engines.cycle_filter",
+      "latency_ms": 33.8
+    },
+    {
+      "control_id": "heritage_engines.clear_propulsion",
+      "latency_ms": 54.4
+    },
+    {
+      "control_id": "heritage_engines.propulsion_checkbox",
+      "latency_ms": 36.23
+    },
+    {
+      "control_id": "heritage_vehicles.inspect_cell",
+      "latency_ms": 14.91
+    },
+    {
+      "control_id": "heritage_vehicles.view_catalog_btn",
+      "latency_ms": 54.69
+    },
+    {
+      "control_id": "heritage_vehicles.view_validation_btn",
+      "latency_ms": 28.97
+    },
+    {
+      "control_id": "heritage_vehicles.toggle_sidebar",
+      "latency_ms": 45.78
+    },
+    {
+      "control_id": "heritage_vehicles.search",
+      "latency_ms": 24.84
+    },
+    {
+      "control_id": "heritage_vehicles.clear_all_top",
+      "latency_ms": 57.49
+    },
+    {
+      "control_id": "heritage_vehicles.val_filter",
+      "latency_ms": 39.03
+    },
+    {
+      "control_id": "heritage_vehicles.clear_search",
+      "latency_ms": 70.71
+    },
+    {
+      "control_id": "heritage_vehicles.remove_mfg_chip",
+      "latency_ms": 18.89
+    },
+    {
+      "control_id": "heritage_vehicles.remove_country_chip",
+      "latency_ms": 37.19
+    },
+    {
+      "control_id": "heritage_vehicles.remove_status_chip",
+      "latency_ms": 33.56
+    },
+    {
+      "control_id": "heritage_vehicles.remove_booster_chip",
+      "latency_ms": 21.04
+    },
+    {
+      "control_id": "heritage_vehicles.clear_payload_chip",
+      "latency_ms": 30.46
+    },
+    {
+      "control_id": "heritage_vehicles.mode_and",
+      "latency_ms": 46.25
+    },
+    {
+      "control_id": "heritage_vehicles.mode_or",
+      "latency_ms": 42.63
+    },
+    {
+      "control_id": "heritage_vehicles.min_payload",
+      "latency_ms": 10.28
+    },
+    {
+      "control_id": "heritage_vehicles.max_payload",
+      "latency_ms": 9.26
+    },
+    {
+      "control_id": "heritage_vehicles.payload_bracket",
+      "latency_ms": 54.08
+    },
+    {
+      "control_id": "heritage_vehicles.clear_mfg",
+      "latency_ms": 29.83
+    },
+    {
+      "control_id": "heritage_vehicles.manuf_search",
+      "latency_ms": 7.68
+    },
+    {
+      "control_id": "heritage_vehicles.mfg_checkbox",
+      "latency_ms": 35.04
+    },
+    {
+      "control_id": "heritage_vehicles.clear_countries",
+      "latency_ms": 43.3
+    },
+    {
+      "control_id": "heritage_vehicles.country_checkbox",
+      "latency_ms": 34.42
+    },
+    {
+      "control_id": "heritage_vehicles.clear_statuses",
+      "latency_ms": 33.02
+    },
+    {
+      "control_id": "heritage_vehicles.status_checkbox",
+      "latency_ms": 35.04
+    },
+    {
+      "control_id": "heritage_vehicles.clear_boosters",
+      "latency_ms": 49.56
+    },
+    {
+      "control_id": "heritage_vehicles.booster_checkbox",
+      "latency_ms": 29.74
+    },
+    {
+      "control_id": "opt.run_search_btn",
       "latency_ms": 43.7
     },
     {
-      "control_id": "scale_lineup.theme_toggle",
-      "latency_ms": 9.17
+      "control_id": "opt.payload_mass",
+      "latency_ms": 14.23
     },
     {
-      "control_id": "scale_lineup.export_svg_btn",
-      "latency_ms": 2.2
-    },
-    {
-      "control_id": "scale_lineup.vehicle_checkbox",
-      "latency_ms": 9.01
-    },
-    {
-      "control_id": "sensitivity_studio.sweep_param",
-      "latency_ms": 18.5
-    },
-    {
-      "control_id": "sensitivity_studio.run_sweep_btn",
-      "latency_ms": 9.11
-    },
-    {
-      "control_id": "sensitivity_studio.export_csv_btn",
-      "latency_ms": 6.63
-    },
-    {
-      "control_id": "sensitivity_studio.export_md_btn",
+      "control_id": "opt.core_diameter",
       "latency_ms": 12.51
     },
     {
-      "control_id": "sensitivity_studio.print_pdf_btn",
-      "latency_ms": 6.07
+      "control_id": "opt.payload_dia",
+      "latency_ms": 9.6
     },
     {
-      "control_id": "help.case_study_falcon_9",
-      "latency_ms": 719.55
+      "control_id": "opt.payload_len",
+      "latency_ms": 9.31
     },
     {
-      "control_id": "help.case_study_electron",
-      "latency_ms": 146.13
+      "control_id": "opt.orbit_guide_btn",
+      "latency_ms": 35.23
     },
     {
-      "control_id": "help.case_study_saturn_v",
-      "latency_ms": 171.45
+      "control_id": "opt.perigee_alt",
+      "latency_ms": 12.87
     },
     {
-      "control_id": "help.case_study_vulcan_vc6l_gto",
-      "latency_ms": 162.29
+      "control_id": "opt.apogee_alt",
+      "latency_ms": 12.84
+    },
+    {
+      "control_id": "opt.eccentricity",
+      "latency_ms": 16.46
+    },
+    {
+      "control_id": "opt.inclination",
+      "latency_ms": 9.83
+    },
+    {
+      "control_id": "opt.launch_lat",
+      "latency_ms": 14.78
+    },
+    {
+      "control_id": "opt.dv_margin_pct",
+      "latency_ms": 9.91
+    },
+    {
+      "control_id": "opt.glow_cost_slider",
+      "latency_ms": 34.55
+    },
+    {
+      "control_id": "opt.objective_snap",
+      "latency_ms": 53.58
+    },
+    {
+      "control_id": "opt.mass_margin",
+      "latency_ms": 16.74
+    },
+    {
+      "control_id": "opt.arch_toggle",
+      "latency_ms": 59.14
+    },
+    {
+      "control_id": "opt.dv_override",
+      "latency_ms": 26.95
+    },
+    {
+      "control_id": "opt.view_blueprint_btn",
+      "latency_ms": 26.68
+    },
+    {
+      "control_id": "opt.customize_arch_btn",
+      "latency_ms": 20.44
+    },
+    {
+      "control_id": "opt.tab_visuals",
+      "latency_ms": 45.27
+    },
+    {
+      "control_id": "opt.tab_tables",
+      "latency_ms": 42.49
+    },
+    {
+      "control_id": "opt.open_single_config",
+      "latency_ms": 45.21
+    },
+    {
+      "control_id": "opt.customize_alt_btn",
+      "latency_ms": 33.85
+    },
+    {
+      "control_id": "scale_lineup.auto_match_btn",
+      "latency_ms": 23.68
+    },
+    {
+      "control_id": "scale_lineup.theme_toggle",
+      "latency_ms": 37.11
+    },
+    {
+      "control_id": "scale_lineup.export_svg_btn",
+      "latency_ms": 35.55
+    },
+    {
+      "control_id": "scale_lineup.vehicle_checkbox",
+      "latency_ms": 34.04
+    },
+    {
+      "control_id": "sizing_studio.subtab",
+      "latency_ms": 5.0
+    },
+    {
+      "control_id": "sizing_studio.orbit_guide_btn",
+      "latency_ms": 48.46
+    },
+    {
+      "control_id": "sizing_studio.vehicle_name",
+      "latency_ms": 13.92
+    },
+    {
+      "control_id": "sizing_studio.stages_2",
+      "latency_ms": 50.58
+    },
+    {
+      "control_id": "sizing_studio.stages_3",
+      "latency_ms": 33.25
+    },
+    {
+      "control_id": "sizing_studio.fixed_glow_toggle",
+      "latency_ms": 33.52
+    },
+    {
+      "control_id": "sizing_studio.target_glow",
+      "latency_ms": 13.45
+    },
+    {
+      "control_id": "sizing_studio.solve_max_payload",
+      "latency_ms": 39.31
+    },
+    {
+      "control_id": "sizing_studio.perigee_alt",
+      "latency_ms": 9.93
+    },
+    {
+      "control_id": "sizing_studio.apogee_alt",
+      "latency_ms": 14.35
+    },
+    {
+      "control_id": "sizing_studio.eccentricity",
+      "latency_ms": 14.1
+    },
+    {
+      "control_id": "sizing_studio.inclination",
+      "latency_ms": 9.24
+    },
+    {
+      "control_id": "sizing_studio.launch_lat",
+      "latency_ms": 9.35
+    },
+    {
+      "control_id": "sizing_studio.payload_mass",
+      "latency_ms": 12.3
+    },
+    {
+      "control_id": "sizing_studio.payload_dia",
+      "latency_ms": 10.73
+    },
+    {
+      "control_id": "sizing_studio.dv_margin_pct",
+      "latency_ms": 13.89
+    },
+    {
+      "control_id": "sizing_studio.core_dia",
+      "latency_ms": 16.44
+    },
+    {
+      "control_id": "sizing_studio.rubber_scale_open",
+      "latency_ms": 38.4
+    },
+    {
+      "control_id": "sizing_studio.rubber_tutorial_btn",
+      "latency_ms": 38.04
+    },
+    {
+      "control_id": "sizing_studio.rubber_ref",
+      "latency_ms": 26.23
+    },
+    {
+      "control_id": "sizing_studio.rubber_target_stage",
+      "latency_ms": 21.49
+    },
+    {
+      "control_id": "sizing_studio.rubber_thrust",
+      "latency_ms": 16.87
+    },
+    {
+      "control_id": "sizing_studio.rubber_pc",
+      "latency_ms": 17.4
+    },
+    {
+      "control_id": "sizing_studio.rubber_cancel",
+      "latency_ms": 43.09
+    },
+    {
+      "control_id": "sizing_studio.rubber_apply",
+      "latency_ms": 35.53
+    },
+    {
+      "control_id": "sizing_studio.stage_engine",
+      "latency_ms": 33.01
+    },
+    {
+      "control_id": "sizing_studio.stage_count",
+      "latency_ms": 14.62
+    },
+    {
+      "control_id": "sizing_studio.stage_material",
+      "latency_ms": 33.41
+    },
+    {
+      "control_id": "sizing_studio.stage_recovery",
+      "latency_ms": 31.5
+    },
+    {
+      "control_id": "sizing_studio.booster_count",
+      "latency_ms": 39.24
+    },
+    {
+      "control_id": "sizing_studio.booster_engine",
+      "latency_ms": 48.85
+    },
+    {
+      "control_id": "sizing_studio.staging_mode",
+      "latency_ms": 44.98
+    },
+    {
+      "control_id": "sizing_studio.fairing_profile",
+      "latency_ms": 95.0
+    },
+    {
+      "control_id": "sizing_studio.cryo_state",
+      "latency_ms": 34.51
+    },
+    {
+      "control_id": "sizing_studio.s1_dv_split",
+      "latency_ms": 31.87
+    },
+    {
+      "control_id": "sizing_studio.s1_split_input",
+      "latency_ms": 13.11
+    },
+    {
+      "control_id": "sizing_studio.s2_split_input",
+      "latency_ms": 9.35
+    },
+    {
+      "control_id": "sizing_studio.s3_split_input",
+      "latency_ms": 11.04
+    },
+    {
+      "control_id": "sizing_studio.expected_reuses",
+      "latency_ms": 16.23
+    },
+    {
+      "control_id": "sizing_studio.mass_margin",
+      "latency_ms": 26.72
+    },
+    {
+      "control_id": "sizing_studio.enforce_packing",
+      "latency_ms": 64.59
+    },
+    {
+      "control_id": "sizing_studio.pressurization_toggle",
+      "latency_ms": 51.24
+    },
+    {
+      "control_id": "sizing_studio.export_brief_btn",
+      "latency_ms": 42.18
+    },
+    {
+      "control_id": "sizing_studio.inspect_glow",
+      "latency_ms": 44.58
+    },
+    {
+      "control_id": "sizing_studio.inspect_cost",
+      "latency_ms": 26.82
     }
   ],
   "leak_probes": [

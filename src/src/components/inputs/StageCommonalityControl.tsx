@@ -39,13 +39,7 @@ function StageRow({
                 on ? "border-sky-500 bg-sky-500/15 text-sky-100" : "border-slate-600 bg-slate-900 text-slate-200"
               }`}
             >
-              <input
-                id={`${idPrefix}_stage_${stage}`}
-                type="checkbox"
-                checked={on}
-                onChange={() => onToggle(stage)}
-                className="h-4 w-4"
-              />
+              <input data-testid="opt.commonality_stage_toggle" id={`${idPrefix}_stage_${stage}`} type="checkbox" checked={on} onChange={() => onToggle(stage)} className="h-4 w-4" />
               Stage {stage}
             </label>
           );
@@ -71,13 +65,7 @@ export function StageCommonalityControl({
         onToggle={(s) => onChangeEngineStages(toggleStage(enforceEngineStages, s))}
         idPrefix="opt.same_engine"
       />
-      <StageRow
-        title="Enforce Same Fuel Type Across Stages"
-        hint="Checked stages must burn the same propellant (for example all LOX / RP-1). Solids are excluded."
-        selected={enforceFuelStages}
-        onToggle={(s) => onChangeFuelStages(toggleStage(enforceFuelStages, s))}
-        idPrefix="opt.same_fuel"
-      />
+      <StageRow title="Enforce Same Fuel Type Across Stages" hint="Checked stages must burn the same propellant (for example all LOX / RP-1). Solids are excluded." selected={enforceFuelStages} onToggle={(stageNum) => onChangeFuelStages(toggleStage(enforceFuelStages, stageNum))} idPrefix="opt.same_fuel" />
     </div>
   );
 }

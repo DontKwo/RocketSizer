@@ -182,7 +182,33 @@ function defaultStageMf(prop: PropellantType, stageNumber: number): number {
   return 0.88;
 }
 
-function getMaterialSpec(mat: TankMaterialPreset) {
+interface TankGeometrySummary {
+  radius_m: number;
+  dome_height_m: number;
+  ox_barrel_length_m: number;
+  fuel_barrel_length_m: number;
+  stage_tanks_length_m: number;
+  wall_thickness_m: number;
+  hoop_stress_pa: number;
+  buckling_critical_stress_pa: number;
+  axial_compressive_stress_pa: number;
+  buckling_stiffening_factor: number;
+  pressurant_mass_kg: number;
+  boiloff_loss_kg: number;
+  tank_structural_mass_kg: number;
+}
+
+interface EllipticalOrbitMetrics {
+  perigeeAltM: number;
+  apogeeAltM: number;
+  eccentricity: number;
+  perigeeVelocityMs: number;
+  rotationAssistMs: number;
+  planeChangeDvMs: number;
+  nominalTotalDvMs: number;
+}
+
+function getMaterialSpec(mat: TankMaterialPreset): { density: number; yieldPa: number; modulusPa: number; costFactor: number; minGauge: number } {
   switch (mat) {
     case "cfrp_composite":
       return { density: 1550, yieldPa: 885e6, modulusPa: 110e9, costFactor: 1.35, minGauge: 0.0015 };
@@ -245,7 +271,7 @@ export function solvePackingLocal(
   let patternName = "Empty";
   const autoCoords: Array<[number, number]> = [];
 
-  const pushRing = (count: number, radiusM: number, phaseRad: number) => {
+  const pushRing = (count: number, radiusM: number, phaseRad: number): void => {
     for (let i = 0; i < count; i++) {
       const ang = phaseRad + (2 * Math.PI * i) / count;
       autoCoords.push([radiusM * Math.cos(ang), radiusM * Math.sin(ang)]);
@@ -386,7 +412,7 @@ function computeTankGeometryLocal(
   commonBulkhead: boolean,
   subcooled: boolean,
   coastS: number
-) {
+): TankGeometrySummary {
   const mat = getMaterialSpec(material);
   const rM = 0.5 * Math.max(0.5, diaM);
   const bM = 0.5 * rM;
@@ -461,15 +487,7 @@ function cycleCostFactor(cycle: EngineCycle): number {
   }
 }
 
-export function computeEllipticalOrbitMetrics(orbit: OrbitTarget): {
-  perigeeAltM: number;
-  apogeeAltM: number;
-  eccentricity: number;
-  perigeeVelocityMs: number;
-  rotationAssistMs: number;
-  planeChangeDvMs: number;
-  nominalTotalDvMs: number;
-} {
+export function computeEllipticalOrbitMetrics(orbit: OrbitTarget): EllipticalOrbitMetrics {
   const hpM = Math.max(80_000, orbit.perigee_altitude_m ?? orbit.altitude_m);
   let haM = orbit.apogee_altitude_m ?? hpM;
   if (haM < hpM) {
@@ -497,10 +515,7 @@ export function computeEllipticalOrbitMetrics(orbit: OrbitTarget): {
   }
   const rotationAssistMs = OMEGA_EARTH * R_EARTH * Math.cos(latRad) * sinAz;
   const gravAeroSteerMs = 1380 + 180 + planeChangeDvMs;
-  const baseRequiredMs = Math.max(
-    7800,
-    perigeeVelocityMs + orbit.insertion_margin_m_s + gravAeroSteerMs - rotationAssistMs
-  );
+  const baseRequiredMs = Math.max(7800, perigeeVelocityMs + orbit.insertion_margin_m_s + gravAeroSteerMs - rotationAssistMs);
   const marginPct = Math.max(0, Math.min(25, orbit.dv_margin_pct ?? 2.5));
   const nominalTotalDvMs = baseRequiredMs * (1 + marginPct / 100);
   return {
@@ -562,7 +577,7 @@ export function evaluateManualLocal(config: VehicleConfiguration): VehicleSizing
   const upperMetrics: StageSizingMetrics[] = [];
   const violations: Record<string, number> = {};
   const violationMessages: string[] = [];
-  const addViol = (key: string, msg: string) => {
+  const addViol = (key: string, msg: string): void => {
     violations[key] = (violations[key] ?? 0) + 1;
     violationMessages.push(msg);
   };
@@ -1125,10 +1140,7 @@ export async function evaluateRecoveryStrategyTrade(
     const recPropKg = res.stages.reduce((acc, s) => acc + s.recovery_propellant_kg, 0);
     const deltaGlowKg = res.glow_kg - baseGlow;
     const deltaGlowPct = (deltaGlowKg / baseGlow) * 100;
-    const payloadLostKg =
-      sc.id === "expendable"
-        ? 0
-        : Math.max(0, (res.payload_mass_kg * deltaGlowKg) / res.glow_kg);
+    const payloadLostKg = sc.id === "expendable" ? 0 : Math.max(0, (res.payload_mass_kg * deltaGlowKg) / res.glow_kg);
     const payloadLostPct = (payloadLostKg / Math.max(1, res.payload_mass_kg)) * 100;
     const ddteUsd = res.cost_breakdown.total_ddte_usd;
     const extraDdteUsd = ddteUsd - baseDdte;
@@ -1301,11 +1313,11 @@ export async function runSensitivitySweep(
       const pts: SensitivityPoint[] = [];
       const count = Math.max(2, steps);
       for (let i = 0; i < count; i++) {
-        const val = rangeMin + ((rangeMax - rangeMin) * i) / (count - 1);
+        const sweepValue = rangeMin + ((rangeMax - rangeMin) * i) / (count - 1);
         const cfg: VehicleConfiguration = structuredClone(baseline);
-        if (sweepParameter === "payload_mass_kg") cfg.payload_mass_kg = Math.max(10, val);
+        if (sweepParameter === "payload_mass_kg") cfg.payload_mass_kg = Math.max(10, sweepValue);
         else if (sweepParameter === "s1_dv_split" || sweepParameter === "stage1_dv_split") {
-          const s1 = Math.min(0.85, Math.max(0.15, val));
+          const s1 = Math.min(0.85, Math.max(0.15, sweepValue));
           cfg.stages[0].delta_v_split_frac = s1;
           const rem = 1 - s1;
           const upperCnt = Math.max(1, cfg.stages.length - 1);
@@ -1313,27 +1325,27 @@ export async function runSensitivitySweep(
             cfg.stages[sIdx].delta_v_split_frac = rem / upperCnt;
           }
         } else if (sweepParameter === "required_delta_v_m_s") {
-          cfg.required_delta_v_m_s = Math.min(22000, Math.max(2000, val));
+          cfg.required_delta_v_m_s = Math.min(22000, Math.max(2000, sweepValue));
         } else if (sweepParameter === "dv_margin_pct") {
-          cfg.orbit.dv_margin_pct = Math.min(20, Math.max(0, val));
+          cfg.orbit.dv_margin_pct = Math.min(20, Math.max(0, sweepValue));
         } else if (sweepParameter === "production_quantity") {
-          cfg.production_quantity = Math.max(1, Math.min(500, Math.round(val)));
+          cfg.production_quantity = Math.max(1, Math.min(500, Math.round(sweepValue)));
         } else if (sweepParameter === "expected_reuses") {
-          cfg.expected_reuses = Math.max(1, Math.min(200, Math.round(val)));
+          cfg.expected_reuses = Math.max(1, Math.min(200, Math.round(sweepValue)));
         } else if (sweepParameter === "mass_margin_frac") {
-          cfg.mass_margin_frac = Math.min(0.6, Math.max(0, val));
+          cfg.mass_margin_frac = Math.min(0.6, Math.max(0, sweepValue));
         } else if (sweepParameter === "stage1_mf") {
-          cfg.stages[0].structural_mass_fraction_override = val;
+          cfg.stages[0].structural_mass_fraction_override = sweepValue;
         } else if (sweepParameter === "stage2_mf") {
-          cfg.stages[cfg.stages.length - 1].structural_mass_fraction_override = val;
+          cfg.stages[cfg.stages.length - 1].structural_mass_fraction_override = sweepValue;
         } else if (sweepParameter === "core_diameter_m") {
-          cfg.core_diameter_m = val;
+          cfg.core_diameter_m = sweepValue;
         } else if (sweepParameter === "core_engine_count") {
-          cfg.stages[0].engine_count = Math.max(1, Math.round(val));
+          cfg.stages[0].engine_count = Math.max(1, Math.round(sweepValue));
         }
         const res = evaluateManualLocal(cfg);
         pts.push({
-          parameter_value: val,
+          parameter_value: sweepValue,
           glow_kg: res.glow_kg,
           total_dry_mass_kg: res.total_dry_mass_kg,
           reusable_flight_cost_usd: res.cost_breakdown.reusable_flight_cost_usd,

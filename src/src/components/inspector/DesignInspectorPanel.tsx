@@ -32,12 +32,12 @@ interface StageTableRow {
   getValue: (stage: StageSizingMetrics, idx: number) => string;
 }
 
-function fmtNum(val: number | null | undefined, digits = 0): string {
-  if (val === null || val === undefined || !Number.isFinite(val)) return "-";
-  if (Math.abs(val) >= 1000 && digits === 0) {
-    return Math.round(val).toLocaleString("en-US");
+function fmtNum(numValue: number | null | undefined, digits: number = 0): string {
+  if (numValue === null || numValue === undefined || !Number.isFinite(numValue)) return "-";
+  if (Math.abs(numValue) >= 1000 && digits === 0) {
+    return Math.round(numValue).toLocaleString("en-US");
   }
-  return val.toLocaleString("en-US", {
+  return numValue.toLocaleString("en-US", {
     minimumFractionDigits: digits,
     maximumFractionDigits: digits,
   });
@@ -127,11 +127,7 @@ export function DesignInspectorPanel({
     const pay = Math.max(result.payload_mass_kg, 1);
     const totalDv = Math.max(result.delta_v_breakdown.total_delivered_dv_m_s, 1);
     const g0 = 9.80665;
-    const meanIsp =
-      result.stages.reduce(
-        (acc, s) => acc + s.isp_sizing_s * (s.delta_v_delivered_m_s / totalDv),
-        0
-      ) || 320;
+    const meanIsp = result.stages.reduce((acc, s) => acc + s.isp_sizing_s * (s.delta_v_delivered_m_s / totalDv), 0) || 320;
     const dvGrowthPerMs = (glow / (g0 * meanIsp)) * 0.92;
     const dvStepSi = unitSystem === "imperial" ? 30.48 : 100.0;
     const ispStepS = 10.0;
@@ -266,11 +262,11 @@ export function DesignInspectorPanel({
           { label: "T/W at Stage Ignition", getValue: (s) => fmtNum(s.tw0_ignition, 2) },
           {
             label: "T/W Before Booster Sep",
-            getValue: (s) => (s.tw_before_booster_sep != null ? fmtNum(s.tw_before_booster_sep, 2) : "-"),
+            getValue: (s) => (s.tw_before_booster_sep !== null && s.tw_before_booster_sep !== undefined ? fmtNum(s.tw_before_booster_sep, 2) : "-"),
           },
           {
             label: "T/W After Booster Sep",
-            getValue: (s) => (s.tw_after_booster_sep != null ? fmtNum(s.tw_after_booster_sep, 2) : "-"),
+            getValue: (s) => (s.tw_after_booster_sep !== null && s.tw_after_booster_sep !== undefined ? fmtNum(s.tw_after_booster_sep, 2) : "-"),
           },
           { label: "T/W at Core Burnout", getValue: (s) => fmtNum(s.tw_burnout, 2) },
         ],
@@ -290,11 +286,11 @@ export function DesignInspectorPanel({
           },
           {
             label: "  Boost Phase Delta-V",
-            getValue: (s) => (s.boost_phase_dv_m_s != null ? convV(s.boost_phase_dv_m_s) : "-"),
+            getValue: (s) => (s.boost_phase_dv_m_s !== null && s.boost_phase_dv_m_s !== undefined ? convV(s.boost_phase_dv_m_s) : "-"),
           },
           {
             label: "  Core-Only Phase Delta-V",
-            getValue: (s) => (s.core_only_dv_m_s != null ? convV(s.core_only_dv_m_s) : "-"),
+            getValue: (s) => (s.core_only_dv_m_s !== null && s.core_only_dv_m_s !== undefined ? convV(s.core_only_dv_m_s) : "-"),
           },
           {
             label: "Sizing Isp (s)",
@@ -302,7 +298,7 @@ export function DesignInspectorPanel({
           },
           {
             label: "Boost Phase Eff Isp (s)",
-            getValue: (s) => (s.boost_eff_isp_s != null ? `${s.boost_eff_isp_s.toFixed(1)} s` : "-"),
+            getValue: (s) => (s.boost_eff_isp_s !== null && s.boost_eff_isp_s !== undefined ? `${s.boost_eff_isp_s.toFixed(1)} s` : "-"),
           },
           { label: "Achieved Mass Ratio (MR)", getValue: (s) => fmtNum(s.mass_ratio, 3) },
         ],
@@ -312,17 +308,17 @@ export function DesignInspectorPanel({
         rows: [
           {
             label: "Strap-On Burn Time (s)",
-            getValue: (s) => (s.strapon_burn_time_s != null && s.strapon_burn_time_s > 0 ? `${s.strapon_burn_time_s.toFixed(1)} s` : "-"),
+            getValue: (s) => (s.strapon_burn_time_s !== null && s.strapon_burn_time_s !== undefined && s.strapon_burn_time_s > 0 ? `${s.strapon_burn_time_s.toFixed(1)} s` : "-"),
           },
           { label: "Core Liquid Burn Time (s)", getValue: (s) => `${s.burn_time_s.toFixed(1)} s` },
           {
             label: "Core Burn Margin After Sep (s)",
-            getValue: (s) => (s.core_burn_margin_s != null ? `${s.core_burn_margin_s.toFixed(1)} s` : "-"),
+            getValue: (s) => (s.core_burn_margin_s !== null && s.core_burn_margin_s !== undefined ? `${s.core_burn_margin_s.toFixed(1)} s` : "-"),
           },
           {
             label: "g @ Boost End (Unmargined / Margined)",
             getValue: (s) =>
-              s.accel_boost_end_unmargined_g != null
+              s.accel_boost_end_unmargined_g !== null && s.accel_boost_end_unmargined_g !== undefined
                 ? `${s.accel_boost_end_unmargined_g.toFixed(2)} / ${(s.accel_boost_end_margined_g ?? s.accel_boost_end_unmargined_g).toFixed(2)} g`
                 : "-",
           },
@@ -337,11 +333,11 @@ export function DesignInspectorPanel({
         title: "Propellant Tank Envelope & Mixture",
         rows: [
           { label: "Mixture Ratio (O/F)", getValue: (s) => fmtNum(s.of_ratio, 2) },
-          { label: `Oxidizer Mass (${mUnit})`, getValue: (s) => (s.ox_mass_kg != null ? convM(s.ox_mass_kg) : "-") },
-          { label: `Fuel Mass (${mUnit})`, getValue: (s) => (s.fuel_mass_kg != null ? convM(s.fuel_mass_kg) : "-") },
-          { label: `Oxidizer Volume (${volUnit})`, getValue: (s) => (s.ox_volume_m3 != null ? fmtNum(s.ox_volume_m3 * volFactor, 0) : "-") },
-          { label: `Fuel Volume (${volUnit})`, getValue: (s) => (s.fuel_volume_m3 != null ? fmtNum(s.fuel_volume_m3 * volFactor, 0) : "-") },
-          { label: `Bulk Prop Density (${densUnit})`, getValue: (s) => (s.bulk_density_kg_m3 != null ? fmtNum(s.bulk_density_kg_m3 * densFactor, 1) : "-") },
+          { label: `Oxidizer Mass (${mUnit})`, getValue: (s) => (s.ox_mass_kg !== null && s.ox_mass_kg !== undefined ? convM(s.ox_mass_kg) : "-") },
+          { label: `Fuel Mass (${mUnit})`, getValue: (s) => (s.fuel_mass_kg !== null && s.fuel_mass_kg !== undefined ? convM(s.fuel_mass_kg) : "-") },
+          { label: `Oxidizer Volume (${volUnit})`, getValue: (s) => (s.ox_volume_m3 !== null && s.ox_volume_m3 !== undefined ? fmtNum(s.ox_volume_m3 * volFactor, 0) : "-") },
+          { label: `Fuel Volume (${volUnit})`, getValue: (s) => (s.fuel_volume_m3 !== null && s.fuel_volume_m3 !== undefined ? fmtNum(s.fuel_volume_m3 * volFactor, 0) : "-") },
+          { label: `Bulk Prop Density (${densUnit})`, getValue: (s) => (s.bulk_density_kg_m3 !== null && s.bulk_density_kg_m3 !== undefined ? fmtNum(s.bulk_density_kg_m3 * densFactor, 1) : "-") },
         ],
       },
     ];
@@ -478,7 +474,7 @@ export function DesignInspectorPanel({
           </h4>
         </div>
         <div className="overflow-x-auto p-3">
-          <table className="w-full min-w-[680px] border-collapse text-left font-mono text-xs">
+          <table className="w-full min-w-table-sm border-collapse text-left font-mono text-xs">
             <thead>
               <tr className="border-b border-slate-700 text-sky-300">
                 <th className="py-1.5 pr-4">Parameter</th>
@@ -525,7 +521,7 @@ export function DesignInspectorPanel({
           </h4>
         </div>
         <div className="overflow-x-auto p-3">
-          <table className="w-full min-w-[680px] border-collapse text-left font-mono text-xs">
+          <table className="w-full min-w-table-sm border-collapse text-left font-mono text-xs">
             <thead>
               <tr className="border-b border-slate-700 text-sky-300">
                 <th className="py-1.5 pr-4">Engine Spec</th>
@@ -651,6 +647,7 @@ export function DesignInspectorPanel({
                   <td key={eng.id.value} className="px-3 py-1.5 text-right text-emerald-300">
                     {onInspectProvenance ? (
                       <button
+                        data-testid="inspector.engine_unit_cost"
                         type="button"
                         title={`Inspect source citations and basis year for ${eng.name.value} unit cost.`}
                         onClick={() =>

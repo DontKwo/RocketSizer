@@ -95,10 +95,7 @@ fn build_automatic_coords(
     if n_engines == 1 {
         return ("Pattern A: Single Center Engine".to_string(), vec![(0.0, 0.0)]);
     }
-    let max_footprint_diam_m = radii_list
-        .iter()
-        .map(|r| 2.0 * r.2)
-        .fold(0.0_f64, f64::max);
+    let max_footprint_diam_m = radii_list.iter().map(|r| 2.0 * r.2).fold(0.0_f64, f64::max);
 
     if n_engines == 33 {
         let mut coords = Vec::with_capacity(33);
@@ -205,10 +202,7 @@ pub fn solve_engine_circle_packing(
         } else {
             constraints.default_tvc_angle_deg
         };
-        let scaled_margin = constraints
-            .no_touch_margin_m
-            .min(0.08 * eng.nozzle_diameter_m)
-            .max(0.015);
+        let scaled_margin = constraints.no_touch_margin_m.min(0.08 * eng.nozzle_diameter_m).max(0.015);
         let mut eng_copy = eng.clone();
         eng_copy.tvc_angle_deg = effective_tvc_deg;
         let (noz_r_m, gim_r_m, foot_r_m) = calc_engine_radii(&eng_copy, constraints, scaled_margin);

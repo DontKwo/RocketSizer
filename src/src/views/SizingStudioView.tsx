@@ -23,6 +23,7 @@ import type {
   VehicleSizingResult,
 } from "../types/sizing";
 import { BaseLayoutView } from "../components/visualizers/BaseLayoutView";
+import { TOOLTIP_REGISTRY } from "../config/tooltipRegistry";
 import { RocketSchematic } from "../components/visualizers/RocketSchematic";
 import { DeltaVWaterfallChart, MassTreemapChart } from "../components/charts/TradeCharts";
 import { DesignInspectorPanel } from "../components/inspector/DesignInspectorPanel";
@@ -370,6 +371,7 @@ export function SizingStudioView({
           <button
             key={tab.id}
             id={`sizing_studio.subtab_${tab.id}`}
+            data-testid="sizing_studio.subtab"
             type="button"
             title={`Switch to ${tab.label}`}
             onClick={() => setSubTab(tab.id)}
@@ -423,7 +425,7 @@ export function SizingStudioView({
               <h2 className="text-xs font-semibold uppercase tracking-wide text-sky-300">
                 Single Config Evaluator
               </h2>
-              <p className="text-[11px] text-slate-400">
+              <p className="text-micro text-slate-400">
                 Evaluate one specific stage &amp; engine configuration
               </p>
             </div>
@@ -482,12 +484,14 @@ export function SizingStudioView({
           {fixedGlowMode && (
             <div className="flex items-end gap-2 rounded border border-sky-800 bg-slate-950 p-2">
               <div className="flex-1">
-                <label className="text-xs text-slate-300">Target GLOW ({mUnit})</label>
+                <label htmlFor="sizing_studio.target_glow" className="text-xs text-slate-300">Target GLOW ({mUnit})</label>
                 <input
                   id="sizing_studio.target_glow"
+                  aria-label="Target GLOW"
                   type="number"
                   min={5000}
                   step={5000}
+                  onWheel={(e) => e.currentTarget.blur()}
                   value={Math.round(convertFromSi(targetGlowKg, "mass", unitSystem))}
                   onChange={(e) => setTargetGlowKg(Math.max(5000, convertToSi(Number(e.target.value) || 50000, "mass", unitSystem)))}
                   className="input-field w-full font-mono text-xs"
@@ -507,7 +511,7 @@ export function SizingStudioView({
 
           <div className="grid grid-cols-2 gap-2.5">
             <div>
-              <label className="text-xs text-slate-300" title="Perigee altitude: Altitude of closest approach to Earth's surface. Must exceed 160 km to avoid immediate atmospheric decay.">
+              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.perigee_alt"]}>
                 Perigee Alt ({altUnit})
               </label>
               <input
@@ -515,7 +519,7 @@ export function SizingStudioView({
                 type="number"
                 min={50}
                 step={10}
-                title="Perigee altitude: Altitude of closest approach to Earth's surface. Must exceed 160 km to avoid immediate atmospheric decay."
+                title={TOOLTIP_REGISTRY["sizing_studio.perigee_alt"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Math.round(convertFromSi(orbitMetrics.perigeeAltM, "altitude", unitSystem))}
                 onChange={(e) => handlePerigeeChange(convertToSi(Number(e.target.value) || 0, "altitude", unitSystem))}
@@ -523,7 +527,7 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title="Apogee altitude: Farthest point from Earth's surface in the target orbit. Demands additional stage propellant energy.">
+              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.apogee_alt"]}>
                 Apogee Alt ({altUnit})
               </label>
               <input
@@ -531,7 +535,7 @@ export function SizingStudioView({
                 type="number"
                 min={50}
                 step={10}
-                title="Apogee altitude: Farthest point from Earth's surface in the target orbit. Demands additional stage propellant energy."
+                title={TOOLTIP_REGISTRY["sizing_studio.apogee_alt"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Math.round(convertFromSi(orbitMetrics.apogeeAltM, "altitude", unitSystem))}
                 onChange={(e) => handleApogeeChange(convertToSi(Number(e.target.value) || 0, "altitude", unitSystem))}
@@ -539,7 +543,7 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title="Orbital eccentricity: 0.0 is circular, 0 < e < 1 is elliptical. Derived from apogee and perigee radii.">
+              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.eccentricity"]}>
                 Eccentricity (e)
               </label>
               <input
@@ -548,7 +552,7 @@ export function SizingStudioView({
                 min={0}
                 max={0.94}
                 step={0.001}
-                title="Orbital eccentricity: 0.0 is circular, 0 < e < 1 is elliptical. Derived from apogee and perigee radii."
+                title={TOOLTIP_REGISTRY["sizing_studio.eccentricity"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Number(orbitMetrics.eccentricity.toFixed(4))}
                 onChange={(e) => handleEccentricityChange(Number(e.target.value) || 0)}
@@ -556,7 +560,7 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title="Orbital inclination in degrees relative to the equator. Determines ground track latitude coverage.">
+              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.inclination"]}>
                 Inclination (deg)
               </label>
               <input
@@ -565,7 +569,7 @@ export function SizingStudioView({
                 min={0}
                 max={180}
                 step={0.1}
-                title="Orbital inclination in degrees relative to the equator. Determines ground track latitude coverage."
+                title={TOOLTIP_REGISTRY["sizing_studio.inclination"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Number(config.orbit.inclination_deg.toFixed(1))}
                 onChange={(e) => onChangeConfig({ ...config, orbit: { ...config.orbit, preset: "custom", inclination_deg: Math.min(180, Math.max(0, Number(e.target.value) || 0)) } })}
@@ -573,7 +577,7 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title="Launch site latitude in degrees. Launches due east capture Earth's peripheral rotational velocity.">
+              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.launch_lat"]}>
                 Launch Lat (deg)
               </label>
               <input
@@ -582,7 +586,7 @@ export function SizingStudioView({
                 min={-90}
                 max={90}
                 step={0.1}
-                title="Launch site latitude in degrees. Launches due east capture Earth's peripheral rotational velocity."
+                title={TOOLTIP_REGISTRY["sizing_studio.launch_lat"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Number(config.orbit.launch_latitude_deg.toFixed(1))}
                 onChange={(e) => onChangeConfig({ ...config, orbit: { ...config.orbit, preset: "custom", launch_latitude_deg: Math.min(90, Math.max(-90, Number(e.target.value) || 0)) } })}
@@ -590,7 +594,7 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title="Target payload mass delivered into the target orbit. Automatically updates heritage limits and envelopes when auto-defaults is enabled.">
+              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.payload_mass"]}>
                 Payload ({mUnit})
               </label>
               <input
@@ -598,7 +602,7 @@ export function SizingStudioView({
                 type="number"
                 min={100}
                 step={250}
-                title="Target payload mass delivered into the target orbit. Automatically updates heritage limits and envelopes when auto-defaults is enabled."
+                title={TOOLTIP_REGISTRY["sizing_studio.payload_mass"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Math.round(convertFromSi(config.payload_mass_kg, "mass", unitSystem))}
                 onChange={(e) => {
@@ -659,14 +663,14 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title="Usable diameter of the payload compartment inside the protective fairing.">
+              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.payload_dia"]}>
                 Payload Dia ({lenUnit})
               </label>
               <input
                 id="sizing_studio.payload_dia"
                 type="number"
                 step={0.1}
-                title="Usable diameter of the payload compartment inside the protective fairing."
+                title={TOOLTIP_REGISTRY["sizing_studio.payload_dia"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Number(convertFromSi(config.payload_diameter_m, "length", unitSystem).toFixed(2))}
                 onChange={(e) => onChangeConfig({ ...config, payload_diameter_m: Math.max(0.5, convertToSi(Number(e.target.value) || 1, "length", unitSystem)) })}
@@ -674,7 +678,7 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title="Extra velocity budget reserve added on top of ideal orbital velocity plus ascent losses.">
+              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.dv_margin_pct"]}>
                 Delta-V Margin (%)
               </label>
               <input
@@ -683,7 +687,7 @@ export function SizingStudioView({
                 min={0}
                 max={25}
                 step={0.5}
-                title="Percentage margin added to total required mission delta-V (default 2.5%)."
+                title={TOOLTIP_REGISTRY["sizing_studio.dv_margin_pct"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Number((config.orbit.dv_margin_pct ?? 2.5).toFixed(1))}
                 onChange={(e) =>
@@ -696,14 +700,14 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title="First stage core structural diameter, setting frontal aerodynamic area and rocket base packaging area.">
+              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.core_dia"]}>
                 Core Dia ({lenUnit})
               </label>
               <input
                 id="sizing_studio.core_dia"
                 type="number"
                 step={0.1}
-                title="First stage core structural diameter, setting frontal aerodynamic area and rocket base packaging area."
+                title={TOOLTIP_REGISTRY["sizing_studio.core_dia"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Number(convertFromSi(config.core_diameter_m, "length", unitSystem).toFixed(2))}
                 onChange={(e) => { setCustomPlacements(null); onChangeConfig({ ...config, core_diameter_m: Math.max(1.0, convertToSi(Number(e.target.value) || 1, "length", unitSystem)) }); }}
@@ -740,7 +744,7 @@ export function SizingStudioView({
                   type="button"
                   onClick={() => setShowRubberGuide((v) => !v)}
                   title="Explain the propulsion scaling laws, chamber pressure effects, and mass scaling exponents used for rubber engines."
-                  className="inline-flex items-center gap-1 rounded border border-sky-500/50 bg-sky-950/60 px-2 py-0.5 text-[11px] font-semibold text-sky-200 hover:bg-sky-900/60"
+                  className="inline-flex items-center gap-1 rounded border border-sky-500/50 bg-sky-950/60 px-2 py-0.5 text-micro font-semibold text-sky-200 hover:bg-sky-900/60"
                 >
                   {showRubberGuide ? "Hide Tutorial" : "? What is a Rubber Engine?"}
                 </button>
@@ -752,7 +756,7 @@ export function SizingStudioView({
                   <p>
                     A <em>&quot;rubber engine&quot;</em> is an aerospace conceptual design methodology that parametrically resizes a proven baseline liquid propulsion system up or down while maintaining identical propellant chemistry, thermodynamic cycle, and expansion physics.
                   </p>
-                  <ul className="list-disc pl-4 space-y-1 text-[11px] text-slate-300">
+                  <ul className="list-disc pl-4 space-y-1 text-micro text-slate-300">
                     <li><strong>Mass Flow Rate:</strong> Scales proportionally with target vacuum thrust: <code>&dot;m = &dot;m_ref &times; (F / F_ref)</code>.</li>
                     <li><strong>Throat Area &amp; Nozzle Exit:</strong> Governed by 1D isentropic gas dynamics: <code>A_t = (&dot;m &times; c*) / p_c</code>. Increased chamber pressure reduces throat diameter for a given thrust.</li>
                     <li><strong>Engine Dry Mass:</strong> Follows empirical turbomachinery scaling: <code>M_dry = M_ref &times; (F / F_ref)^0.85 &times; (p_c / p_c,ref)^-0.15</code>.</li>
@@ -763,8 +767,8 @@ export function SizingStudioView({
 
               <div className="grid grid-cols-2 gap-2">
                 <div>
-                  <label className="text-xs text-slate-300">Reference Engine</label>
-                  <select id="sizing_studio.rubber_ref" value={rubberRefId} onChange={(e) => setRubberRefId(e.target.value)} className="input-field w-full text-xs">
+                  <label htmlFor="sizing_studio.rubber_ref" className="text-xs text-slate-300">Reference Engine</label>
+                  <select id="sizing_studio.rubber_ref" aria-label="Reference Engine" value={rubberRefId} onChange={(e) => setRubberRefId(e.target.value)} className="input-field w-full text-xs">
                     {engines.filter((e) => e.propulsion_type.value === "liquid").map((e) => (
                       <option key={e.id.value} value={e.id.value}>
                         {e.name.value} ({convertFromSi(e.thrust_vac_n.value, "force", unitSystem).toFixed(0)} {forceUnit})
@@ -773,8 +777,8 @@ export function SizingStudioView({
                   </select>
                 </div>
                 <div>
-                  <label className="text-xs text-slate-300">Assign To Stage</label>
-                  <select id="sizing_studio.rubber_target_stage" value={rubberTargetStageIdx} onChange={(e) => setRubberTargetStageIdx(Number(e.target.value))} className="input-field w-full text-xs">
+                  <label htmlFor="sizing_studio.rubber_target_stage" className="text-xs text-slate-300">Assign To Stage</label>
+                  <select id="sizing_studio.rubber_target_stage" aria-label="Assign To Stage" value={rubberTargetStageIdx} onChange={(e) => setRubberTargetStageIdx(Number(e.target.value))} className="input-field w-full text-xs">
                     {config.stages.map((st, idx) => (
                       <option key={st.stage_number} value={idx}>
                         Stage {st.stage_number}
@@ -783,9 +787,10 @@ export function SizingStudioView({
                   </select>
                 </div>
                 <div>
-                  <label className="text-xs text-slate-300">Target Vac Thrust ({forceUnit})</label>
+                  <label htmlFor="sizing_studio.rubber_thrust" className="text-xs text-slate-300">Target Vac Thrust ({forceUnit})</label>
                   <input
                     id="sizing_studio.rubber_thrust"
+                    aria-label="Target Vacuum Thrust"
                     type="number"
                     min={10}
                     step={50}
@@ -796,9 +801,10 @@ export function SizingStudioView({
                   />
                 </div>
                 <div>
-                  <label className="text-xs text-slate-300">Chamber Pressure ({pressUnit})</label>
+                  <label htmlFor="sizing_studio.rubber_pc" className="text-xs text-slate-300">Chamber Pressure ({pressUnit})</label>
                   <input
                     id="sizing_studio.rubber_pc"
+                    aria-label="Chamber Pressure"
                     type="number"
                     min={10}
                     step={10}
@@ -810,10 +816,10 @@ export function SizingStudioView({
                 </div>
               </div>
               <div className="flex justify-end gap-2">
-                <button id="sizing_studio.rubber_cancel" title="Cancel Parametric Rubber Engine creation and close modal" type="button" onClick={() => setShowRubberModal(false)} className="btn-secondary px-2 py-1 text-xs">
+                <button id="sizing_studio.rubber_cancel" title={TOOLTIP_REGISTRY["sizing_studio.rubber_cancel"]} type="button" onClick={() => setShowRubberModal(false)} className="btn-secondary px-2 py-1 text-xs">
                   Cancel
                 </button>
-                <button id="sizing_studio.rubber_apply" title="Create scaled rubber engine and assign it to this stage" type="button" onClick={() => void handleApplyRubberEngine()} className="btn-primary px-2 py-1 text-xs">
+                <button id="sizing_studio.rubber_apply" title={TOOLTIP_REGISTRY["sizing_studio.rubber_apply"]} type="button" onClick={() => void handleApplyRubberEngine()} className="btn-primary px-2 py-1 text-xs">
                   Create &amp; Assign Engine
                 </button>
               </div>
@@ -823,12 +829,12 @@ export function SizingStudioView({
           <div className="space-y-2">
             {config.stages.map((st, idx) => (
               <div key={st.stage_number} className="rounded border border-slate-800 bg-slate-950/60 p-2">
-                <div className="mb-1 flex items-center justify-between text-[11px] font-semibold text-slate-200">
+                <div className="mb-1 flex items-center justify-between text-micro font-semibold text-slate-200">
                   <span>Stage {st.stage_number}</span>
                   <span className="font-mono text-slate-400">dV share {(st.delta_v_split_frac * 100).toFixed(0)}%</span>
                 </div>
                 <div className="grid grid-cols-2 gap-1.5">
-                  <select data-testid="sizing_studio.stage_engine" value={st.engine_id} onChange={(e) => handleStageUpdate(idx, { engine_id: e.target.value })} className="input-field w-full text-[11px]">
+                  <select data-testid="sizing_studio.stage_engine" aria-label={`Stage ${st.stage_number} Engine`} value={st.engine_id} onChange={(e) => handleStageUpdate(idx, { engine_id: e.target.value })} className="input-field w-full text-micro">
                     {allEngines.map((e) => (
                       <option key={e.id.value} value={e.id.value}>
                         {e.name.value} ({formatPropellant(e.propellant.value)})
@@ -837,15 +843,15 @@ export function SizingStudioView({
                   </select>
                   <div className="flex items-center gap-1">
                     <span className="text-xs text-slate-300">Qty</span>
-                    <input data-testid="sizing_studio.stage_count" type="number" min={1} max={35} onWheel={(e) => e.currentTarget.blur()} value={st.engine_count} onChange={(e) => handleStageUpdate(idx, { engine_count: Math.max(1, Number(e.target.value) || 1) })} className="input-field w-full font-mono text-xs" />
+                    <input data-testid="sizing_studio.stage_count" aria-label={`Stage ${st.stage_number} Engine Count`} type="number" min={1} max={35} onWheel={(e) => e.currentTarget.blur()} value={st.engine_count} onChange={(e) => handleStageUpdate(idx, { engine_count: Math.max(1, Number(e.target.value) || 1) })} className="input-field w-full font-mono text-xs" />
                   </div>
-                  <select data-testid="sizing_studio.stage_material" value={st.tank_material} onChange={(e) => handleStageUpdate(idx, { tank_material: e.target.value as TankMaterialPreset })} className="input-field w-full text-[11px]">
+                  <select data-testid="sizing_studio.stage_material" aria-label={`Stage ${st.stage_number} Tank Material`} value={st.tank_material} onChange={(e) => handleStageUpdate(idx, { tank_material: e.target.value as TankMaterialPreset })} className="input-field w-full text-micro">
                     <option value="al_li2195">Al-Li 2195</option>
                     <option value="cfrp_composite">CFRP Composite</option>
                     <option value="stainless304_l">304L Stainless</option>
                     <option value="titanium_ti6_al4_v">Ti-6Al-4V</option>
                   </select>
-                  <select data-testid="sizing_studio.stage_recovery" value={st.recovery_mode} onChange={(e) => handleStageUpdate(idx, { recovery_mode: e.target.value as RecoveryMode })} className="input-field w-full text-[11px]">
+                  <select data-testid="sizing_studio.stage_recovery" aria-label={`Stage ${st.stage_number} Recovery Mode`} value={st.recovery_mode} onChange={(e) => handleStageUpdate(idx, { recovery_mode: e.target.value as RecoveryMode })} className="input-field w-full text-micro">
                     <option value="expendable">Expendable</option>
                     <option value="downrange_landing_asds">Downrange ASDS</option>
                     <option value="return_to_launch_site_rtls">RTLS Propulsive</option>
@@ -858,16 +864,16 @@ export function SizingStudioView({
 
           <div className="grid grid-cols-2 gap-2 pt-1">
             <div>
-              <label className="text-[11px] text-slate-400">Strap-On Boosters</label>
-              <select id="sizing_studio.booster_count" value={config.booster_count} onChange={(e) => onChangeConfig({ ...config, booster_count: Number(e.target.value) })} className="input-field w-full text-xs">
+              <label htmlFor="sizing_studio.booster_count" className="text-micro text-slate-400">Strap-On Boosters</label>
+              <select id="sizing_studio.booster_count" aria-label="Strap-On Boosters" value={config.booster_count} onChange={(e) => onChangeConfig({ ...config, booster_count: Number(e.target.value) })} className="input-field w-full text-xs">
                 <option value={0}>0 Boosters</option>
                 <option value={2}>2 Boosters</option>
                 <option value={4}>4 Boosters</option>
               </select>
             </div>
             <div>
-              <label className="text-[11px] text-slate-400">Booster Motor</label>
-              <select id="sizing_studio.booster_engine" value={config.booster_engine_id ?? ""} disabled={config.booster_count === 0} onChange={(e) => onChangeConfig({ ...config, booster_engine_id: e.target.value || null })} className="input-field w-full text-xs">
+              <label htmlFor="sizing_studio.booster_engine" className="text-micro text-slate-400">Booster Motor</label>
+              <select id="sizing_studio.booster_engine" aria-label="Booster Motor" value={config.booster_engine_id ?? ""} disabled={config.booster_count === 0} onChange={(e) => onChangeConfig({ ...config, booster_engine_id: e.target.value || null })} className="input-field w-full text-xs">
                 <option value="">None</option>
                 {allEngines.map((e) => (
                   <option key={e.id.value} value={e.id.value}>
@@ -877,35 +883,36 @@ export function SizingStudioView({
               </select>
             </div>
             <div>
-              <label className="text-[11px] text-slate-400">Staging Architecture</label>
-              <select id="sizing_studio.staging_mode" value={config.staging_mode} onChange={(e) => onChangeConfig({ ...config, staging_mode: e.target.value as StagingArchitectureMode })} className="input-field w-full text-xs">
+              <label htmlFor="sizing_studio.staging_mode" className="text-micro text-slate-400">Staging Architecture</label>
+              <select id="sizing_studio.staging_mode" aria-label="Staging Architecture" value={config.staging_mode} onChange={(e) => onChangeConfig({ ...config, staging_mode: e.target.value as StagingArchitectureMode })} className="input-field w-full text-xs">
                 <option value="cold_pneumatic_ullage">Cold + Ullage</option>
                 <option value="hot_staging_vented_ring">Hot-Staging Ring</option>
               </select>
             </div>
             <div>
-              <label className="text-[11px] text-slate-400">Cryo / Fairing</label>
-              <select id="sizing_studio.fairing_profile" value={config.fairing_profile} onChange={(e) => onChangeConfig({ ...config, fairing_profile: e.target.value as FairingProfile })} className="input-field w-full text-xs">
+              <label htmlFor="sizing_studio.fairing_profile" className="text-micro text-slate-400">Cryo / Fairing</label>
+              <select id="sizing_studio.fairing_profile" aria-label="Cryo / Fairing" value={config.fairing_profile} onChange={(e) => onChangeConfig({ ...config, fairing_profile: e.target.value as FairingProfile })} className="input-field w-full text-xs">
                 <option value="von_karman">Von Karman</option>
                 <option value="tangent_ogive">Tangent Ogive</option>
                 <option value="biconic">Biconic</option>
               </select>
             </div>
             <div>
-              <label className="text-[11px] text-slate-400">Propellant State</label>
-              <select id="sizing_studio.cryo_state" value={config.cryo_state} onChange={(e) => onChangeConfig({ ...config, cryo_state: e.target.value as CryoStateMode })} className="input-field w-full text-xs">
+              <label htmlFor="sizing_studio.cryo_state" className="text-micro text-slate-400">Propellant State</label>
+              <select id="sizing_studio.cryo_state" aria-label="Propellant State" value={config.cryo_state} onChange={(e) => onChangeConfig({ ...config, cryo_state: e.target.value as CryoStateMode })} className="input-field w-full text-xs">
                 <option value="standard_boiling">Standard Boiling</option>
                 <option value="subcooled_densified">Subcooled Densified</option>
               </select>
             </div>
             {config.stages.length === 2 ? (
               <div>
-                <div className="flex justify-between text-[11px] text-slate-400">
+                <div className="flex justify-between text-micro text-slate-400">
                   <span>S1 dV Split: {(s1Stage?.delta_v_split_frac * 100 || 38).toFixed(0)}%</span>
                   <span>S2: {((1 - (s1Stage?.delta_v_split_frac || 0.38)) * 100).toFixed(0)}%</span>
                 </div>
                 <input
                   id="sizing_studio.s1_dv_split"
+                  aria-label="Stage 1 Delta-V Split"
                   type="range"
                   min={20}
                   max={65}
@@ -925,7 +932,7 @@ export function SizingStudioView({
               </div>
             ) : (
               <div className="space-y-1.5 col-span-2">
-                <div className="flex justify-between text-[11px] text-slate-300 font-semibold">
+                <div className="flex justify-between text-micro text-slate-300 font-semibold">
                   <span>Stage Delta-V Split Budget (3-Stage)</span>
                   <span className="font-mono text-xs text-sky-300">
                     S1: {(config.stages[0]?.delta_v_split_frac * 100).toFixed(0)}% | S2: {(config.stages[1]?.delta_v_split_frac * 100).toFixed(0)}% | S3: {(config.stages[2]?.delta_v_split_frac * 100).toFixed(0)}%
@@ -933,23 +940,25 @@ export function SizingStudioView({
                 </div>
                 <div className="grid grid-cols-3 gap-2">
                   <div>
-                    <label className="text-xs text-slate-400">S1 Boost Split (%)</label>
+                    <label htmlFor="sizing_studio.s1_split_input" className="text-xs text-slate-400">S1 Boost Split (%)</label>
                     <input
                       id="sizing_studio.s1_split_input"
+                      aria-label="Stage 1 Boost Split (%)"
                       type="number"
                       min={15}
                       max={60}
                       step={1}
+                      onWheel={(e) => e.currentTarget.blur()}
                       value={Math.round(config.stages[0]?.delta_v_split_frac * 100)}
                       onChange={(e) => {
-                        const val = Math.max(0.15, Math.min(0.60, Number(e.target.value) / 100));
-                        const remain = 1.0 - val;
+                        const splitFrac = Math.max(0.15, Math.min(0.60, Number(e.target.value) / 100));
+                        const remain = 1.0 - splitFrac;
                         const s2 = remain * 0.60;
                         const s3 = remain * 0.40;
                         onChangeConfig({
                           ...config,
                           stages: config.stages.map((st, idx) =>
-                            idx === 0 ? { ...st, delta_v_split_frac: val } : idx === 1 ? { ...st, delta_v_split_frac: s2 } : { ...st, delta_v_split_frac: s3 }
+                            idx === 0 ? { ...st, delta_v_split_frac: splitFrac } : idx === 1 ? { ...st, delta_v_split_frac: s2 } : { ...st, delta_v_split_frac: s3 }
                           ),
                         });
                       }}
@@ -957,22 +966,24 @@ export function SizingStudioView({
                     />
                   </div>
                   <div>
-                    <label className="text-xs text-slate-400">S2 Split (%)</label>
+                    <label htmlFor="sizing_studio.s2_split_input" className="text-xs text-slate-400">S2 Split (%)</label>
                     <input
                       id="sizing_studio.s2_split_input"
+                      aria-label="Stage 2 Split (%)"
                       type="number"
                       min={15}
                       max={65}
                       step={1}
+                      onWheel={(e) => e.currentTarget.blur()}
                       value={Math.round(config.stages[1]?.delta_v_split_frac * 100)}
                       onChange={(e) => {
-                        const val = Math.max(0.15, Math.min(0.65, Number(e.target.value) / 100));
+                        const splitFrac = Math.max(0.15, Math.min(0.65, Number(e.target.value) / 100));
                         const s1 = config.stages[0].delta_v_split_frac;
-                        const s3 = Math.max(0.10, 1.0 - s1 - val);
+                        const s3 = Math.max(0.10, 1.0 - s1 - splitFrac);
                         onChangeConfig({
                           ...config,
                           stages: config.stages.map((st, idx) =>
-                            idx === 1 ? { ...st, delta_v_split_frac: val } : idx === 2 ? { ...st, delta_v_split_frac: s3 } : st
+                            idx === 1 ? { ...st, delta_v_split_frac: splitFrac } : idx === 2 ? { ...st, delta_v_split_frac: s3 } : st
                           ),
                         });
                       }}
@@ -980,22 +991,24 @@ export function SizingStudioView({
                     />
                   </div>
                   <div>
-                    <label className="text-xs text-slate-400">S3 Split (%)</label>
+                    <label htmlFor="sizing_studio.s3_split_input" className="text-xs text-slate-400">S3 Split (%)</label>
                     <input
                       id="sizing_studio.s3_split_input"
+                      aria-label="Stage 3 Split (%)"
                       type="number"
                       min={10}
                       max={50}
                       step={1}
+                      onWheel={(e) => e.currentTarget.blur()}
                       value={Math.round(config.stages[2]?.delta_v_split_frac * 100)}
                       onChange={(e) => {
-                        const val = Math.max(0.10, Math.min(0.50, Number(e.target.value) / 100));
+                        const splitFrac = Math.max(0.10, Math.min(0.50, Number(e.target.value) / 100));
                         const s1 = config.stages[0].delta_v_split_frac;
-                        const s2 = Math.max(0.15, 1.0 - s1 - val);
+                        const s2 = Math.max(0.15, 1.0 - s1 - splitFrac);
                         onChangeConfig({
                           ...config,
                           stages: config.stages.map((st, idx) =>
-                            idx === 2 ? { ...st, delta_v_split_frac: val } : idx === 1 ? { ...st, delta_v_split_frac: s2 } : st
+                            idx === 2 ? { ...st, delta_v_split_frac: splitFrac } : idx === 1 ? { ...st, delta_v_split_frac: s2 } : st
                           ),
                         });
                       }}
@@ -1009,7 +1022,7 @@ export function SizingStudioView({
 
           <div className="grid grid-cols-2 gap-2 border-t border-slate-800 pt-2">
             <div>
-              <label className="text-xs text-slate-300" title="Expected operational flights per reusable booster core before hardware retirement.">
+              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.expected_reuses"]}>
                 Reuses per Booster
               </label>
               <input
@@ -1017,7 +1030,7 @@ export function SizingStudioView({
                 type="number"
                 min={1}
                 max={100}
-                title="Expected operational flights per reusable booster core before hardware retirement."
+                title={TOOLTIP_REGISTRY["sizing_studio.expected_reuses"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={config.expected_reuses}
                 onChange={(e) => onChangeConfig({ ...config, expected_reuses: Math.max(1, Number(e.target.value) || 1) })}
@@ -1025,7 +1038,7 @@ export function SizingStudioView({
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300" title="Mass growth contingency allowance applied to all dry stage structures per AIAA S-120 standards.">
+              <label className="text-xs text-slate-300" title={TOOLTIP_REGISTRY["sizing_studio.mass_margin"]}>
                 Mass Margin (%)
               </label>
               <input
@@ -1034,7 +1047,7 @@ export function SizingStudioView({
                 min={0}
                 max={60}
                 step={1}
-                title="Mass growth contingency allowance applied to all dry stage structures per AIAA S-120 standards."
+                title={TOOLTIP_REGISTRY["sizing_studio.mass_margin"]}
                 onWheel={(e) => e.currentTarget.blur()}
                 value={Math.round((config.mass_margin_frac ?? 0.25) * 100)}
                 onChange={(e) => onChangeConfig({ ...config, mass_margin_frac: Math.min(0.6, Math.max(0, (Number(e.target.value) || 0) / 100)) })}
@@ -1045,14 +1058,14 @@ export function SizingStudioView({
 
           <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
             <label
-              className="flex items-center gap-1.5 text-[11px] text-slate-300 cursor-pointer"
+              className="flex items-center gap-1.5 text-micro text-slate-300 cursor-pointer"
               title="Strictly verifies that all stage engines fit inside the core base skirt diameter without overlapping or nozzle TVC gimbal collisions."
             >
               <input id="sizing_studio.enforce_packing" type="checkbox" checked={config.constraints.enforce_base_packing} onChange={(e) => onChangeConfig({ ...config, constraints: { ...config.constraints, enforce_base_packing: e.target.checked } })} />
               Enforce Base Packing
             </label>
             <label
-              className="flex items-center gap-1.5 text-[11px] text-slate-300 cursor-pointer"
+              className="flex items-center gap-1.5 text-micro text-slate-300 cursor-pointer"
               title="Eliminates heavy helium COPV bottles by heating propellant in engine heat exchangers to pressurize propellant tanks autogenously."
             >
               <input id="sizing_studio.pressurization_toggle" type="checkbox" checked={s1Stage?.pressurization === "autogenous"} onChange={(e) => { const mode: PressurizationMode = e.target.checked ? "autogenous" : "helium_copv"; onChangeConfig({ ...config, stages: config.stages.map((st) => ({ ...st, pressurization: mode })) }); }} />
@@ -1240,7 +1253,7 @@ export function SizingStudioView({
               </div>
 
               {result.violation_messages.length > 0 && (
-                <div className="mt-2 rounded border border-rose-800 bg-rose-950/50 p-2 text-[11px] text-rose-300">
+                <div className="mt-2 rounded border border-rose-800 bg-rose-950/50 p-2 text-micro text-rose-300">
                   <div className="font-semibold">Constraint Violations:</div>
                   <ul className="list-disc pl-4">
                     {result.violation_messages.map((msg, idx) => (
