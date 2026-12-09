@@ -38,6 +38,8 @@ RocketSizer is an aerospace engineering workstation for rapid launch vehicle arc
 
 ## 2. System Architecture & Tech Stack
 
+The desktop build is a single Rust binary. It serves the embedded UI over HTTP on 127.0.0.1 and opens it in an app-mode window of the installed Chromium-based browser. It does not use the Tauri runtime; the `src-tauri` folder name and the `#[tauri::command]` attributes are historical and the attribute expands to nothing.
+
 ```
 +---------------------------------------------------------------------------------+
 |                                Tauri v2 Shell                                   |

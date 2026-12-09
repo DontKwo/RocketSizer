@@ -11,8 +11,8 @@ Operational invariants and architecture summary for `RocketSizer`.
 ## Verification Commands
 
 - Rust core tests & self-test: `cargo test --manifest-path src-tauri/Cargo.toml`
-- Frontend TypeScript check & build: `cd src && npx tsc --noEmit && npm run build`
-- Strict lint & link check: `claudemd_linter.py . --level strict --full` and `link_checker.py .`
+- Frontend TypeScript check & desktop bundle: `cd src && npx tsc --noEmit && npm run build:desktop`
+- Strict lint & link check: `ai_linter.py . --level strict --full` and `link_checker.py .`
 
 ## Coding & Documentation Rules
 

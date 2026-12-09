@@ -7,6 +7,17 @@ export default defineConfig({
   server: {
     port: 5173,
     strictPort: true,
+    proxy: {
+      "/api": {
+        target: "http://127.0.0.1:1420", // noqa: 26
+        changeOrigin: true,
+        configure: (proxy): void => {
+          proxy.on("proxyReq", (proxyReq): void => {
+            proxyReq.setHeader("origin", "http://127.0.0.1:1420"); // noqa: 26
+          });
+        },
+      },
+    },
   },
   build: {
     outDir: process.env.VITE_OUT_DIR || "dist-pages",
