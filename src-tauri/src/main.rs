@@ -281,7 +281,15 @@ fn dispatch_api(cmd: &str, body: &str) -> Result<String, String> {
     }
 }
 
-fn read_http_request(stream: &mut TcpStream) -> Option<(String, String, String)> {
+struct ParsedHttpRequest {
+    method: String,
+    path: String,
+    body: String,
+    host: Option<String>,
+    origin: Option<String>,
+}
+
+fn read_http_request(stream: &mut TcpStream) -> Option<ParsedHttpRequest> {
     let mut buffer = Vec::new();
     let mut chunk = [0_u8; 4096];
     let header_end;
@@ -308,10 +316,18 @@ fn read_http_request(stream: &mut TcpStream) -> Option<(String, String, String)>
     let path = parts.next()?.split('?').next()?.to_string();
 
     let mut content_length = 0_usize;
+    let mut host: Option<String> = None;
+    let mut origin: Option<String> = None;
     for line in lines {
         if let Some((k, v)) = line.split_once(':') {
-            if k.trim().eq_ignore_ascii_case("content-length") {
-                content_length = v.trim().parse::<usize>().unwrap_or(0);
+            let trimmed_key = k.trim();
+            let trimmed_val = v.trim();
+            if trimmed_key.eq_ignore_ascii_case("content-length") {
+                content_length = trimmed_val.parse::<usize>().unwrap_or(0);
+            } else if trimmed_key.eq_ignore_ascii_case("host") {
+                host = Some(trimmed_val.to_string());
+            } else if trimmed_key.eq_ignore_ascii_case("origin") {
+                origin = Some(trimmed_val.to_string());
             }
         }
     }
@@ -326,12 +342,18 @@ fn read_http_request(stream: &mut TcpStream) -> Option<(String, String, String)>
 
     let body_slice = &buffer[header_end..buffer.len().min(header_end + content_length)];
     let body = String::from_utf8_lossy(body_slice).to_string();
-    Some((method, path, body))
+    Some(ParsedHttpRequest {
+        method,
+        path,
+        body,
+        host,
+        origin,
+    })
 }
 
 fn write_http_response(stream: &mut TcpStream, status: &str, content_type: &str, body: &str) {
     let headers = format!(
-        "HTTP/1.1 {status}\r\nContent-Type: {content_type}\r\nContent-Length: {}\r\nConnection: close\r\nAccess-Control-Allow-Origin: *\r\n\r\n",
+        "HTTP/1.1 {status}\r\nContent-Type: {content_type}\r\nContent-Length: {}\r\nConnection: close\r\n\r\n",
         body.len()
     );
     let _ = stream.write_all(headers.as_bytes());
@@ -339,10 +361,39 @@ fn write_http_response(stream: &mut TcpStream, status: &str, content_type: &str,
     let _ = stream.flush();
 }
 
+fn is_allowed_host(host: Option<&str>, port: u16) -> bool {
+    let loopback_v4 = format!("127.0.0.1:{port}");
+    let loopback_name = format!("localhost:{port}");
+    matches!(host, Some(val) if val.eq_ignore_ascii_case(&loopback_v4) || val.eq_ignore_ascii_case(&loopback_name))
+}
+
+fn is_allowed_origin(origin: Option<&str>, port: u16) -> bool {
+    match origin {
+        None => true,
+        Some(val) => {
+            let loopback_v4 = format!("http://127.0.0.1:{port}"); // noqa: 26
+            let loopback_name = format!("http://localhost:{port}"); // noqa: 26
+            val.eq_ignore_ascii_case(&loopback_v4) || val.eq_ignore_ascii_case(&loopback_name)
+        }
+    }
+}
+
 fn handle_client(mut stream: TcpStream, lifecycle: Option<&Arc<ServerLifecycle>>) {
-    let Some((method, path, body)) = read_http_request(&mut stream) else {
+    let Some(req) = read_http_request(&mut stream) else {
         return;
     };
+    let port = stream.local_addr().map(|addr| addr.port()).unwrap_or(0);
+    if !is_allowed_host(req.host.as_deref(), port) {
+        write_http_response(&mut stream, "403 Forbidden", "text/plain", "forbidden host");
+        return;
+    }
+    if !is_allowed_origin(req.origin.as_deref(), port) {
+        write_http_response(&mut stream, "403 Forbidden", "text/plain", "forbidden origin");
+        return;
+    }
+    let method = req.method;
+    let path = req.path;
+    let body = req.body;
 
     if method == "OPTIONS" {
         write_http_response(&mut stream, "204 No Content", "text/plain", "");
@@ -376,7 +427,7 @@ fn handle_client(mut stream: TcpStream, lifecycle: Option<&Arc<ServerLifecycle>>
 
     if method == "GET" && path == "/favicon.ico" {
         let headers = format!(
-            "HTTP/1.1 200 OK\r\nContent-Type: image/x-icon\r\nContent-Length: {}\r\nConnection: close\r\nAccess-Control-Allow-Origin: *\r\n\r\n",
+            "HTTP/1.1 200 OK\r\nContent-Type: image/x-icon\r\nContent-Length: {}\r\nConnection: close\r\n\r\n",
             APP_ICON_ICO.len()
         );
         let _ = stream.write_all(headers.as_bytes());
@@ -394,7 +445,7 @@ fn handle_client(mut stream: TcpStream, lifecycle: Option<&Arc<ServerLifecycle>>
             || path == "/icon-512.png")
     {
         let headers = format!(
-            "HTTP/1.1 200 OK\r\nContent-Type: image/png\r\nContent-Length: {}\r\nConnection: close\r\nAccess-Control-Allow-Origin: *\r\n\r\n",
+            "HTTP/1.1 200 OK\r\nContent-Type: image/png\r\nContent-Length: {}\r\nConnection: close\r\n\r\n",
             APP_ICON_PNG.len()
         );
         let _ = stream.write_all(headers.as_bytes());
@@ -606,7 +657,7 @@ fn shutdown_existing_instance(port: u16) {
     if let Ok(mut stream) = TcpStream::connect_timeout(&addr, Duration::from_millis(150)) {
         let body = "{\"immediate\":true}";
         let req = format!(
-            "POST /api/shutdown HTTP/1.1\r\nHost: 127.0.0.1\r\nContent-Type: application/json\r\nContent-Length: {}\r\nConnection: close\r\n\r\n{body}",
+            "POST /api/shutdown HTTP/1.1\r\nHost: 127.0.0.1:{port}\r\nContent-Type: application/json\r\nContent-Length: {}\r\nConnection: close\r\n\r\n{body}",
             body.len()
         );
         let _ = stream.write_all(req.as_bytes());
@@ -620,7 +671,7 @@ fn send_test_request(port: u16, method: &str, path: &str, body: &str) -> Result<
     let mut stream =
         TcpStream::connect(("127.0.0.1", port)).map_err(|e| format!("Connect failed: {e}"))?;
     let req = format!(
-        "{method} {path} HTTP/1.1\r\nHost: 127.0.0.1\r\nContent-Type: application/json\r\nContent-Length: {}\r\nConnection: close\r\n\r\n{body}",
+        "{method} {path} HTTP/1.1\r\nHost: 127.0.0.1:{port}\r\nContent-Type: application/json\r\nContent-Length: {}\r\nConnection: close\r\n\r\n{body}",
         body.len()
     );
     stream
@@ -800,9 +851,9 @@ fn find_any_headless_browser() -> Option<PathBuf> {
     }
 }
 
-fn run_headless_server() -> Result<(), String> {
-    let listener =
-        TcpListener::bind("127.0.0.1:0").map_err(|e| format!("Bind failed: {e}"))?;
+fn run_headless_server(port_override: Option<u16>) -> Result<(), String> {
+    let bind_port = port_override.unwrap_or(0);
+    let listener = TcpListener::bind(("127.0.0.1", bind_port)).map_err(|e| format!("Bind failed: {e}"))?;
     let port = listener
         .local_addr()
         .map_err(|e| format!("Addr failed: {e}"))?
@@ -889,9 +940,79 @@ fn run_screenshot(raw_out: &str) -> Result<(), String> {
     Ok(())
 }
 
+const USAGE: &str = "RocketSizer\n\nUsage: RocketSizer [OPTIONS]\n\nOptions:\n  --port <N>          Bind 127.0.0.1:<N> (default 1420, or a free port with --headless-server)\n  --no-browser        Start the local server without opening a window\n  --headless-server   Start the server, print READY <url>, run until killed\n  --screenshot <PNG>  Render the main view to a PNG file and exit\n  --self-test         Run the built-in API smoke test and exit\n  --version           Print the version and exit\n  --help              Print this text and exit\n"; // noqa: 26
+
+fn app_version() -> &'static str {
+    option_env!("ROCKETSIZER_VERSION").unwrap_or(env!("CARGO_PKG_VERSION"))
+}
+
+fn first_unknown_flag(args: &[String]) -> Option<&String> {
+    const BARE: [&str; 7] = ["--no-browser", "--headless-server", "--self-test", "--version", "-V", "--help", "-h"];
+    const VALUED: [&str; 2] = ["--port", "--screenshot"];
+    let mut skip_next = false;
+    for arg in args {
+        if skip_next {
+            skip_next = false;
+        } else if VALUED.contains(&arg.as_str()) {
+            skip_next = true;
+        } else if !(BARE.contains(&arg.as_str()) || VALUED.iter().any(|val_flag| arg.starts_with(&format!("{val_flag}=")))) {
+            return Some(arg);
+        }
+    }
+    None
+}
+
+fn requested_port(args: &[String]) -> Result<Option<u16>, String> {
+    for (idx, arg) in args.iter().enumerate() {
+        let raw = if arg == "--port" {
+            Some(args.get(idx + 1).map_or("", String::as_str))
+        } else {
+            arg.strip_prefix("--port=")
+        };
+        if let Some(text) = raw {
+            return text.parse::<u16>().map(Some).map_err(|_| format!("Invalid --port value: {text}"));
+        }
+    }
+    Ok(None)
+}
+
+fn remove_profile_dir(port: u16) {
+    let dir = std::env::temp_dir().join(format!("rocket_sizer_app_window_{port}"));
+    for _ in 0..10 {
+        if !dir.exists() || std::fs::remove_dir_all(&dir).is_ok() {
+            return;
+        }
+        thread::sleep(Duration::from_millis(300));
+    }
+}
+
 fn main() {
-    let args: Vec<String> = std::env::args().collect();
-    if args.iter().any(|a| a == "--self-test") {
+    let all_args: Vec<String> = std::env::args().collect();
+    let cli_args = &all_args[1..];
+    if cli_args.iter().any(|arg| arg == "--help" || arg == "-h") {
+        win_console::attach_parent_console_if_needed();
+        print!("{USAGE}");
+        return;
+    }
+    if cli_args.iter().any(|arg| arg == "--version" || arg == "-V") {
+        win_console::attach_parent_console_if_needed();
+        println!("RocketSizer {}", app_version());
+        return;
+    }
+    if let Some(bad) = first_unknown_flag(cli_args) {
+        win_console::attach_parent_console_if_needed();
+        eprintln!("Unknown option: {bad}\n\n{USAGE}");
+        std::process::exit(2);
+    }
+    let port_override = match requested_port(cli_args) {
+        Ok(port) => port,
+        Err(message) => {
+            win_console::attach_parent_console_if_needed();
+            eprintln!("{message}");
+            std::process::exit(2);
+        }
+    };
+    if cli_args.iter().any(|arg| arg == "--self-test") {
         win_console::attach_parent_console_if_needed();
         if let Err(err) = run_self_test() {
             eprintln!("Self-test failed: {err}");
@@ -899,15 +1020,15 @@ fn main() {
         }
         return;
     }
-    if args.iter().any(|a| a == "--headless-server") {
+    if cli_args.iter().any(|arg| arg == "--headless-server") {
         win_console::attach_parent_console_if_needed();
-        if let Err(err) = run_headless_server() {
+        if let Err(err) = run_headless_server(port_override) {
             eprintln!("Headless server failed: {err}");
             std::process::exit(1);
         }
         return;
     }
-    if let Some(shot_path) = parse_screenshot_arg(&args[1..]) {
+    if let Some(shot_path) = parse_screenshot_arg(cli_args) {
         win_console::attach_parent_console_if_needed();
         if let Err(err) = run_screenshot(&shot_path) {
             eprintln!("Screenshot failed: {err}");
@@ -917,9 +1038,10 @@ fn main() {
     }
 
     win_console::detach_console();
-    shutdown_existing_instance(1420);
+    let default_port = port_override.unwrap_or(1420);
+    shutdown_existing_instance(default_port);
 
-    let listener = TcpListener::bind("127.0.0.1:1420")
+    let listener = TcpListener::bind(("127.0.0.1", default_port))
         .or_else(|_| TcpListener::bind("127.0.0.1:0"))
         .expect("Failed to bind local RocketSizer server port");
     listener.set_nonblocking(true).ok();
@@ -929,7 +1051,7 @@ fn main() {
         .port();
     let url = format!("http://127.0.0.1:{port}"); // noqa: 26
 
-    let no_browser = args.iter().any(|a| a == "--no-browser");
+    let no_browser = cli_args.iter().any(|arg| arg == "--no-browser");
     let _child_proc = if no_browser {
         None
     } else {
@@ -980,5 +1102,8 @@ fn main() {
         }
     }
 
+    if !no_browser && port != 1420 {
+        remove_profile_dir(port);
+    }
     std::process::exit(0);
 }

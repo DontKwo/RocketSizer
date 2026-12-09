@@ -184,6 +184,7 @@ export function App(): React.ReactElement {
       void fetch("/api/heartbeat", { method: "POST" }).catch(() => {});
     };
     const handlePageHide = (): void => {
+      if (import.meta.env?.DEV) return;
       if (typeof navigator !== "undefined" && typeof navigator.sendBeacon === "function") {
         navigator.sendBeacon("/api/shutdown", "{}");
       }
