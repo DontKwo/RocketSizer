@@ -2,7 +2,7 @@
   "id": {
     "value": "lm_4b",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Long March 4B",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "CZ-4B",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "SAST",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -74,7 +74,7 @@
   "country": {
     "value": "China",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "active",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 1999,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": null,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 4200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 2800.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 1500.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 45.8,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 3.35,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 3.35,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 3.35,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 8.5,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -363,7 +363,7 @@
   "glow_kg": {
     "value": 249200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -381,7 +381,7 @@
   "total_dry_mass_kg": {
     "value": 19500.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -418,7 +418,7 @@
   "liftoff_thrust_sl_n": {
     "value": 2962000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -455,7 +455,7 @@
   "stage_count": {
     "value": 3,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -473,7 +473,7 @@
   "booster_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -491,7 +491,7 @@
   "booster_type": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -509,7 +509,7 @@
   "s1_propellant": {
     "value": "NTO/UDMH",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -527,7 +527,7 @@
   "s1_engine_id": {
     "value": "yf_21c",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -545,7 +545,7 @@
   "s1_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -563,7 +563,7 @@
   "s1_prop_mass_kg": {
     "value": 183000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -581,7 +581,7 @@
   "s1_dry_mass_kg": {
     "value": 9500.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -599,7 +599,7 @@
   "s1_burn_time_s": {
     "value": 170.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -617,7 +617,7 @@
   "s2_propellant": {
     "value": "NTO/UDMH",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -635,7 +635,7 @@
   "s2_engine_id": {
     "value": "yf_40",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -653,7 +653,7 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -671,7 +671,7 @@
   "s2_prop_mass_kg": {
     "value": 14000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -689,7 +689,7 @@
   "s2_dry_mass_kg": {
     "value": 1800.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -707,7 +707,7 @@
   "s2_burn_time_s": {
     "value": 321.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -725,7 +725,7 @@
   "booster_propellant": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -743,7 +743,7 @@
   "booster_engine_id": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -761,7 +761,7 @@
   "booster_engine_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -779,7 +779,7 @@
   "booster_prop_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -797,7 +797,7 @@
   "booster_dry_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -815,7 +815,7 @@
   "booster_burn_time_s": {
     "value": 0.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -833,7 +833,7 @@
   "launch_cost_original_usd": {
     "value": 32000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -851,7 +851,7 @@
   "launch_cost_year": {
     "value": 2020,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -907,7 +907,7 @@
   "development_cost_usd": {
     "value": 500000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -925,7 +925,7 @@
   "total_launches": {
     "value": 53,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",
@@ -943,7 +943,7 @@
   "successful_launches": {
     "value": 52,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Long March Launch Vehicle Family User's Manual (LM-2C, LM-2D, LM-2F, LM-3A, LM-3B/E, LM-4B/C)",
       "author": "China Great Wall Industry Corporation / CALT / SAST",

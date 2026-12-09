@@ -2,7 +2,7 @@
   "id": {
     "value": "raptor_3",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Raptor 3",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "SpaceX",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -56,7 +56,7 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -74,7 +74,7 @@
   "status": {
     "value": "development",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "liquid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "lox_ch4",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "full_flow_staged_combustion",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 3.6,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 2746000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 2900000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 335.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 350.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 350.0,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 34.3,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 25.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 25,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 1525.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 3.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 1.3,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 15.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 750000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 900000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Starship Users Guide, Revision 1.0",
       "author": "Space Exploration Technologies Corp.",

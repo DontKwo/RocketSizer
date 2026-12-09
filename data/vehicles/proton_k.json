@@ -2,7 +2,7 @@
   "id": {
     "value": "proton_k",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Proton-K",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "8K82K",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "Khrunichev",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -74,7 +74,7 @@
   "country": {
     "value": "USSR",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "retired",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 1967,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": 2012,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 20700.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 4600.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 2200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 5700.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 4200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 50.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 7.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 7.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 4.35,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 11.6,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -363,7 +363,7 @@
   "glow_kg": {
     "value": 693810.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -381,7 +381,7 @@
   "total_dry_mass_kg": {
     "value": 52000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -418,7 +418,7 @@
   "liftoff_thrust_sl_n": {
     "value": 9540000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -455,7 +455,7 @@
   "stage_count": {
     "value": 3,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -473,7 +473,7 @@
   "booster_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -491,7 +491,7 @@
   "booster_type": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -509,7 +509,7 @@
   "s1_propellant": {
     "value": "NTO/UDMH",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -527,7 +527,7 @@
   "s1_engine_id": {
     "value": "rd_253",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -545,7 +545,7 @@
   "s1_engine_count": {
     "value": 6,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -563,7 +563,7 @@
   "s1_prop_mass_kg": {
     "value": 419410.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -581,7 +581,7 @@
   "s1_dry_mass_kg": {
     "value": 31000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -599,7 +599,7 @@
   "s1_burn_time_s": {
     "value": 126.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -617,7 +617,7 @@
   "s2_propellant": {
     "value": "NTO/UDMH",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -635,7 +635,7 @@
   "s2_engine_id": {
     "value": "rd_0210",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -653,7 +653,7 @@
   "s2_engine_count": {
     "value": 4,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -671,7 +671,7 @@
   "s2_prop_mass_kg": {
     "value": 156113.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -689,7 +689,7 @@
   "s2_dry_mass_kg": {
     "value": 11715.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -707,7 +707,7 @@
   "s2_burn_time_s": {
     "value": 206.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -725,7 +725,7 @@
   "booster_propellant": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -743,7 +743,7 @@
   "booster_engine_id": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -761,7 +761,7 @@
   "booster_engine_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -779,7 +779,7 @@
   "booster_prop_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -797,7 +797,7 @@
   "booster_dry_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -815,7 +815,7 @@
   "booster_burn_time_s": {
     "value": 0.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -833,7 +833,7 @@
   "launch_cost_original_usd": {
     "value": 70000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -851,7 +851,7 @@
   "launch_cost_year": {
     "value": 2000,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -907,7 +907,7 @@
   "development_cost_usd": {
     "value": 2000000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -925,7 +925,7 @@
   "total_launches": {
     "value": 310,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",
@@ -943,7 +943,7 @@
   "successful_launches": {
     "value": 275,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Proton Launch System Mission Planner's Guide",
       "author": "International Launch Services",

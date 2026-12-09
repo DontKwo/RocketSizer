@@ -2,7 +2,7 @@
   "id": {
     "value": "gem_46",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -20,7 +20,7 @@
   "name": {
     "value": "GEM-46",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "ATK / Northrop Grumman",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -56,7 +56,7 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -74,7 +74,7 @@
   "status": {
     "value": "retired",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "solid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "solid_htpb",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "solid_motor",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 0.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 540000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 608000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 244.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 274.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 62.0,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 11.5,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 2270.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 14.7,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 1.17,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 5.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 2400000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 160000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -510,7 +510,7 @@
   "propellant_mass_kg": {
     "value": 16860.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",
@@ -547,7 +547,7 @@
   "burn_time_s": {
     "value": 75.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta III Payload Planners Guide",
       "author": "Boeing Launch Services",

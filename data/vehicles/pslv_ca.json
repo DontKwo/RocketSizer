@@ -2,7 +2,7 @@
   "id": {
     "value": "pslv_ca",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -20,7 +20,7 @@
   "name": {
     "value": "PSLV-CA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "Core Alone",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "ISRO",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -74,7 +74,7 @@
   "country": {
     "value": "India",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "active",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 2007,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": null,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 2100.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 1100.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 44.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 2.8,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 3.2,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 3.2,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 8.3,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -363,7 +363,7 @@
   "glow_kg": {
     "value": 230000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -381,7 +381,7 @@
   "total_dry_mass_kg": {
     "value": 26000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -418,7 +418,7 @@
   "liftoff_thrust_sl_n": {
     "value": 4800000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -455,7 +455,7 @@
   "stage_count": {
     "value": 4,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -473,7 +473,7 @@
   "booster_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -491,7 +491,7 @@
   "booster_type": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -509,7 +509,7 @@
   "s1_propellant": {
     "value": "Solid HTPB",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -527,7 +527,7 @@
   "s1_engine_id": {
     "value": "s139",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -545,7 +545,7 @@
   "s1_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -563,7 +563,7 @@
   "s1_prop_mass_kg": {
     "value": 138200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -581,7 +581,7 @@
   "s1_dry_mass_kg": {
     "value": 30200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -599,7 +599,7 @@
   "s1_burn_time_s": {
     "value": 105.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -617,7 +617,7 @@
   "s2_propellant": {
     "value": "NTO/UDMH",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -635,7 +635,7 @@
   "s2_engine_id": {
     "value": "vikas_4",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -653,7 +653,7 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -671,7 +671,7 @@
   "s2_prop_mass_kg": {
     "value": 41500.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -689,7 +689,7 @@
   "s2_dry_mass_kg": {
     "value": 5200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -707,7 +707,7 @@
   "s2_burn_time_s": {
     "value": 150.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -725,7 +725,7 @@
   "booster_propellant": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -743,7 +743,7 @@
   "booster_engine_id": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -761,7 +761,7 @@
   "booster_engine_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -779,7 +779,7 @@
   "booster_prop_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -797,7 +797,7 @@
   "booster_dry_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -815,7 +815,7 @@
   "booster_burn_time_s": {
     "value": 0.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -833,7 +833,7 @@
   "launch_cost_original_usd": {
     "value": 19000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -851,7 +851,7 @@
   "launch_cost_year": {
     "value": 2022,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -907,7 +907,7 @@
   "development_cost_usd": {
     "value": 500000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -925,7 +925,7 @@
   "total_launches": {
     "value": 17,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",
@@ -943,7 +943,7 @@
   "successful_launches": {
     "value": 17,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "ISRO Polar Satellite Launch Vehicle (PSLV) & GSLV Mk II Mission Brochure",
       "author": "Indian Space Research Organisation",

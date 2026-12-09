@@ -2,7 +2,7 @@
   "id": {
     "value": "castor_30xl",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Castor 30XL",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "Northrop Grumman",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -56,7 +56,7 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -74,7 +74,7 @@
   "status": {
     "value": "active",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "solid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "solid_htpb",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "solid_motor",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 0.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 260000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 474000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 245.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 294.4,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 59.0,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 56.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 1390.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 5.99,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 2.34,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 4.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 6500000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 220000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -510,7 +510,7 @@
   "propellant_mass_kg": {
     "value": 25000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",
@@ -547,7 +547,7 @@
   "burn_time_s": {
     "value": 155.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Antares Medium-Class Launch Vehicle User's Guide",
       "author": "Northrop Grumman Space Systems",

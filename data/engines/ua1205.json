@@ -2,7 +2,7 @@
   "id": {
     "value": "ua1205",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -20,7 +20,7 @@
   "name": {
     "value": "UA1205 (5-Segment)",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "UTC / CSD",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -56,7 +56,7 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -74,7 +74,7 @@
   "status": {
     "value": "retired",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "solid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "solid_htpb",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "solid_motor",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 0.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 5340000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 6010000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 238.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 265.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 52.0,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 8.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 34000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 25.9,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 3.05,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 5.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 15000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 500000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -510,7 +510,7 @@
   "propellant_mass_kg": {
     "value": 192000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",
@@ -547,7 +547,7 @@
   "burn_time_s": {
     "value": 115.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Titan Family Engineering & Launch Vehicle Handbook (Titan II / IIIE / IVB)",
       "author": "Lockheed Martin Astronautics / USAF SMC",

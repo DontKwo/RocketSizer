@@ -2,7 +2,7 @@
   "id": {
     "value": "aj10_118k",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -20,7 +20,7 @@
   "name": {
     "value": "AJ10-118K",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "Aerojet",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -56,7 +56,7 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -74,7 +74,7 @@
   "status": {
     "value": "retired",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "liquid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "hypergolic_nto_udmh",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "pressure_fed",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 1.9,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 26000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 43400.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 195.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 319.2,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 8.9,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 65.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 15,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 98.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 2.69,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 1.52,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 4.25,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 2200000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 90000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Delta II Payload Planners Guide",
       "author": "Boeing / United Launch Alliance",

@@ -2,7 +2,7 @@
   "id": {
     "value": "m_v",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -20,7 +20,7 @@
   "name": {
     "value": "M-V",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "Mu-5",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "ISAS / JAXA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -74,7 +74,7 @@
   "country": {
     "value": "Japan",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "retired",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 1997,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": 2006,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 1850.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 1300.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 540.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 400.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 30.8,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 2.5,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 2.5,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 2.5,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 9.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -363,7 +363,7 @@
   "glow_kg": {
     "value": 140400.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -381,7 +381,7 @@
   "total_dry_mass_kg": {
     "value": 15200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -418,7 +418,7 @@
   "liftoff_thrust_sl_n": {
     "value": 3900000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -455,7 +455,7 @@
   "stage_count": {
     "value": 3,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -473,7 +473,7 @@
   "booster_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -491,7 +491,7 @@
   "booster_type": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -509,7 +509,7 @@
   "s1_propellant": {
     "value": "Solid HTPB",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -527,7 +527,7 @@
   "s1_engine_id": {
     "value": "p80",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -545,7 +545,7 @@
   "s1_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -563,7 +563,7 @@
   "s1_prop_mass_kg": {
     "value": 71700.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -581,7 +581,7 @@
   "s1_dry_mass_kg": {
     "value": 10800.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -599,7 +599,7 @@
   "s1_burn_time_s": {
     "value": 75.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -617,7 +617,7 @@
   "s2_propellant": {
     "value": "Solid HTPB",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -635,7 +635,7 @@
   "s2_engine_id": {
     "value": "zefiro_40",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -653,7 +653,7 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -671,7 +671,7 @@
   "s2_prop_mass_kg": {
     "value": 31100.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -689,7 +689,7 @@
   "s2_dry_mass_kg": {
     "value": 3300.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -707,7 +707,7 @@
   "s2_burn_time_s": {
     "value": 70.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -725,7 +725,7 @@
   "booster_propellant": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -743,7 +743,7 @@
   "booster_engine_id": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -761,7 +761,7 @@
   "booster_engine_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -779,7 +779,7 @@
   "booster_prop_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -797,7 +797,7 @@
   "booster_dry_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -815,7 +815,7 @@
   "booster_burn_time_s": {
     "value": 0.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -833,7 +833,7 @@
   "launch_cost_original_usd": {
     "value": 60000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -851,7 +851,7 @@
   "launch_cost_year": {
     "value": 2005,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -907,7 +907,7 @@
   "development_cost_usd": {
     "value": 500000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -925,7 +925,7 @@
   "total_launches": {
     "value": 7,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",
@@ -943,7 +943,7 @@
   "successful_launches": {
     "value": 6,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "M-V and Epsilon Solid Launch Vehicle Technical Summary",
       "author": "ISAS / JAXA / IHI Aerospace",

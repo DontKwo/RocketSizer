@@ -2,7 +2,7 @@
   "id": {
     "value": "ss_srb",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Space Shuttle SRB (4-Seg)",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "Thiokol",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -56,7 +56,7 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -74,7 +74,7 @@
   "status": {
     "value": "retired",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "solid",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "solid_htpb",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "solid_motor",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 0.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 12450000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 14680000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 242.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 267.9,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 63.0,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 7.72,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 1,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 91000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 45.46,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 3.71,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 8.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -512,7 +512,7 @@
   "propellant_mass_kg": {
     "value": 499000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -530,7 +530,7 @@
   "total_mass_kg": {
     "value": 590000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",
@@ -548,7 +548,7 @@
   "burn_time_s": {
     "value": 123.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Shuttle Technical Reference",
       "author": "NASA JSC",

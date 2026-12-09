@@ -2,7 +2,7 @@
   "id": {
     "value": "angara_1_2",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Angara 1.2",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "URM-1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "Khrunichev",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -74,7 +74,7 @@
   "country": {
     "value": "Russia",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "active",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 2022,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": null,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 3800.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 2400.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 42.7,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 2.9,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 2.9,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 2.9,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 9.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -363,7 +363,7 @@
   "glow_kg": {
     "value": 171500.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -381,7 +381,7 @@
   "total_dry_mass_kg": {
     "value": 15200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -418,7 +418,7 @@
   "liftoff_thrust_sl_n": {
     "value": 1922000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -455,7 +455,7 @@
   "stage_count": {
     "value": 2,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -473,7 +473,7 @@
   "booster_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -491,7 +491,7 @@
   "booster_type": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -509,7 +509,7 @@
   "s1_propellant": {
     "value": "LOX/RP-1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -527,7 +527,7 @@
   "s1_engine_id": {
     "value": "rd_191",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -545,7 +545,7 @@
   "s1_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -563,7 +563,7 @@
   "s1_prop_mass_kg": {
     "value": 132600.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -581,7 +581,7 @@
   "s1_dry_mass_kg": {
     "value": 9500.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -599,7 +599,7 @@
   "s1_burn_time_s": {
     "value": 214.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -617,7 +617,7 @@
   "s2_propellant": {
     "value": "LOX/RP-1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -635,7 +635,7 @@
   "s2_engine_id": {
     "value": "rd_0124",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -653,7 +653,7 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -671,7 +671,7 @@
   "s2_prop_mass_kg": {
     "value": 25000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -689,7 +689,7 @@
   "s2_dry_mass_kg": {
     "value": 2400.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -707,7 +707,7 @@
   "s2_burn_time_s": {
     "value": 270.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -725,7 +725,7 @@
   "booster_propellant": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -743,7 +743,7 @@
   "booster_engine_id": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -761,7 +761,7 @@
   "booster_engine_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -779,7 +779,7 @@
   "booster_prop_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -797,7 +797,7 @@
   "booster_dry_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -815,7 +815,7 @@
   "booster_burn_time_s": {
     "value": 0.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -833,7 +833,7 @@
   "launch_cost_original_usd": {
     "value": 35000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -851,7 +851,7 @@
   "launch_cost_year": {
     "value": 2022,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -907,7 +907,7 @@
   "development_cost_usd": {
     "value": 3000000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -925,7 +925,7 @@
   "total_launches": {
     "value": 4,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",
@@ -943,7 +943,7 @@
   "successful_launches": {
     "value": 4,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Angara Launch System Mission Planner's Guide",
       "author": "Khrunichev State Research and Production Space Center",

@@ -6,7 +6,9 @@
 
 **Interactive launch vehicle sizing, structural mass estimation, nozzle layout, and cost trade studio.**
 
-RocketSizer lets aerospace students and engineers compare 2-stage to 3.5-stage launch vehicles, sweep engine combinations against orbital delta-V budgets, explore 99 historical rockets and 132 engines with sourced citations, and export full design briefs offline.
+RocketSizer lets aerospace students and engineers compare 2-stage to 3.5-stage launch vehicles, sweep engine combinations against orbital delta-V budgets, explore 105 launch vehicles and 139 engines with source references, and export full design briefs offline.
+
+Across the full catalog the median error against published figures is about 27% for structural dry mass and about 37% for launch cost; see [Model Validation](docs/MODEL_VALIDATION.md).
 
 ---
 
@@ -47,7 +49,7 @@ RocketSizer lets aerospace students and engineers compare 2-stage to 3.5-stage l
 
 - **Combinatorial Stage Optimizer**: Evaluates 2-stage through 3.5-stage vehicles with booster reuse, MGA margin, and 2-DOF gravity-turn delta-V closure.
 - **Interactive Base Engine Packing**: Visualizes 2D nozzle circles, TVC gimbal envelopes, and stage skirt clearances with drag-and-drop editing.
-- **Cited Heritage Database**: Includes 99 historical launch vehicles and 132 engines with click-to-inspect reference sources and model validation benchmarks.
+- **Cited Heritage Database**: Includes 105 launch vehicles and 139 engines with click-to-inspect source references and model validation benchmarks.
 
 ---
 

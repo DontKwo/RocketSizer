@@ -5,6 +5,7 @@ use std::collections::HashMap;
 #[serde(rename_all = "snake_case")]
 pub enum ProvenanceStatus {
     PrimarySource,
+    RecordReference,
     Derived,
     Estimated,
     NominalPlaceholder,

@@ -75,7 +75,8 @@ Every engineering parameter stored in the database or computed by the engine imp
 
 ```typescript
 export type ProvenanceStatus = 
-  | "primary_source"       // NASA SP, user guide, flight manual, manufacturer spec
+  | "primary_source"       // Verified primary source on cited page (listed in data/citations/verified_fields.json)
+  | "record_reference"     // Cited reference for the record (page not individually verified)
   | "derived"              // Calculated deterministically from other primary fields
   | "estimated"            // Engineering estimate with documented assumptions
   | "nominal_placeholder"; // Unverified default requiring validation
@@ -115,6 +116,7 @@ Rust representation:
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub enum ProvenanceStatus {
     PrimarySource,
+    RecordReference,
     Derived,
     Estimated,
     NominalPlaceholder,

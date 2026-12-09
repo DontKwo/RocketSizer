@@ -276,6 +276,8 @@ export function HeritageEnginesView({
   ): React.ReactElement => {
     const badge = provenance.status === "primary_source"
       ? "border-emerald-500/60 bg-slate-900"
+      : provenance.status === "record_reference"
+      ? "prov-ref bg-slate-900"
       : "border-slate-700 bg-slate-900";
     return (
       <button data-testid="heritage_engines.inspect_cell" title={`Inspect data provenance and source citation for ${fieldLabel}`} type="button" onClick={() => onInspect({ entityName: engine.name.value, fieldLabel, fieldKey, provenance })} className={`rounded border px-2 py-1 text-left font-mono text-xs text-slate-100 hover:bg-slate-800 hover:border-sky-400 ${badge}`}>

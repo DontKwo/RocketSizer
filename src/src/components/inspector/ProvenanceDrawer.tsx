@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { X, BookOpen, Calculator, ShieldCheck, ExternalLink } from "../common/Icons";
 import type { InspectorTarget } from "../../types/provenance";
+import { provenanceStatusLabel } from "../../types/provenance";
 import { TOOLTIP_REGISTRY } from "../../config/tooltipRegistry";
 
 interface ProvenanceDrawerProps {
@@ -24,6 +25,8 @@ export function ProvenanceDrawer({
   const badgeColor =
     provenance.status === "primary_source"
       ? "bg-emerald-500/20 text-emerald-300 border-emerald-500/40"
+      : provenance.status === "record_reference"
+      ? "bg-sky-500/20 prov-ref"
       : provenance.status === "derived"
       ? "bg-sky-500/20 text-sky-300 border-sky-500/40"
       : provenance.status === "estimated"
@@ -50,7 +53,7 @@ export function ProvenanceDrawer({
             <div className="flex items-center justify-between">
               <span className="text-xs text-slate-400">Canonical SI Value</span>
               <span className={`rounded-full border px-2.5 py-0.5 text-xs font-semibold ${badgeColor}`}>
-                {provenance.status.replace(/_/g, " ").toUpperCase()}
+                {provenanceStatusLabel(provenance.status)}
               </span>
             </div>
             <div className="mt-1 text-xl font-bold text-slate-100">
@@ -62,7 +65,7 @@ export function ProvenanceDrawer({
           <section className="rounded-lg border border-slate-800 bg-slate-950/50 p-4 space-y-2">
             <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-emerald-400">
               <BookOpen className="h-4 w-4" />
-              <span>Section A: Verified Document Citation</span>
+              <span>Section A: Cited Document Reference</span>
             </div>
             {provenance.citation ? (
               <div className="space-y-1.5 text-xs text-slate-300">
@@ -77,7 +80,7 @@ export function ProvenanceDrawer({
                 )}
                 {provenance.citation.direct_url && (
                   <a id="inspector.citation_link" href={provenance.citation.direct_url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 pt-1 text-sky-400 hover:underline">
-                    <span>Open Primary Source</span>
+                    <span>Open Cited Source</span>
                     <ExternalLink className="h-3.5 w-3.5" />
                   </a>
                 )}

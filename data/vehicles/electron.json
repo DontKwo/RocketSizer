@@ -2,7 +2,7 @@
   "id": {
     "value": "electron",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Electron",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "Block 2",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "Rocket Lab",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -74,7 +74,7 @@
   "country": {
     "value": "USA / New Zealand",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "active",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 2017,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": null,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 300.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 18.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 1.2,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 1.2,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 1.2,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 2.5,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -344,7 +344,7 @@
   "usable_fairing_vol_m3": {
     "value": 1.6,
     "canonical_unit": "m^3",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -362,7 +362,7 @@
   "glow_kg": {
     "value": 13000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -380,7 +380,7 @@
   "total_dry_mass_kg": {
     "value": 1550.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -417,7 +417,7 @@
   "liftoff_thrust_sl_n": {
     "value": 232200.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -454,7 +454,7 @@
   "stage_count": {
     "value": 2,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -472,7 +472,7 @@
   "booster_count": {
     "value": 0,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -490,7 +490,7 @@
   "booster_type": {
     "value": "none",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -508,7 +508,7 @@
   "s1_propellant": {
     "value": "LOX/RP-1",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -526,7 +526,7 @@
   "s1_engine_id": {
     "value": "rutherford",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -544,7 +544,7 @@
   "s1_engine_count": {
     "value": 9,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -562,7 +562,7 @@
   "s1_prop_mass_kg": {
     "value": 9250.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -580,7 +580,7 @@
   "s1_dry_mass_kg": {
     "value": 950.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -598,7 +598,7 @@
   "s1_burn_time_s": {
     "value": 152.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -616,7 +616,7 @@
   "s2_propellant": {
     "value": "LOX/RP-1",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -634,7 +634,7 @@
   "s2_engine_id": {
     "value": "rutherford",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -652,7 +652,7 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -670,7 +670,7 @@
   "s2_prop_mass_kg": {
     "value": 2050.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -688,7 +688,7 @@
   "s2_dry_mass_kg": {
     "value": 250.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -706,7 +706,7 @@
   "s2_burn_time_s": {
     "value": 300.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -724,7 +724,7 @@
   "booster_propellant": {
     "value": "none",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -742,7 +742,7 @@
   "booster_engine_id": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -760,7 +760,7 @@
   "booster_engine_count": {
     "value": 0,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -778,7 +778,7 @@
   "booster_prop_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -796,7 +796,7 @@
   "booster_dry_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -814,7 +814,7 @@
   "booster_burn_time_s": {
     "value": 0.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -832,7 +832,7 @@
   "launch_cost_original_usd": {
     "value": 7500000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -850,7 +850,7 @@
   "launch_cost_year": {
     "value": 2024,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -924,7 +924,7 @@
   "total_launches": {
     "value": 54,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",
@@ -942,7 +942,7 @@
   "successful_launches": {
     "value": 50,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Electron Payload User's Guide Rev 7.0",
       "author": "Rocket Lab USA",

@@ -7,6 +7,7 @@ import {
   evaluateManualArchitecture,
   getHeritageEngines,
   getHeritageVehicles,
+  onBackendDegraded,
 } from "./api/tauriClient";
 import type { InspectorTarget } from "./types/provenance";
 import type { ProvenanceEngine } from "./types/engine";
@@ -137,7 +138,13 @@ export function App(): React.ReactElement {
       setActiveTabRaw(next);
     });
   };
-  const [unitSystem, setUnitSystem] = useState<UnitSystem>("imperial");
+  const [unitSystem, setUnitSystem] = useState<UnitSystem>(() => {
+    const saved = typeof window !== "undefined" ? window.localStorage.getItem("rocketsizer.unit_system") : null;
+    if (saved === "metric" || saved === "imperial") return saved;
+    const lang = typeof navigator !== "undefined" ? navigator.language : "en-US";
+    return lang === "en-US" ? "imperial" : "metric";
+  });
+  const [degradedCmd, setDegradedCmd] = useState<string | null>(null);
   const [currencyYear, setCurrencyYear] = useState<number>(2026);
   const [selectedPreset, setSelectedPreset] = useState<string>("saturn_v");
   const [showHelpModal, setShowHelpModal] = useState<boolean>(false);
@@ -224,6 +231,14 @@ export function App(): React.ReactElement {
       active = false;
     };
   }, [config]);
+
+  useEffect(() => onBackendDegraded(setDegradedCmd), []);
+
+  useEffect(() => {
+    if (typeof window !== "undefined") {
+      window.localStorage.setItem("rocketsizer.unit_system", unitSystem);
+    }
+  }, [unitSystem]);
 
   useEffect(() => {
     const clampedScale = Math.min(130, Math.max(85, uiScalePct));
@@ -365,6 +380,12 @@ export function App(): React.ReactElement {
         onLoadDesignFile={handleLoadDesignFile}
       />
 
+      {degradedCmd && (
+        <div role="alert" data-testid="backend-degraded" className="degraded-banner">
+          Approximate fallback model in use: the Rust core did not answer <code>{degradedCmd}</code>. Numbers on screen can differ from the validated model. Reload the page or restart RocketSizer.
+        </div>
+      )}
+
       <ErrorBoundary>
         <main className="mx-auto max-w-page-md p-3">
           {loadError && (
@@ -468,7 +489,7 @@ export function App(): React.ReactElement {
                 <strong>4. Scale Custom Engines:</strong> Open <em>Scale Rubber Engine</em> in Single Config Evaluator or Heritage Engines to scale any liquid reference engine to custom vacuum thrust and chamber pressure.
               </p>
               <p>
-                <strong>5. Inspect Citations &amp; Export:</strong> Click any outlined cell in Heritage Vehicles or Heritage Engines to inspect verified source citations, and use Columns and Filters to narrow either table. Use <em>Export Brief</em>, <em>Export Lineup SVG</em>, or <em>Export CSV</em> across views to save results.
+                <strong>5. Inspect Citations &amp; Export:</strong> Click any outlined cell in Heritage Vehicles or Heritage Engines to inspect the cited reference and its verification status, and use Columns and Filters to narrow either table. Use <em>Export Brief</em>, <em>Export Lineup SVG</em>, or <em>Export CSV</em> across views to save results.
               </p>
               <p>
                 <strong>6. Save &amp; Load Designs:</strong> Use <em>Save</em> and <em>Load</em> in the header to write or read a <code>.rsizer</code> design file. Use <em>A-</em> / <em>A+</em> to scale all text and layout.

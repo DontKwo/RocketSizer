@@ -28,7 +28,7 @@ interface DesignJustificationReportProps {
 type ValidationFilterMode =
   | "benchmark"
   | "calibration"
-  | "holdout"
+  | "outside"
   | "category"
   | "operational";
 
@@ -78,6 +78,7 @@ export function DesignJustificationReport({
 }: DesignJustificationReportProps): React.ReactElement {
   const [validation, setValidation] = useState<HeritageValidationSummary | null>(null);
   const [validationLoading, setValidationLoading] = useState<boolean>(false);
+  const [validationUnavailable, setValidationUnavailable] = useState<boolean>(false);
   const [filterMode, setFilterMode] = useState<ValidationFilterMode>("benchmark");
   const [copiedDeck, setCopiedDeck] = useState<boolean>(false);
 
@@ -86,7 +87,15 @@ export function DesignJustificationReport({
     setValidationLoading(true);
     validateHeritageModels()
       .then((res) => {
-        if (!cancelled) setValidation(res);
+        if (cancelled) return;
+        if (res === null) {
+          setValidationUnavailable(true);
+        } else {
+          setValidation(res);
+        }
+      })
+      .catch(() => {
+        if (!cancelled) setValidationUnavailable(true);
       })
       .finally(() => {
         if (!cancelled) setValidationLoading(false);
@@ -171,7 +180,7 @@ export function DesignJustificationReport({
     if (filterMode === "calibration") {
       return validation.entries.filter((e) => e.is_calibration_set);
     }
-    if (filterMode === "holdout") {
+    if (filterMode === "outside") {
       return validation.entries.filter((e) => !e.is_calibration_set && e.total_launches > 0);
     }
     if (filterMode === "category") {
@@ -564,7 +573,7 @@ export function DesignJustificationReport({
               [
                 ["benchmark", "16-Vehicle Benchmark Fleet"],
                 ["calibration", "In-Sample Calibration Set"],
-                ["holdout", "Independent Holdouts"],
+                ["outside", "Outside calibration set"],
                 ["category", `${report.category}-Class Peers`],
                 ["operational", "All Operational Vehicles"],
               ] as Array<[ValidationFilterMode, string]>
@@ -596,11 +605,11 @@ export function DesignJustificationReport({
             <div className="text-micro text-slate-500">In-sample tuned baseline</div>
           </div>
           <div className="rounded border border-slate-800 bg-slate-950/70 p-2.5">
-            <div className="text-micro text-slate-400">Holdout MAPE</div>
+            <div className="text-micro text-slate-400">Outside Calibration MAPE</div>
             <div className="font-mono text-base font-bold text-emerald-300">
               {validation?.out_of_sample_structural_mape_pct ? `${validation.out_of_sample_structural_mape_pct.toFixed(2)}%` : "-"}
             </div>
-            <div className="text-micro text-slate-500">Untuned holdout cases</div>
+            <div className="text-micro text-slate-500">Outside calibration set</div>
           </div>
           <div className="rounded border border-slate-800 bg-slate-950/70 p-2.5">
             <div className="text-micro text-slate-400">Dry Mass MdAPE</div>
@@ -630,7 +639,11 @@ export function DesignJustificationReport({
           </div>
         </div>
 
-        {validationLoading ? (
+        {validationUnavailable ? (
+          <div className="rounded border border-slate-800 bg-slate-950/60 p-4 text-xs text-amber-300">
+            Validation data unavailable: the Rust core did not answer.
+          </div>
+        ) : validationLoading ? (
           <div className="rounded border border-slate-800 bg-slate-950/60 p-4 text-xs text-slate-400">
             Computing heritage fleet structural and cost validation...
           </div>
@@ -671,7 +684,7 @@ export function DesignJustificationReport({
                             : "border-emerald-700/60 bg-emerald-950/50 text-emerald-300"
                         }`}
                       >
-                        {ev.is_calibration_set ? "Calibration" : "Holdout"}
+                        {ev.is_calibration_set ? "Calibration" : "Outside calibration set"}
                       </span>
                     </td>
                     <td className="px-3 py-1.5 font-sans text-slate-400">{ev.category}</td>

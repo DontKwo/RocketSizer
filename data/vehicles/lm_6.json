@@ -2,7 +2,7 @@
   "id": {
     "value": "lm_6",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -20,7 +20,7 @@
   "name": {
     "value": "Long March 6",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "CZ-6",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "SAST",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -74,7 +74,7 @@
   "country": {
     "value": "China",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "active",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 2015,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": null,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 1500.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 1080.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 29.2,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 3.35,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 3.35,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 2.6,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 5.7,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -363,7 +363,7 @@
   "glow_kg": {
     "value": 103200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -381,7 +381,7 @@
   "total_dry_mass_kg": {
     "value": 9500.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -418,7 +418,7 @@
   "liftoff_thrust_sl_n": {
     "value": 1200000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -455,7 +455,7 @@
   "stage_count": {
     "value": 3,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -473,7 +473,7 @@
   "booster_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -491,7 +491,7 @@
   "booster_type": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -509,7 +509,7 @@
   "s1_propellant": {
     "value": "LOX/RP-1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -527,7 +527,7 @@
   "s1_engine_id": {
     "value": "yf_100",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -545,7 +545,7 @@
   "s1_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -563,7 +563,7 @@
   "s1_prop_mass_kg": {
     "value": 76000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -581,7 +581,7 @@
   "s1_dry_mass_kg": {
     "value": 6200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -599,7 +599,7 @@
   "s1_burn_time_s": {
     "value": 155.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -617,7 +617,7 @@
   "s2_propellant": {
     "value": "LOX/RP-1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -635,7 +635,7 @@
   "s2_engine_id": {
     "value": "yf_115",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -653,7 +653,7 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -671,7 +671,7 @@
   "s2_prop_mass_kg": {
     "value": 15100.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -689,7 +689,7 @@
   "s2_dry_mass_kg": {
     "value": 1800.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -707,7 +707,7 @@
   "s2_burn_time_s": {
     "value": 240.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -725,7 +725,7 @@
   "booster_propellant": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -743,7 +743,7 @@
   "booster_engine_id": {
     "value": "none",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -761,7 +761,7 @@
   "booster_engine_count": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -779,7 +779,7 @@
   "booster_prop_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -797,7 +797,7 @@
   "booster_dry_mass_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -815,7 +815,7 @@
   "booster_burn_time_s": {
     "value": 0.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -833,7 +833,7 @@
   "launch_cost_original_usd": {
     "value": 18000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -851,7 +851,7 @@
   "launch_cost_year": {
     "value": 2021,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -907,7 +907,7 @@
   "development_cost_usd": {
     "value": 500000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -925,7 +925,7 @@
   "total_launches": {
     "value": 13,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",
@@ -943,7 +943,7 @@
   "successful_launches": {
     "value": 13,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "New Generation Long March Cryogenic & Kerolox Family Technical Compendium (CZ-5/6/7/8/11)",
       "author": "CALT / CASC",

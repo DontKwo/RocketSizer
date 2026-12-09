@@ -2,7 +2,7 @@
   "id": {
     "value": "rd_214",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -20,7 +20,7 @@
   "name": {
     "value": "RD-214",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -38,7 +38,7 @@
   "manufacturer": {
     "value": "NPO Energomash",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -56,7 +56,7 @@
   "country": {
     "value": "USSR",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -74,7 +74,7 @@
   "status": {
     "value": "retired",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -92,7 +92,7 @@
   "propulsion_type": {
     "value": "liquid",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -110,7 +110,7 @@
   "propellant": {
     "value": "hypergolic_nto_udmh",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -128,7 +128,7 @@
   "cycle": {
     "value": "gas_generator",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -146,7 +146,7 @@
   "oxidizer_fuel_ratio": {
     "value": 3.97,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -164,7 +164,7 @@
   "thrust_sl_n": {
     "value": 635000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -182,7 +182,7 @@
   "thrust_vac_n": {
     "value": 730000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -200,7 +200,7 @@
   "isp_sl_s": {
     "value": 230.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -218,7 +218,7 @@
   "isp_vac_s": {
     "value": 264.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -274,7 +274,7 @@
   "chamber_pressure_bar": {
     "value": 43.6,
     "canonical_unit": "bar",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -292,7 +292,7 @@
   "expansion_ratio": {
     "value": 12.0,
     "canonical_unit": "ratio",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -310,7 +310,7 @@
   "min_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -328,7 +328,7 @@
   "max_throttle_pct": {
     "value": 100.0,
     "canonical_unit": "percent",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -346,7 +346,7 @@
   "restarts_rated": {
     "value": 0,
     "canonical_unit": "count",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -364,7 +364,7 @@
   "dry_mass_kg": {
     "value": 645.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -382,7 +382,7 @@
   "height_m": {
     "value": 2.38,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -400,7 +400,7 @@
   "nozzle_diameter_m": {
     "value": 1.5,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -437,7 +437,7 @@
   "tvc_gimbal_range_deg": {
     "value": 0.0,
     "canonical_unit": "deg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -474,7 +474,7 @@
   "unit_cost_usd": {
     "value": 2000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",
@@ -492,7 +492,7 @@
   "development_cost_usd": {
     "value": 150000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "NPO Energomash Liquid Rocket Engine Technical Catalog (RD-107 to RD-191, RD-253)",
       "author": "NPO Energomash",

@@ -688,3 +688,5 @@ tr:hover .sticky-col-cell {
 .hover\:bg-emerald-500\/20:hover { background-color: rgba(16, 185, 129, 0.22); }
 .hover\:bg-rose-500\/20:hover { background-color: rgba(244, 63, 94, 0.22); }
 .hover\:border-slate-500:hover { border-color: #64748b; }
+.prov-ref { border-color: rgba(3, 105, 161, 0.6); color: #7dd3fc; }
+.degraded-banner { background-color: #451a03; color: #fde68a; border-bottom: 1px solid #b45309; padding: 0.5rem 1rem; font-size: 0.75rem; }

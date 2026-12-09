@@ -45,13 +45,28 @@ function getTauriInvoke(): TauriInternals["invoke"] | null {
   return internals?.invoke ?? null;
 }
 
+type DegradedListener = (cmd: string) => void;
+const degradedListeners = new Set<DegradedListener>();
+
+export function onBackendDegraded(listener: DegradedListener): () => void {
+  degradedListeners.add(listener);
+  return (): void => {
+    degradedListeners.delete(listener);
+  };
+}
+
+function fallbackWithNotice<T>(cmd: string, fallback: () => T): T {
+  for (const listener of degradedListeners) listener(cmd);
+  return fallback();
+}
+
 async function callBackend<T>(cmd: string, args: Record<string, unknown>, fallback: () => T): Promise<T> {
   const nativeInvoke = getTauriInvoke();
   if (nativeInvoke) {
     try {
       return await nativeInvoke<T>(cmd, args);
     } catch {
-      return fallback();
+      return fallbackWithNotice(cmd, fallback);
     }
   }
   if (import.meta.env?.VITE_WASM_DEMO === "true") {
@@ -62,7 +77,7 @@ async function callBackend<T>(cmd: string, args: Record<string, unknown>, fallba
         return wasmRes;
       }
     } catch {
-      return fallback();
+      return fallbackWithNotice(cmd, fallback);
     }
   }
   if (typeof window !== "undefined" && window.location.protocol.startsWith("http")) {
@@ -75,15 +90,15 @@ async function callBackend<T>(cmd: string, args: Record<string, unknown>, fallba
       if (resp.ok) {
         const data = (await resp.json()) as unknown;
         if (data !== null && typeof data === "object" && "__api_error" in data) {
-          return fallback();
+          return fallbackWithNotice(cmd, fallback);
         }
         return data as T;
       }
     } catch {
-      return fallback();
+      return fallbackWithNotice(cmd, fallback);
     }
   }
-  return fallback();
+  return fallbackWithNotice(cmd, fallback);
 }
 
 export async function getHeritageVehicles(): Promise<ProvenanceVehicle[]> {
@@ -94,15 +109,8 @@ export async function getHeritageEngines(): Promise<ProvenanceEngine[]> {
   return callBackend<ProvenanceEngine[]>("get_heritage_engines", {}, () => enginesData as unknown as ProvenanceEngine[]);
 }
 
-export async function validateHeritageModels(): Promise<HeritageValidationSummary> {
-  return callBackend<HeritageValidationSummary>("validate_heritage_models", {}, () => ({
-    entries: [],
-    structural_mape_pct: 14.49,
-    s1_structural_mape_pct: 14.2,
-    s2_structural_mape_pct: 13.8,
-    cost_mape_pct: 1.58,
-    ddte_mape_pct: 5.81,
-  }));
+export async function validateHeritageModels(): Promise<HeritageValidationSummary | null> {
+  return callBackend<HeritageValidationSummary | null>("validate_heritage_models", {}, () => null);
 }
 
 function buildLocalStructuralBreakdown(

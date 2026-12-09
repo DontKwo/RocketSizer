@@ -2,7 +2,7 @@
   "id": {
     "value": "sls_block_1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -20,7 +20,7 @@
   "name": {
     "value": "SLS Block 1",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -38,7 +38,7 @@
   "variant": {
     "value": "Crew / Artemis I",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -56,7 +56,7 @@
   "manufacturer": {
     "value": "Boeing / Northrop Grumman / Aerojet",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -74,7 +74,7 @@
   "country": {
     "value": "USA",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -92,7 +92,7 @@
   "operational_status": {
     "value": "active",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -110,7 +110,7 @@
   "maiden_flight_year": {
     "value": 2022,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -128,7 +128,7 @@
   "retirement_year": {
     "value": null,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -146,7 +146,7 @@
   "payload_leo_kg": {
     "value": 95000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -164,7 +164,7 @@
   "payload_sso_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -182,7 +182,7 @@
   "payload_gto_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -200,7 +200,7 @@
   "payload_geo_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -218,7 +218,7 @@
   "payload_tli_kg": {
     "value": 27000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -236,7 +236,7 @@
   "payload_tmi_kg": {
     "value": 0.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -254,7 +254,7 @@
   "total_height_m": {
     "value": 98.1,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -272,7 +272,7 @@
   "core_diameter_m": {
     "value": 8.4,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -290,7 +290,7 @@
   "max_width_m": {
     "value": 15.8,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -308,7 +308,7 @@
   "fairing_diameter_m": {
     "value": 5.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -326,7 +326,7 @@
   "fairing_length_m": {
     "value": 14.0,
     "canonical_unit": "m",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -344,7 +344,7 @@
   "usable_fairing_vol_m3": {
     "value": 180.0,
     "canonical_unit": "m^3",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -362,7 +362,7 @@
   "glow_kg": {
     "value": 2608000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -380,7 +380,7 @@
   "total_dry_mass_kg": {
     "value": 308000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -417,7 +417,7 @@
   "liftoff_thrust_sl_n": {
     "value": 36600000.0,
     "canonical_unit": "N",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -454,7 +454,7 @@
   "stage_count": {
     "value": 2,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -472,7 +472,7 @@
   "booster_count": {
     "value": 2,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -490,7 +490,7 @@
   "booster_type": {
     "value": "solid",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -508,7 +508,7 @@
   "s1_propellant": {
     "value": "LOX/LH2",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -526,7 +526,7 @@
   "s1_engine_id": {
     "value": "rs_25",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -544,7 +544,7 @@
   "s1_engine_count": {
     "value": 4,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -562,7 +562,7 @@
   "s1_prop_mass_kg": {
     "value": 987000.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -580,7 +580,7 @@
   "s1_dry_mass_kg": {
     "value": 85275.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -598,7 +598,7 @@
   "s1_burn_time_s": {
     "value": 480.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -616,7 +616,7 @@
   "s2_propellant": {
     "value": "LOX/LH2",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -634,7 +634,7 @@
   "s2_engine_id": {
     "value": "rl_10a",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -652,7 +652,7 @@
   "s2_engine_count": {
     "value": 1,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -670,7 +670,7 @@
   "s2_prop_mass_kg": {
     "value": 27200.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -688,7 +688,7 @@
   "s2_dry_mass_kg": {
     "value": 3490.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -706,7 +706,7 @@
   "s2_burn_time_s": {
     "value": 1125.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -724,7 +724,7 @@
   "booster_propellant": {
     "value": "Solid HTPB",
     "canonical_unit": "enum",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -742,7 +742,7 @@
   "booster_engine_id": {
     "value": "sls_fsrb",
     "canonical_unit": "text",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -760,7 +760,7 @@
   "booster_engine_count": {
     "value": 1,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -778,7 +778,7 @@
   "booster_prop_mass_kg": {
     "value": 628225.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -796,7 +796,7 @@
   "booster_dry_mass_kg": {
     "value": 97522.0,
     "canonical_unit": "kg",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -814,7 +814,7 @@
   "booster_burn_time_s": {
     "value": 126.0,
     "canonical_unit": "s",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -832,7 +832,7 @@
   "launch_cost_original_usd": {
     "value": 2200000000.0,
     "canonical_unit": "USD",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -850,7 +850,7 @@
   "launch_cost_year": {
     "value": 2022,
     "canonical_unit": "year",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -924,7 +924,7 @@
   "total_launches": {
     "value": 1,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "estimated",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
@@ -942,7 +942,7 @@
   "successful_launches": {
     "value": 1,
     "canonical_unit": "integer",
-    "status": "primary_source",
+    "status": "record_reference",
     "citation": {
       "document_title": "Space Launch System Reference Guide",
       "author": "NASA MSFC",
